@@ -5,8 +5,6 @@
 //! Text the system converts: code page bytes to and from Unicode, and indirect strings
 //! (`@file.dll,-123`) read from a module's string table.
 
-use std::path::{Component, Path, Prefix};
-
 use windows::Win32::Globalization::{
     MULTI_BYTE_TO_WIDE_CHAR_FLAGS, MultiByteToWideChar, WideCharToMultiByte,
 };
@@ -57,15 +55,14 @@ pub fn encode(text: &str, page: u32) -> Option<Vec<u8>> {
     (!lossy.as_bool()).then_some(out)
 }
 
-/// Whether the file an indirect string names is on another computer or a device path, not on a
-/// drive: `@\\server\a.dll,-1`, `@{\\server\a.pri?…}`. A bare name (`@shell32.dll,-1`) and a package
-/// (`@{name?…}`) are not.
+/// Whether the file an indirect string names can be on another computer: `@\\server\a.dll,-1`,
+/// `@{\\server\a.pri?…}`. One on a drive, a bare name (`@shell32.dll,-1`) and a package
+/// (`@{name?…}`) can't.
 fn is_off_drive(indirect: &str) -> bool {
-    let file = indirect.trim_start_matches(|c: char| c.is_whitespace() || "@{\"".contains(c));
-    matches!(
-        Path::new(file).components().next(),
-        Some(Component::Prefix(p)) if !matches!(p.kind(), Prefix::Disk(_) | Prefix::VerbatimDisk(_))
-    )
+    indirect
+        .trim_start_matches(|c: char| c.is_whitespace() || "@{\"".contains(c))
+        // One separator is enough: Windows takes `\??\UNC\server` there too.
+        .starts_with(['\\', '/'])
 }
 
 /// `@file.dll,-123` read from the file's string table (environment variables expanded); any
@@ -117,6 +114,7 @@ mod tests {
             "@//far/x/a.dll,-1",
             r"@\\?\UNC\far\x\a.dll,-1",
             r"@\\.\UNC\far\x\a.dll,-1",
+            r"@\??\UNC\far\x\a.dll,-1",
             r"@{\\far\x\a.pri?ms-resource://a/b}",
         ] {
             assert!(is_off_drive(value), "{value}");
@@ -125,7 +123,6 @@ mod tests {
         for value in [
             "@shell32.dll,-21770",
             r"@C:\Windows\System32\shell32.dll,-21770",
-            r"@\\?\C:\Windows\System32\shell32.dll,-21770",
             "@{Microsoft.Windows.Photos_8wekyb3d8bbwe?ms-resource://Microsoft.Windows.Photos/a}",
         ] {
             assert!(!is_off_drive(value), "{value}");

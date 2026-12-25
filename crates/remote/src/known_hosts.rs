@@ -21,9 +21,10 @@ use crate::error::HostKey;
 pub enum Verdict {
     /// This exact key is trusted for the host.
     Trusted,
-    /// The host has no key of this type yet.
+    /// The host has no key yet.
     Unknown,
-    /// The host has another key of the same type: refuse.
+    /// The host has other keys, of this type or another: refuse. An impostor chooses the type it
+    /// answers with, so one the host never had proves nothing.
     Changed,
 }
 
@@ -40,10 +41,10 @@ pub fn host_pattern(host: &str, port: u16) -> String {
 pub fn check(text: &str, pattern: &str, algorithm: &str, key: &str) -> Verdict {
     let mut verdict = Verdict::Unknown;
     for (hosts, algo, data) in text.lines().filter_map(parse_line) {
-        if algo != algorithm || !hosts.split(',').any(|h| h.eq_ignore_ascii_case(pattern)) {
+        if !hosts.split(',').any(|h| h.eq_ignore_ascii_case(pattern)) {
             continue;
         }
-        if data == key {
+        if algo == algorithm && data == key {
             return Verdict::Trusted;
         }
         verdict = Verdict::Changed;
@@ -51,12 +52,12 @@ pub fn check(text: &str, pattern: &str, algorithm: &str, key: &str) -> Verdict {
     verdict
 }
 
-/// `text` with the host's keys of this type replaced by `key`.
+/// `text` with all the keys of the host replaced by this one.
 pub fn with_trusted(text: &str, host: &HostKey) -> String {
     let mut out = String::with_capacity(text.len() + 128);
     for line in text.lines() {
-        let stale = parse_line(line).is_some_and(|(hosts, algo, _)| {
-            algo == host.algorithm && hosts.split(',').any(|h| h.eq_ignore_ascii_case(&host.host))
+        let stale = parse_line(line).is_some_and(|(hosts, ..)| {
+            hosts.split(',').any(|h| h.eq_ignore_ascii_case(&host.host))
         });
         if !stale {
             out.push_str(line);
@@ -108,7 +109,7 @@ impl KnownHosts {
         check(&self.read(), &host.host, &host.algorithm, &host.key)
     }
 
-    /// Trusts the key from now on, replacing an older key of the same type.
+    /// Trusts the key from now on, replacing the host's older ones.
     #[expect(
         clippy::significant_drop_tightening,
         reason = "The lock is held on purpose until the file is written"
@@ -177,8 +178,8 @@ other ecdsa-sha2-nistp256 KEY3
         );
         assert_eq!(
             check(text, "other", "ssh-ed25519", "KEY4"),
-            Verdict::Unknown,
-            "a key of another type is not a change"
+            Verdict::Changed,
+            "a key of another type isn't the one seen before either"
         );
     }
 
@@ -188,7 +189,7 @@ other ecdsa-sha2-nistp256 KEY3
         let updated = with_trusted(text, &key("nas", "NEW"));
         assert_eq!(
             updated,
-            "# mine\nnas ecdsa-sha2-nistp256 EC\nother ssh-ed25519 O\nnas ssh-ed25519 NEW\n"
+            "# mine\nother ssh-ed25519 O\nnas ssh-ed25519 NEW\n"
         );
         assert_eq!(
             check(&updated, "nas", "ssh-ed25519", "NEW"),

@@ -17,6 +17,7 @@ remote.no_host:
   uk: Не вдалося знайти сервер %{host}
   sk: Server %{host} sa nenašiel
   cs: Server %{host} nelze najít
+  tr: "%{host} sunucusu bulunamıyor"
 remote.unreachable:
   en: "Can't connect to %{host}; check the address and port"
   zh-TW: "無法連線到 %{host}，請檢查位址和連接埠"
@@ -35,6 +36,7 @@ remote.unreachable:
   uk: Не вдалося підключитися до %{host}; перевірте адресу й порт
   sk: K %{host} sa nepodarilo pripojiť; skontrolujte adresu a port
   cs: K serveru %{host} se nelze připojit; zkontrolujte adresu a port
+  tr: "%{host} ile bağlantı kurulamıyor; adresi ve bağlantı noktasını denetleyin"
 remote.elsewhere:
   en: "The server sends this on to another server, %{host}"
   zh-TW: "伺服器把這個轉到另一台伺服器 %{host}"
@@ -53,6 +55,7 @@ remote.elsewhere:
   uk: Сервер перенаправляє це на інший сервер, %{host}
   sk: Server to presmeruje na iný server, %{host}
   cs: Server to přesměrovává na jiný server, %{host}
+  tr: "Sunucu bu isteği başka bir sunucuya yönlendiriyor: %{host}"
 remote.timeout:
   en: "The server isn't responding"
   zh-TW: "伺服器沒有回應"
@@ -71,6 +74,7 @@ remote.timeout:
   uk: Сервер не відповідає
   sk: Server neodpovedá
   cs: Server neodpovídá
+  tr: Sunucu yanıt vermiyor
 remote.lost:
   en: The connection to the server was lost
   zh-TW: 與伺服器的連線中斷了
@@ -89,6 +93,7 @@ remote.lost:
   uk: Підключення до сервера втрачено
   sk: Pripojenie k serveru sa stratilo
   cs: Připojení k serveru bylo ztraceno
+  tr: Sunucu bağlantısı kesildi
 remote.needs_login:
   en: You need to sign in to this server
   zh-TW: 需要登入這台伺服器
@@ -107,6 +112,7 @@ remote.needs_login:
   uk: Потрібно увійти на цей сервер
   sk: K tomuto serveru sa musíte prihlásiť
   cs: K tomuto serveru se musíte přihlásit
+  tr: Bu sunucuda oturum açmanız gerekiyor
 remote.no_agent_key:
   en: No SSH agent key is available. Start your SSH agent and add a key, enter a password, or choose a key file
   zh-TW: 沒有可用的 SSH 代理程式金鑰。請啟動 SSH 代理程式並加入金鑰、輸入密碼，或選擇金鑰檔
@@ -125,6 +131,7 @@ remote.no_agent_key:
   uk: Немає доступного ключа агента SSH. Запустіть агент SSH і додайте ключ, введіть пароль або виберіть файл ключа
   sk: Nie je dostupný žiadny kľúč agenta SSH. Spustite agenta SSH a pridajte kľúč, zadajte heslo alebo vyberte súbor kľúča
   cs: Není k dispozici žádný klíč agenta SSH. Spusťte agenta SSH a přidejte klíč, zadejte heslo nebo vyberte soubor klíče
+  tr: Kullanılabilir SSH aracı anahtarı yok. SSH aracınızı başlatıp bir anahtar ekleyin, parola girin veya anahtar dosyası seçin
 remote.agent_refused:
   en: The server accepted none of your SSH agent's keys. Enter a password or choose a key file
   zh-TW: 伺服器不接受 SSH 代理程式中的任何金鑰。請輸入密碼或選擇金鑰檔
@@ -143,6 +150,7 @@ remote.agent_refused:
   uk: Сервер не прийняв жодного з ключів вашого агента SSH. Введіть пароль або виберіть файл ключа
   sk: Server neprijal žiadny z kľúčov vášho agenta SSH. Zadajte heslo alebo vyberte súbor kľúča
   cs: Server nepřijal žádný z klíčů vašeho agenta SSH. Zadejte heslo nebo vyberte soubor klíče
+  tr: Sunucu SSH aracınızdaki anahtarların hiçbirini kabul etmedi. Parola girin veya anahtar dosyası seçin
 remote.login_failed:
   en: The user name or password is incorrect
   zh-TW: 使用者名稱或密碼不正確
@@ -161,6 +169,7 @@ remote.login_failed:
   uk: Неправильне ім’я користувача або пароль
   sk: Používateľské meno alebo heslo je nesprávne
   cs: Uživatelské jméno nebo heslo je nesprávné
+  tr: Kullanıcı adı veya parola yanlış
 remote.host_unknown:
   en: "First connection to this server. Check that its key fingerprint is %{fingerprint}"
   zh-TW: "第一次連線到這台伺服器，請確認它的金鑰指紋是 %{fingerprint}"
@@ -179,6 +188,7 @@ remote.host_unknown:
   uk: Перше підключення до цього сервера. Переконайтеся, що відбиток його ключа — %{fingerprint}
   sk: Prvé pripojenie k tomuto serveru. Skontrolujte, či odtlačok jeho kľúča je %{fingerprint}
   cs: První připojení k tomuto serveru. Ověřte, že otisk jeho klíče je %{fingerprint}
+  tr: Bu sunucuya ilk bağlantı. Anahtar parmak izinin %{fingerprint} olduğunu denetleyin
 remote.host_changed:
   en: "The key of %{host} has changed. Someone may be intercepting the connection; Arke did not connect"
   zh-TW: "%{host} 的金鑰變了，可能有人在攔截連線，Arke 沒有連線"
@@ -197,6 +207,7 @@ remote.host_changed:
   uk: Ключ %{host} змінився. Підключення могли перехопити; Arke не підключився
   sk: Kľúč servera %{host} sa zmenil. Niekto môže zachytávať pripojenie; Arke sa nepripojil
   cs: Klíč serveru %{host} se změnil. Připojení může někdo odposlouchávat; Arke se nepřipojil
+  tr: "%{host} sunucusunun anahtarı değişmiş. Biri bağlantıyı dinliyor olabilir; Arke bağlanmadı"
 remote.old_host_key:
   en: "This server only signs with SHA-1, which is outdated; sign in to allow it"
   zh-TW: "這台伺服器只支援過時的 SHA-1 簽章，登入時可選擇允許"
@@ -215,6 +226,7 @@ remote.old_host_key:
   uk: "Цей сервер підписує лише застарілим SHA-1; увійдіть, щоб дозволити це"
   sk: "Tento server podpisuje len zastaraným SHA-1; prihláste sa, aby ste to povolili"
   cs: "Tento server podepisuje jen zastaralým SHA-1; chcete-li to povolit, přihlaste se"
+  tr: Bu sunucu yalnızca eskimiş SHA-1 ile imzalıyor; izin vermek için oturum açın
 remote.insecure:
   en: "This connection would not be encrypted; sign in to allow it"
   zh-TW: "這個連線不會加密，登入時可選擇允許"
@@ -233,6 +245,7 @@ remote.insecure:
   uk: Це підключення не буде зашифроване; увійдіть, щоб дозволити його
   sk: Toto pripojenie by nebolo šifrované; prihláste sa, aby ste ho povolili
   cs: Toto připojení by nebylo šifrované; chcete-li to povolit, přihlaste se
+  tr: Bu bağlantı şifrelenmeyecek; izin vermek için oturum açın
 remote.bad_key:
   en: "Can't use the key file: %{reason}"
   zh-TW: "無法使用金鑰檔：%{reason}"
@@ -251,6 +264,7 @@ remote.bad_key:
   uk: "Не вдалося використати файл ключа: %{reason}"
   sk: "Súbor kľúča sa nedá použiť: %{reason}"
   cs: "Soubor klíče nelze použít: %{reason}"
+  tr: "Anahtar dosyası kullanılamıyor: %{reason}"
 remote.not_found:
   en: The item was not found on the server
   zh-TW: 伺服器上找不到這個項目
@@ -269,6 +283,7 @@ remote.not_found:
   uk: Елемент не знайдено на сервері
   sk: Položka sa na serveri nenašla
   cs: Položka nebyla na serveru nalezena
+  tr: Öğe sunucuda bulunamadı
 remote.denied:
   en: The server denied access
   zh-TW: 伺服器拒絕存取
@@ -287,6 +302,7 @@ remote.denied:
   uk: Сервер відмовив у доступі
   sk: Server odmietol prístup
   cs: Server odepřel přístup
+  tr: Sunucu erişimi reddetti
 remote.exists:
   en: An item with that name already exists
   zh-TW: 已有同名的項目
@@ -305,6 +321,7 @@ remote.exists:
   uk: Елемент з таким іменем уже існує
   sk: Položka s týmto názvom už existuje
   cs: Položka s tímto názvem již existuje
+  tr: Bu adda bir öğe zaten var
 remote.too_large:
   en: Too large to preview from the server
   zh-TW: 檔案太大，無法從伺服器預覽
@@ -323,6 +340,7 @@ remote.too_large:
   uk: Завеликий для перегляду із сервера
   sk: Príliš veľký na ukážku zo servera
   cs: Příliš velké pro náhled ze serveru
+  tr: Sunucudan önizlemek için çok büyük
 remote.cancelled:
   en: Cancelled
   zh-TW: 已取消
@@ -341,6 +359,7 @@ remote.cancelled:
   uk: Скасовано
   sk: Zrušené
   cs: Zrušeno
+  tr: İptal edildi
 remote.server:
   en: "The server reported an error: %{reason}"
   zh-TW: "伺服器回報錯誤：%{reason}"
@@ -359,6 +378,7 @@ remote.server:
   uk: "Сервер повідомив про помилку: %{reason}"
   sk: "Server ohlásil chybu: %{reason}"
   cs: "Server ohlásil chybu: %{reason}"
+  tr: "Sunucu bir hata bildirdi: %{reason}"
 remote.cert:
   en: "The server's certificate isn't trusted"
   zh-TW: 伺服器的憑證不受信任
@@ -377,6 +397,7 @@ remote.cert:
   uk: Сертифікат сервера не є довіреним
   sk: Certifikátu servera sa nedôveruje
   cs: Certifikát serveru není důvěryhodný
+  tr: Sunucunun sertifikasına güvenilmiyor
 remote.read_only:
   en: The device doesn't allow this change
   zh-TW: 裝置不允許這項變更
@@ -395,6 +416,7 @@ remote.read_only:
   uk: Пристрій не дозволяє цю зміну
   sk: Zariadenie túto zmenu nepovoľuje
   cs: Zařízení tuto změnu nepovoluje
+  tr: Aygıt bu değişikliğe izin vermiyor
 remote.unsupported:
   en: The device can't do this itself
   zh-TW: 裝置本身無法執行這項操作
@@ -413,6 +435,7 @@ remote.unsupported:
   uk: Пристрій не може виконати це самостійно
   sk: Zariadenie to samo nedokáže
   cs: Zařízení to samo nedokáže
+  tr: Aygıt bunu kendisi yapamıyor
 remote.no_space:
   en: There isn't enough free space on the device
   zh-TW: 裝置上的可用空間不足
@@ -431,6 +454,7 @@ remote.no_space:
   uk: На пристрої недостатньо вільного місця
   sk: V zariadení nie je dostatok voľného miesta
   cs: Na zařízení není dostatek volného místa
+  tr: Aygıtta yeterli boş alan yok
 remote.incomplete:
   en: The copy came out incomplete and was removed. The original is unchanged
   zh-TW: 複本不完整，已刪除。原始檔案沒有變動
@@ -449,6 +473,7 @@ remote.incomplete:
   uk: Копія вийшла неповною й була видалена. Оригінал не змінено
   sk: Kópia vyšla neúplná a bola odstránená. Originál zostal nezmenený
   cs: Kopie byla neúplná a byla odstraněna. Originál zůstal beze změny
+  tr: Kopya eksik oluştu ve kaldırıldı. Özgün dosya değişmedi
 remote.left_behind:
   en: "“%{name}” may be incomplete on the device and couldn't be removed. Delete it there"
   zh-TW: "裝置上的「%{name}」可能不完整，且無法刪除。請在裝置上刪除它"
@@ -467,6 +492,7 @@ remote.left_behind:
   uk: "«%{name}» на пристрої може бути неповним, і його не вдалося видалити. Видаліть його там"
   sk: "„%{name}“ môže byť v zariadení neúplný a nepodarilo sa ho odstrániť. Odstráňte ho tam"
   cs: Položka „%{name}“ může být na zařízení neúplná a nepodařilo se ji odstranit. Odstraňte ji tam
+  tr: "“%{name}” aygıtta eksik kalmış olabilir ve kaldırılamadı. Orada silin"
 remote.locked:
   en: The phone denied access. Unlock it and choose File transfer on it
   zh-TW: 手機拒絕存取。請解鎖手機，並在手機上選擇「檔案傳輸」
@@ -485,6 +511,7 @@ remote.locked:
   uk: Телефон відмовив у доступі. Розблокуйте його й виберіть на ньому «Передавання файлів»
   sk: Telefón odmietol prístup. Odomknite ho a vyberte na ňom Prenos súborov
   cs: Telefon odepřel přístup. Odemkněte jej a vyberte na něm Přenos souborů
+  tr: Telefon erişimi reddetti. Kilidini açın ve telefonda Dosya aktarımı seçeneğini seçin
 remote.device_gone:
   en: The device was disconnected
   zh-TW: 裝置已中斷連線
@@ -503,6 +530,7 @@ remote.device_gone:
   uk: Пристрій відключено
   sk: Zariadenie bolo odpojené
   cs: Zařízení bylo odpojeno
+  tr: Aygıtın bağlantısı kesildi
 remote.device_silent:
   en: The device isn't answering. Unlock it, then unplug it and plug it in again
   zh-TW: 裝置沒有回應。請解鎖裝置，拔掉傳輸線後再重新插上
@@ -521,3 +549,4 @@ remote.device_silent:
   uk: Пристрій не відповідає. Розблокуйте його, потім від’єднайте й під’єднайте знову
   sk: Zariadenie neodpovedá. Odomknite ho, potom ho odpojte a znova pripojte
   cs: Zařízení neodpovídá. Odemkněte je, poté odpojte a znovu připojte
+  tr: Aygıt yanıt vermiyor. Kilidini açın, sonra çıkarıp yeniden takın

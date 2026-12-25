@@ -24,6 +24,7 @@ confirm.recycle_title_trash:
   uk: Перемістити до смітника?
   sk: Presunúť do Koša?
   cs: Přesunout do Koše?
+  tr: "Çöp Kutusu'na taşınsın mı?"
 confirm.recycle_one_trash:
   en: "“%{name}” will be moved to the Trash."
   zh-TW: "「%{name}」會移到垃圾桶。"
@@ -42,6 +43,7 @@ confirm.recycle_one_trash:
   uk: "«%{name}» буде переміщено до смітника."
   sk: "„%{name}“ sa presunie do Koša."
   cs: Položka „%{name}“ bude přesunuta do Koše.
+  tr: "“%{name}” Çöp Kutusu'na taşınacak."
 confirm.recycle_many_trash:
   en: "%{count} items will be moved to the Trash."
   zh-TW: "%{count} 個項目會移到垃圾桶。"
@@ -60,6 +62,7 @@ confirm.recycle_many_trash:
   uk: "До смітника буде переміщено елементів: %{count}."
   sk: "Položky, ktoré sa presunú do Koša: %{count}."
   cs: "Do Koše bude přesunuto položek: %{count}."
+  tr: "%{count} öğe Çöp Kutusu'na taşınacak."
 confirm.recycle_ok_trash:
   en: "Move to Trash"
   zh-TW: "移到垃圾桶"
@@ -78,6 +81,7 @@ confirm.recycle_ok_trash:
   uk: Перемістити до смітника
   sk: Presunúť do Koša
   cs: Přesunout do Koše
+  tr: "Çöp Kutusu'na taşı"
 fail.no_recycle_bin_trash:
   en: "“%{name}” can't go to the Trash"
   zh-TW: "「%{name}」無法移到垃圾桶"
@@ -96,6 +100,7 @@ fail.no_recycle_bin_trash:
   uk: "«%{name}» не можна перемістити до смітника"
   sk: "„%{name}“ sa nemôže dostať do Koša"
   cs: Položku „%{name}“ nelze přesunout do Koše
+  tr: "“%{name}” Çöp Kutusu'na gönderilemiyor"
 fail.too_big_for_bin_trash:
   en: "“%{name}” is too big for the Trash"
   zh-TW: "「%{name}」太大，無法放進垃圾桶"
@@ -114,6 +119,7 @@ fail.too_big_for_bin_trash:
   uk: "«%{name}» завеликий для смітника"
   sk: "„%{name}“ je pre Kôš príliš veľký"
   cs: Položka „%{name}“ je pro Koš příliš velká
+  tr: "“%{name}” Çöp Kutusu için çok büyük"
 fail.partly_deleted_trash:
   en: "“%{name}” was only partly deleted; what's left of it is still in the Trash"
   zh-TW: "「%{name}」只刪了一部分，剩下的仍在垃圾桶中"
@@ -132,6 +138,7 @@ fail.partly_deleted_trash:
   uk: "«%{name}» видалено лише частково; те, що лишилося, і далі в смітнику"
   sk: "„%{name}“ sa odstránil iba čiastočne; zvyšok je stále v Koši"
   cs: Položka „%{name}“ byla odstraněna jen částečně; zbytek je stále v Koši
+  tr: "“%{name}” yalnızca kısmen silindi; kalanı hâlâ Çöp Kutusu'nda"
 fail.why_no_bin_trash:
   en: can't go to the Trash
   zh-TW: 無法移到垃圾桶
@@ -150,6 +157,7 @@ fail.why_no_bin_trash:
   uk: не можна перемістити до смітника
   sk: nemôže sa dostať do Koša
   cs: nelze přesunout do Koše
+  tr: "Çöp Kutusu'na gönderilemiyor"
 confirm.no_bin_one_trash:
   en: "“%{name}” is on a drive without Trash, so it will be permanently deleted. This can't be undone."
   zh-TW: "「%{name}」所在的磁碟沒有垃圾桶，會永久刪除，無法復原。"
@@ -168,6 +176,7 @@ confirm.no_bin_one_trash:
   uk: "«%{name}» на диску без смітника, тому його буде видалено безповоротно. Скасувати це неможливо."
   sk: "„%{name}“ je na jednotke bez Koša, preto sa odstráni natrvalo. Túto akciu nie je možné vrátiť späť."
   cs: Položka „%{name}“ je na disku bez Koše, takže bude odstraněna trvale. Tuto akci nelze vrátit zpět.
+  tr: "“%{name}” Çöp Kutusu olmayan bir sürücüde; bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz."
 confirm.no_bin_many_trash:
   en: "%{count} items are on a drive without Trash, so they will be permanently deleted. This can't be undone."
   zh-TW: "有 %{count} 個項目所在的磁碟沒有垃圾桶，會永久刪除，無法復原。"
@@ -186,6 +195,7 @@ confirm.no_bin_many_trash:
   uk: "Елементи на диску без смітника буде видалено безповоротно: %{count}. Скасувати це неможливо."
   sk: "Položky sú na jednotke bez Koša, preto sa odstránia natrvalo (počet: %{count}). Túto akciu nie je možné vrátiť späť."
   cs: Položky (%{count}) jsou na disku bez Koše, takže budou odstraněny trvale. Tuto akci nelze vrátit zpět.
+  tr: "%{count} öğe Çöp Kutusu olmayan bir sürücüde; bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz."
 confirm.too_big_one_trash:
   en: "“%{name}” is too big for the Trash, so it can only be deleted permanently. This can't be undone."
   zh-TW: "「%{name}」太大，無法放進垃圾桶，只能永久刪除，無法復原。"
@@ -204,6 +214,7 @@ confirm.too_big_one_trash:
   uk: "«%{name}» завеликий для смітника, тому його можна лише видалити безповоротно. Скасувати це неможливо."
   sk: "„%{name}“ je pre Kôš príliš veľký, preto ho možno iba odstrániť natrvalo. Túto akciu nie je možné vrátiť späť."
   cs: Položka „%{name}“ je pro Koš příliš velká, lze ji proto odstranit pouze trvale. Tuto akci nelze vrátit zpět.
+  tr: "“%{name}” Çöp Kutusu için çok büyük; yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz."
 confirm.too_big_many_trash:
   en: "%{count} items are too big for the Trash, so they can only be deleted permanently. This can't be undone."
   zh-TW: "有 %{count} 個項目太大，無法放進垃圾桶，只能永久刪除，無法復原。"
@@ -222,6 +233,7 @@ confirm.too_big_many_trash:
   uk: "Елементи, завеликі для смітника, можна лише видалити безповоротно: %{count}. Скасувати це неможливо."
   sk: "Položky sú pre Kôš príliš veľké, preto ich možno iba odstrániť natrvalo (počet: %{count}). Túto akciu nie je možné vrátiť späť."
   cs: Položky (%{count}) jsou pro Koš příliš velké, lze je proto odstranit pouze trvale. Tuto akci nelze vrátit zpět.
+  tr: "%{count} öğe Çöp Kutusu için çok büyük; yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz."
 confirm.no_bin_others_one_trash:
   en: "The other item goes to the Trash."
   zh-TW: "另外 %{count} 個項目會移到垃圾桶。"
@@ -240,6 +252,7 @@ confirm.no_bin_others_one_trash:
   uk: Інший елемент буде переміщено до смітника.
   sk: Druhá položka ide do Koša.
   cs: Druhá položka přejde do Koše.
+  tr: "Diğer öğe Çöp Kutusu'na gider."
 confirm.no_bin_others_other_trash:
   en: "The other %{count} items go to the Trash."
   zh-TW: "另外 %{count} 個項目會移到垃圾桶。"
@@ -258,6 +271,7 @@ confirm.no_bin_others_other_trash:
   uk: "Інші елементи буде переміщено до смітника: %{count}."
   sk: "Ostatné položky idú do Koša (počet: %{count})."
   cs: Ostatní položky přejdou do Koše (%{count}).
+  tr: "Diğer %{count} öğe Çöp Kutusu'na gider."
 confirm.bin_some_title_trash:
   en: "Some items don't fit in the Trash"
   zh-TW: "有些項目放不進垃圾桶"
@@ -276,6 +290,7 @@ confirm.bin_some_title_trash:
   uk: "Деякі елементи не вміщаються в смітник"
   sk: Niektoré položky sa nezmestia do Koša
   cs: Některé položky se do Koše nevejdou
+  tr: "Bazı öğeler Çöp Kutusu'na sığmıyor"
 confirm.bin_none_trash:
   en: "None of the %{count} items fit in the Trash, so they can only be deleted permanently. This can't be undone."
   zh-TW: "%{count} 個項目都放不進垃圾桶，只能永久刪除，無法復原。"
@@ -294,6 +309,7 @@ confirm.bin_none_trash:
   uk: "Жоден з елементів (%{count}) не вміщається в смітник, тому їх можна лише видалити безповоротно. Скасувати це неможливо."
   sk: "Žiadna z položiek sa nezmestí do Koša (počet: %{count}), preto ich možno iba odstrániť natrvalo. Túto akciu nie je možné vrátiť späť."
   cs: Žádná z položek (%{count}) se do Koše nevejde, lze je proto odstranit pouze trvale. Tuto akci nelze vrátit zpět.
+  tr: "%{count} öğenin hiçbiri Çöp Kutusu'na sığmıyor; yalnızca kalıcı olarak silinebilirler. Bu işlem geri alınamaz."
 notice.recycled_one_trash:
   en: "Moved to Trash"
   zh-TW: "已移到垃圾桶"
@@ -312,6 +328,7 @@ notice.recycled_one_trash:
   uk: Переміщено до смітника
   sk: Presunuté do Koša
   cs: Přesunuto do Koše
+  tr: "Çöp Kutusu'na taşındı"
 notice.recycled_other_trash:
   en: "Moved %{count} items to Trash"
   zh-TW: "已將 %{count} 個項目移到垃圾桶"
@@ -330,6 +347,7 @@ notice.recycled_other_trash:
   uk: "Переміщено до смітника елементів: %{count}"
   sk: "Položky presunuté do Koša: %{count}"
   cs: "Položky přesunuté do Koše: %{count}"
+  tr: "%{count} öğe Çöp Kutusu'na taşındı"
 op.recycle_trash:
   en: "Move to Trash"
   zh-TW: "移到垃圾桶"
@@ -348,6 +366,7 @@ op.recycle_trash:
   uk: Перемістити до смітника
   sk: Presunúť do Koša
   cs: Přesunout do Koše
+  tr: "Çöp Kutusu'na taşıma"
 recycle.title_trash:
   en: "Trash"
   zh-TW: "垃圾桶"
@@ -366,6 +385,7 @@ recycle.title_trash:
   uk: Смітник
   sk: Kôš
   cs: Koš
+  tr: Çöp Kutusu
 recycle.search_placeholder_trash:
   en: "Search Trash"
   zh-TW: "搜尋垃圾桶"
@@ -384,6 +404,7 @@ recycle.search_placeholder_trash:
   uk: Пошук у смітнику
   sk: Hľadať v Koši
   cs: Hledat v Koši
+  tr: "Çöp Kutusu'nda ara"
 recycle.empty_trash:
   en: "The Trash is empty"
   zh-TW: "垃圾桶是空的"
@@ -402,6 +423,7 @@ recycle.empty_trash:
   uk: Смітник порожній
   sk: Kôš je prázdny
   cs: Koš je prázdný
+  tr: Çöp Kutusu boş
 recycle.empty_bin_trash:
   en: "Empty Trash"
   zh-TW: "清空垃圾桶"
@@ -420,6 +442,7 @@ recycle.empty_bin_trash:
   uk: Очистити смітник
   sk: Vyprázdniť Kôš
   cs: Vysypat Koš
+  tr: "Çöp Kutusu'nu boşalt"
 recycle.confirm_empty_title_trash:
   en: "Empty the Trash?"
   zh-TW: "清空垃圾桶？"
@@ -438,6 +461,7 @@ recycle.confirm_empty_title_trash:
   uk: Очистити смітник?
   sk: Vyprázdniť Kôš?
   cs: Vysypat Koš?
+  tr: Çöp Kutusu boşaltılsın mı?
 ops.recycle_one_trash:
   en: "Move “%{name}” to Trash"
   zh-TW: "將「%{name}」移到垃圾桶"
@@ -456,6 +480,7 @@ ops.recycle_one_trash:
   uk: Перемістити «%{name}» до смітника
   sk: Presunúť „%{name}“ do Koša
   cs: Přesunout „%{name}“ do Koše
+  tr: "“%{name}” Çöp Kutusu'na taşınıyor"
 ops.recycle_many_trash:
   en: "Move “%{name}” and others to Trash (%{count} items)"
   zh-TW: "將「%{name}」等 %{count} 項移到垃圾桶"
@@ -474,6 +499,7 @@ ops.recycle_many_trash:
   uk: "Перемістити «%{name}» та інші до смітника (елементів: %{count})"
   sk: "Presunúť „%{name}“ a ďalšie do Koša (položky: %{count})"
   cs: "Přesunout „%{name}“ a další do Koše (položky: %{count})"
+  tr: "“%{name}” ve diğerleri Çöp Kutusu'na taşınıyor (%{count} öğe)"
 settings.fast_recycle_trash:
   en: "Fast Trash"
   zh-TW: "快速丟垃圾桶"
@@ -492,6 +518,7 @@ settings.fast_recycle_trash:
   uk: Швидкий смітник
   sk: Rýchly Kôš
   cs: Rychlý Koš
+  tr: Hızlı Çöp Kutusu
 settings.confirm_recycle_trash:
   en: "Ask before moving to the Trash"
   zh-TW: "移到垃圾桶前先確認"
@@ -510,6 +537,7 @@ settings.confirm_recycle_trash:
   uk: Питати перед переміщенням до смітника
   sk: Pýtať sa pred presunutím do Koša
   cs: Zeptat se před přesunem do Koše
+  tr: "Çöp Kutusu'na taşımadan önce sor"
 settings.recycle_pinned_trash:
   en: "Trash in favorites"
   zh-TW: "垃圾桶放在最愛"
@@ -528,6 +556,7 @@ settings.recycle_pinned_trash:
   uk: Смітник у вибраному
   sk: Kôš v obľúbených
   cs: Koš v oblíbených
+  tr: Sık Kullanılanlarda Çöp Kutusu
 sidebar.recycle_on_home_trash:
   en: "The Trash is on the Home page now, next to the drives."
   zh-TW: "垃圾桶現在在首頁，就在磁碟旁邊。"
@@ -546,3 +575,4 @@ sidebar.recycle_on_home_trash:
   uk: Смітник тепер на Головній, поруч із дисками.
   sk: Kôš je teraz na domovskej stránke, vedľa jednotiek.
   cs: Koš je nyní na úvodní stránce, vedle disků.
+  tr: Çöp Kutusu artık Giriş sayfasında, sürücülerin yanında.

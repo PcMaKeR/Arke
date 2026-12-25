@@ -23,6 +23,7 @@ settings.title:
   uk: Налаштування
   sk: Nastavenia
   cs: Nastavení
+  tr: Ayarlar
 settings.find_setting:
   en: Find a setting
   zh-TW: 尋找設定
@@ -41,6 +42,7 @@ settings.find_setting:
   uk: Знайти налаштування
   sk: Nájsť nastavenie
   cs: Najít nastavení
+  tr: Ayar bul
 settings.menu:
   en: Settings
   zh-TW: 設定
@@ -59,6 +61,7 @@ settings.menu:
   uk: Налаштування
   sk: Nastavenia
   cs: Nastavení
+  tr: Ayarlar
 settings.appearance:
   en: Appearance
   zh-TW: 外觀
@@ -77,6 +80,7 @@ settings.appearance:
   uk: Оформлення
   sk: Vzhľad
   cs: Vzhled
+  tr: Görünüm
 settings.theme:
   en: Theme
   zh-TW: 主題
@@ -95,6 +99,7 @@ settings.theme:
   uk: Тема
   sk: Motív
   cs: Motiv
+  tr: Tema
 settings.theme_desc:
   en: "Light, dark, or follow Windows"
   zh-TW: "淺色、深色，或跟隨 Windows"
@@ -113,6 +118,7 @@ settings.theme_desc:
   uk: Світла, темна або як у Windows
   sk: Svetlý, tmavý alebo podľa systému Windows
   cs: Světlý, tmavý nebo podle Windows
+  tr: "Açık, koyu veya Windows'u izle"
 settings.theme_system:
   en: System
   zh-TW: "跟隨系統"
@@ -131,6 +137,7 @@ settings.theme_system:
   pl: Systemowy
   sk: Systémový
   cs: Systémový
+  tr: Sistem
 settings.theme_light:
   en: Light
   zh-TW: 淺色
@@ -149,6 +156,7 @@ settings.theme_light:
   uk: Світла
   sk: Svetlý
   cs: Světlý
+  tr: Açık
 settings.theme_dark:
   en: Dark
   zh-TW: 深色
@@ -167,6 +175,7 @@ settings.theme_dark:
   uk: Темна
   sk: Tmavý
   cs: Tmavý
+  tr: Koyu
 settings.group_colors:
   en: "Theme and color"
   zh-TW: "主題與顏色"
@@ -185,6 +194,7 @@ settings.group_colors:
   uk: Тема й колір
   sk: Motív a farba
   cs: Motiv a barva
+  tr: Tema ve renk
 settings.group_details:
   en: "Details view"
   zh-TW: "詳細資料檢視"
@@ -203,6 +213,7 @@ settings.group_details:
   uk: Докладне подання
   sk: Zobrazenie podrobností
   cs: Zobrazení Podrobnosti
+  tr: Ayrıntılar görünümü
 settings.accent:
   en: Accent color
   zh-TW: 強調色
@@ -221,6 +232,7 @@ settings.accent:
   uk: Акцентний колір
   sk: Farba zvýraznenia
   cs: Barva zvýraznění
+  tr: Vurgu rengi
 settings.accent_desc:
   en: "Selection, focus and buttons"
   zh-TW: "選取、焦點與按鈕"
@@ -239,6 +251,7 @@ settings.accent_desc:
   uk: Виділення, фокус і кнопки
   sk: Výber, fokus a tlačidlá
   cs: Výběr, fokus a tlačítka
+  tr: Seçim, odak ve düğmeler
 settings.accent_windows:
   en: Windows
   zh-TW: "跟隨 Windows"
@@ -257,6 +270,7 @@ settings.accent_windows:
   uk: Як у Windows
   sk: Windows
   cs: Windows
+  tr: Windows
 settings.custom:
   en: Custom
   zh-TW: 自訂
@@ -275,6 +289,7 @@ settings.custom:
   uk: Користувацький
   sk: Vlastná
   cs: Vlastní
+  tr: Özel
 settings.tint:
   en: "Background tint"
   zh-TW: "背景色調"
@@ -293,6 +308,7 @@ settings.tint:
   uk: Відтінок фону
   sk: Odtieň pozadia
   cs: Odstín pozadí
+  tr: Arka plan tonu
 settings.tint_desc:
   en: "Color of the sidebar and top bar"
   zh-TW: "側邊欄與頂列的底色"
@@ -311,6 +327,7 @@ settings.tint_desc:
   uk: Колір бічної панелі й верхнього рядка
   sk: Farba bočného a horného panela
   cs: Barva bočního a horního panelu
+  tr: Kenar çubuğu ve üst çubuğun rengi
 tint.none:
   en: Default
   zh-TW: 預設
@@ -329,6 +346,7 @@ tint.none:
   uk: За замовчуванням
   sk: Predvolený
   cs: Výchozí
+  tr: Varsayılan
 tint.accent:
   en: Match accent
   zh-TW: "跟隨強調色"
@@ -347,6 +365,7 @@ tint.accent:
   uk: Як акцентний колір
   sk: Prispôsobiť zvýrazneniu
   cs: Podle zvýraznění
+  tr: Vurguyla eşleştir
 tint.paper:
   en: Sidebar like the files area
   zh-TW: 側邊欄與檔案區同色
@@ -365,6 +384,7 @@ tint.paper:
   uk: Бічна панель як область файлів
   sk: Bočný panel ako oblasť súborov
   cs: Boční panel jako oblast souborů
+  tr: Kenar çubuğu dosya alanı gibi
 tint.white:
   en: White files area
   zh-TW: 檔案區純白
@@ -383,6 +403,7 @@ tint.white:
   uk: Біла область файлів
   sk: Biela oblasť súborov
   cs: Bílá oblast souborů
+  tr: Beyaz dosya alanı
 settings.theme_gray:
   en: Dark gray
   zh-TW: 深灰
@@ -401,6 +422,7 @@ settings.theme_gray:
   uk: Темно-сіра
   sk: Tmavosivý
   cs: Tmavě šedý
+  tr: Koyu gri
 settings.theme_pure_black:
   en: Pure black
   zh-TW: 純黑
@@ -419,6 +441,7 @@ settings.theme_pure_black:
   uk: Чисто чорна
   sk: Čistá čierna
   cs: Čistě černá
+  tr: Saf siyah
 settings.pure_black_note:
   en: "Leaves out the window background and tint"
   zh-TW: "不套用背景質感與背景色調"
@@ -437,6 +460,7 @@ settings.pure_black_note:
   uk: Без фону вікна та відтінку
   sk: Bez pozadia okna a odtieňa
   cs: Bez pozadí okna a odstínu
+  tr: Pencere arka planını ve tonu kullanmaz
 settings.dark_style:
   en: Dark style
   zh-TW: 深色樣式
@@ -455,6 +479,7 @@ settings.dark_style:
   uk: Темний стиль
   sk: Tmavý štýl
   cs: Tmavý styl
+  tr: Koyu stil
 settings.dark_style_note:
   en: "Used with Dark and System"
   zh-TW: "選深色或跟隨系統時套用"
@@ -473,6 +498,7 @@ settings.dark_style_note:
   uk: Застосовується з параметрами «Темна» та «Система»
   sk: Používa sa s tmavým a systémovým motívom
   cs: Používá se u motivu Tmavý a Systémový
+  tr: Koyu ve Sistem ile kullanılır
 settings.backdrop:
   en: Window background
   zh-TW: 背景質感
@@ -491,6 +517,7 @@ settings.backdrop:
   uk: Фон вікна
   sk: Pozadie okna
   cs: Pozadí okna
+  tr: Pencere arka planı
 settings.backdrop_desc:
   en: "Sidebar and top bar"
   zh-TW: "側邊欄與頂列"
@@ -509,6 +536,7 @@ settings.backdrop_desc:
   uk: Бічна панель і верхній рядок
   sk: Bočný a horný panel
   cs: Boční a horní panel
+  tr: Kenar çubuğu ve üst çubuk
 settings.material:
   en: "Background material"
   zh-TW: "背景材質"
@@ -527,6 +555,7 @@ settings.material:
   uk: Матеріал фону
   sk: Materiál pozadia
   cs: Materiál pozadí
+  tr: Arka plan malzemesi
 settings.material_desc:
   en: "Transparency of the sidebar and top bar"
   zh-TW: "側邊欄與頂列的透明效果"
@@ -545,6 +574,7 @@ settings.material_desc:
   uk: Прозорість бічної панелі й верхнього рядка
   sk: Priehľadnosť bočného a horného panela
   cs: Průhlednost bočního a horního panelu
+  tr: Kenar çubuğu ve üst çubuğun saydamlığı
 material.mica:
   en: Mica
   zh-TW: Mica
@@ -563,6 +593,7 @@ material.mica:
   uk: Mica
   sk: Mica
   cs: Mica
+  tr: Mica
 material.mica_alt:
   en: Mica Alt
   zh-TW: Mica Alt
@@ -581,6 +612,7 @@ material.mica_alt:
   uk: Mica Alt
   sk: Mica Alt
   cs: Mica Alt
+  tr: Mica Alt
 material.acrylic:
   en: Acrylic
   zh-TW: 壓克力（半透明）
@@ -599,6 +631,7 @@ material.acrylic:
   uk: Акрил
   sk: Acrylic
   cs: Acrylic
+  tr: Akrilik
 material.solid:
   en: Solid
   zh-TW: 實色
@@ -617,6 +650,7 @@ material.solid:
   uk: Цільний
   sk: Plný
   cs: Plný
+  tr: Düz
 accent.arke:
   en: Arke orange
   zh-TW: Arke 橘
@@ -635,6 +669,7 @@ accent.arke:
   uk: Помаранчевий Arke
   sk: Oranžová Arke
   cs: Oranžová Arke
+  tr: Arke turuncusu
 accent.blue:
   en: Blue
   zh-TW: "藍色"
@@ -653,6 +688,7 @@ accent.blue:
   uk: Синій
   sk: Modrá
   cs: Modrá
+  tr: Mavi
 accent.indigo:
   en: Indigo
   zh-TW: "靛藍色"
@@ -671,6 +707,7 @@ accent.indigo:
   uk: Індиго
   sk: Indigová
   cs: Indigo
+  tr: Çivit mavisi
 accent.purple:
   en: Purple
   zh-TW: "紫色"
@@ -689,6 +726,7 @@ accent.purple:
   uk: Фіолетовий
   sk: Fialová
   cs: Fialová
+  tr: Mor
 accent.pink:
   en: Pink
   zh-TW: "桃紅色"
@@ -707,6 +745,7 @@ accent.pink:
   uk: Рожевий
   sk: Ružová
   cs: Růžová
+  tr: Pembe
 accent.red:
   en: Red
   zh-TW: "紅色"
@@ -725,6 +764,7 @@ accent.red:
   uk: Червоний
   sk: Červená
   cs: Červená
+  tr: Kırmızı
 accent.amber:
   en: Amber
   zh-TW: "琥珀色"
@@ -743,6 +783,7 @@ accent.amber:
   uk: Бурштиновий
   sk: Jantárová
   cs: Jantarová
+  tr: Kehribar
 accent.green:
   en: Green
   zh-TW: "綠色"
@@ -761,6 +802,7 @@ accent.green:
   uk: Зелений
   sk: Zelená
   cs: Zelená
+  tr: Yeşil
 accent.teal:
   en: Teal
   zh-TW: "青色"
@@ -779,6 +821,7 @@ accent.teal:
   uk: Бірюзовий
   sk: Modrozelená
   cs: Modrozelená
+  tr: Deniz yeşili
 accent.graphite:
   en: Graphite
   zh-TW: "石墨色"
@@ -797,6 +840,7 @@ accent.graphite:
   uk: Графітовий
   sk: Grafitová
   cs: Grafitová
+  tr: Grafit
 settings.font:
   en: Font
   zh-TW: 字體
@@ -815,6 +859,7 @@ settings.font:
   uk: Шрифт
   sk: Písmo
   cs: Písmo
+  tr: Yazı tipi
 settings.font_sample:
   en: "Arke File Explorer Aa 123"
   zh-TW: "Arke 檔案總管 Aa 123"
@@ -833,6 +878,7 @@ settings.font_sample:
   uk: Arke Файловий провідник Aa 123
   sk: Arke Prieskumník Aa 123
   cs: Arke Průzkumník souborů Aa 123
+  tr: Arke Dosya Gezgini Aa 123
 settings.font_default:
   en: Default
   zh-TW: 預設
@@ -851,6 +897,7 @@ settings.font_default:
   uk: За замовчуванням
   sk: Predvolené
   cs: Výchozí
+  tr: Varsayılan
 settings.background:
   en: Background image
   zh-TW: 背景圖片
@@ -869,6 +916,7 @@ settings.background:
   uk: Фонове зображення
   sk: Obrázok na pozadí
   cs: Obrázek na pozadí
+  tr: Arka plan resmi
 settings.background_desc:
   en: "Shown behind the file list"
   zh-TW: "顯示在檔案清單後面"
@@ -887,6 +935,7 @@ settings.background_desc:
   uk: Показується за списком файлів
   sk: Zobrazuje sa za zoznamom súborov
   cs: Zobrazuje se za seznamem souborů
+  tr: Dosya listesinin arkasında gösterilir
 settings.background_none:
   en: None
   zh-TW: 無
@@ -905,6 +954,7 @@ settings.background_none:
   uk: Немає
   sk: Žiadny
   cs: Žádný
+  tr: Yok
 settings.background_path:
   en: "Paste an image path and press Enter"
   zh-TW: "貼上圖片路徑後按 Enter"
@@ -923,6 +973,7 @@ settings.background_path:
   uk: Вставте шлях до зображення й натисніть Enter
   sk: Prilepte cestu k obrázku a stlačte Enter
   cs: Vložte cestu k obrázku a stiskněte Enter
+  tr: "Bir resim yolu yapıştırıp Enter'a basın"
 settings.background_clear:
   en: Clear
   zh-TW: 清除
@@ -941,6 +992,7 @@ settings.background_clear:
   uk: Очистити
   sk: Vymazať
   cs: Vymazat
+  tr: Temizle
 settings.background_opacity:
   en: "Opacity"
   zh-TW: "不透明度"
@@ -959,6 +1011,7 @@ settings.background_opacity:
   uk: Прозорість
   sk: Nepriehľadnosť
   cs: Průhlednost
+  tr: Opaklık
 settings.browse:
   en: "Browse…"
   zh-TW: "瀏覽…"
@@ -977,6 +1030,7 @@ settings.browse:
   uk: Вибрати…
   sk: Prehľadávať…
   cs: Procházet…
+  tr: Gözat…
 settings.chosen_folder:
   en: A folder you choose
   zh-TW: 指定的資料夾
@@ -995,6 +1049,7 @@ settings.chosen_folder:
   uk: Вибрана папка
   sk: Priečinok, ktorý vyberiete
   cs: Vámi vybraná složka
+  tr: Seçtiğiniz bir klasör
 settings.folder_to_open:
   en: Folder to open
   zh-TW: 要開啟的資料夾
@@ -1013,6 +1068,7 @@ settings.folder_to_open:
   uk: Папка для відкриття
   sk: Priečinok na otvorenie
   cs: Složka k otevření
+  tr: Açılacak klasör
 settings.background_pick_title:
   en: Choose a background image
   zh-TW: 選擇背景圖片
@@ -1031,6 +1087,7 @@ settings.background_pick_title:
   uk: Виберіть фонове зображення
   sk: Vyberte obrázok na pozadí
   cs: Vyberte obrázek na pozadí
+  tr: Arka plan resmi seçin
 settings.filter_images:
   en: Images
   zh-TW: 圖片
@@ -1049,6 +1106,7 @@ settings.filter_images:
   uk: Зображення
   sk: Obrázky
   cs: Obrázky
+  tr: Resimler
 settings.background_unreadable:
   en: "Can't read this image"
   zh-TW: 無法讀取這張圖片
@@ -1067,6 +1125,7 @@ settings.background_unreadable:
   uk: Не вдалося прочитати це зображення
   sk: Tento obrázok sa nedá prečítať
   cs: Tento obrázek nelze přečíst
+  tr: Bu resim okunamıyor
 settings.background_preview:
   en: "Preview on the left: the file list over the image at this opacity"
   zh-TW: "左邊是預覽：檔案清單疊在這個不透明度的圖片上"
@@ -1085,6 +1144,7 @@ settings.background_preview:
   uk: "Ліворуч попередній перегляд: список файлів над зображенням із цією непрозорістю"
   sk: "Ukážka vľavo: zoznam súborov nad obrázkom pri tejto nepriehľadnosti"
   cs: "Náhled vlevo: seznam souborů nad obrázkem při této neprůhlednosti"
+  tr: "Solda önizleme: bu opaklıktaki resmin üzerinde dosya listesi"
 settings.background_hint:
   en: "You can also right-click an image › Set as Arke background"
   zh-TW: "也可以在圖片上按右鍵 →「設為 Arke 背景」"
@@ -1103,6 +1163,7 @@ settings.background_hint:
   uk: Також можна клацнути зображення правою кнопкою › Зробити фоном Arke
   sk: Môžete tiež kliknúť pravým tlačidlom na obrázok › Nastaviť ako pozadie Arke
   cs: Můžete také kliknout pravým tlačítkem na obrázek › Nastavit jako pozadí Arke
+  tr: Bir resme sağ tıklayıp › Arke arka planı olarak ayarla seçeneğini de kullanabilirsiniz
 settings.checkboxes:
   en: Item check boxes
   zh-TW: 顯示核取方塊
@@ -1121,6 +1182,7 @@ settings.checkboxes:
   uk: Прапорці вибору
   sk: Začiarkavacie polia položiek
   cs: Zaškrtávací políčka položek
+  tr: Öğe onay kutuları
 settings.checkboxes_desc:
   en: "Select several items without holding Ctrl"
   zh-TW: "不按 Ctrl 也能用滑鼠多選"
@@ -1139,6 +1201,7 @@ settings.checkboxes_desc:
   uk: Вибирайте кілька елементів, не утримуючи Ctrl
   sk: Vyberajte viac položiek bez držania klávesu Ctrl
   cs: Vybírejte více položek bez přidržení Ctrl
+  tr: Ctrl tuşunu basılı tutmadan birden çok öğe seçin
 settings.status_chip:
   en: "Status bar under the list"
   zh-TW: "在清單下方顯示狀態列"
@@ -1157,6 +1220,7 @@ settings.status_chip:
   uk: Рядок стану під списком
   sk: Stavový riadok pod zoznamom
   cs: Stavový řádek pod seznamem
+  tr: Listenin altında durum çubuğu
 checks.select_all:
   en: Select all
   zh-TW: 全選
@@ -1175,6 +1239,7 @@ checks.select_all:
   uk: Вибрати все
   sk: Vybrať všetko
   cs: Vybrat vše
+  tr: Tümünü seç
 settings.group_rows:
   en: "Group items"
   zh-TW: "分組顯示"
@@ -1193,6 +1258,7 @@ settings.group_rows:
   uk: Групувати елементи
   sk: Zoskupovať položky
   cs: Seskupit položky
+  tr: Öğeleri gruplandır
 settings.details_tree:
   en: "Expand folders in the list"
   zh-TW: "在清單中展開資料夾"
@@ -1211,6 +1277,7 @@ settings.details_tree:
   uk: Розгортати папки в списку
   sk: Rozbaľovať priečinky v zozname
   cs: Rozbalovat složky v seznamu
+  tr: Listede klasörleri genişlet
 settings.details_tree_desc:
   en: "In Details view, the arrow next to a folder lists its contents right below it. → and ← expand and collapse"
   zh-TW: "詳細資料檢視中，點資料夾旁的箭頭就在下方列出內容。→ 和 ← 展開或收合"
@@ -1229,6 +1296,7 @@ settings.details_tree_desc:
   uk: У поданні «Подробиці» стрілка біля папки показує її вміст одразу під нею. → і ← розгортають і згортають
   sk: V zobrazení podrobností šípka vedľa priečinka zobrazí jeho obsah hneď pod ním. → a ← rozbaľujú a zbaľujú
   cs: V zobrazení Podrobnosti šipka vedle složky zobrazí její obsah přímo pod ní. → a ← rozbalují a sbalují
+  tr: Ayrıntılar görünümünde klasörün yanındaki ok, içindekileri hemen altında listeler. → genişletir, ← daraltır
 settings.context_menu:
   en: Context menu
   zh-TW: 右鍵選單
@@ -1247,6 +1315,7 @@ settings.context_menu:
   uk: Контекстне меню
   sk: Kontextová ponuka
   cs: Místní nabídka
+  tr: Bağlam menüsü
 menupref.pinned_title:
   en: Pinned Windows commands
   zh-TW: 釘到主選單的 Windows 命令
@@ -1265,6 +1334,7 @@ menupref.pinned_title:
   uk: Закріплені команди Windows
   sk: Pripnuté príkazy systému Windows
   cs: Připnuté příkazy Windows
+  tr: Sabitlenmiş Windows komutları
 menupref.pinned_desc:
   en: "In More options, click the pin next to a command or submenu to show it in the main menu"
   zh-TW: "在「更多選項」中按命令或子選單旁的圖釘，就會顯示在主選單"
@@ -1283,6 +1353,7 @@ menupref.pinned_desc:
   uk: У пункті «Додаткові параметри» клацніть значок закріплення біля команди чи підменю, щоб показати її в головному меню
   sk: V časti Ďalšie možnosti kliknite na špendlík vedľa príkazu alebo podponuky, aby sa zobrazila v hlavnej ponuke
   cs: V části Další možnosti klikněte na špendlík vedle příkazu nebo podnabídky, aby se zobrazil v hlavní nabídce
+  tr: "Ana menüde göstermek için Diğer seçenekler'de bir komutun veya alt menünün yanındaki raptiyeye tıklayın"
 menupref.pinned_empty:
   en: Nothing pinned yet
   zh-TW: 還沒有釘選的命令
@@ -1301,6 +1372,7 @@ menupref.pinned_empty:
   uk: Нічого не закріплено
   sk: Zatiaľ nie je nič pripnuté
   cs: Zatím nic nepřipnuto
+  tr: Henüz sabitlenen yok
 menupref.intro:
   en: "Drag to reorder, and turn off what you don't use. Open, cut, copy, paste, rename, delete and new are always shown."
   zh-TW: "拖曳可調整順序，也可以關掉用不到的項目。開啟、剪下、複製、貼上、重新命名、刪除與新增一定會顯示。"
@@ -1319,6 +1391,7 @@ menupref.intro:
   uk: Перетягніть, щоб змінити порядок, і вимкніть те, чим не користуєтеся. «Відкрити», «Вирізати», «Копіювати», «Вставити», «Перейменувати», «Видалити» та «Створити» показуються завжди.
   sk: Presúvaním zmeníte poradie a vypnite to, čo nepoužívate. Otvoriť, Vystrihnúť, Kopírovať, Prilepiť, Premenovať, Odstrániť a Nový sú vždy zobrazené.
   cs: Přetažením změníte pořadí a vypněte to, co nepoužíváte. Otevřít, Vyjmout, Kopírovat, Vložit, Přejmenovat, Odstranit a Nový jsou vždy zobrazeny.
+  tr: Sıralamak için sürükleyin, kullanmadıklarınızı kapatın. Aç, kes, kopyala, yapıştır, yeniden adlandır, sil ve yeni her zaman gösterilir.
 menupref.preview:
   en: Right-clicking a folder
   zh-TW: 對資料夾按右鍵時
@@ -1337,6 +1410,7 @@ menupref.preview:
   uk: Клацання правою кнопкою на папці
   sk: Pravé kliknutie na priečinok
   cs: Kliknutí pravým tlačítkem na složku
+  tr: Bir klasöre sağ tıklayınca
 menupref.reset:
   en: Reset
   zh-TW: 重設
@@ -1355,6 +1429,7 @@ menupref.reset:
   uk: Скинути
   sk: Obnoviť
   cs: Obnovit výchozí
+  tr: Sıfırla
 menuorder.title:
   en: "Customize menu order"
   zh-TW: "自訂選單順序"
@@ -1373,6 +1448,7 @@ menuorder.title:
   uk: Налаштувати порядок меню
   sk: Prispôsobiť poradie ponuky
   cs: Přizpůsobit pořadí nabídky
+  tr: Menü sırasını özelleştir
 menuorder.edit:
   en: "Edit…"
   zh-TW: "編輯…"
@@ -1391,6 +1467,7 @@ menuorder.edit:
   uk: Редагувати…
   sk: Upraviť…
   cs: Upravit…
+  tr: Düzenle…
 menuorder.kind:
   en: "Menu"
   zh-TW: "選單"
@@ -1409,6 +1486,7 @@ menuorder.kind:
   uk: "Меню"
   sk: Ponuka
   cs: Nabídka
+  tr: Menü
 menuorder.shared:
   en: "All right-click menus share one order and the same hidden items"
   zh-TW: "所有右鍵選單共用同一份順序和不顯示的項目"
@@ -1427,6 +1505,7 @@ menuorder.shared:
   uk: "Усі контекстні меню мають спільний порядок і ті самі приховані елементи"
   sk: Všetky kontextové ponuky majú spoločné poradie a rovnaké skryté položky
   cs: Všechny místní nabídky sdílejí jedno pořadí a stejné skryté položky
+  tr: Tüm sağ tık menüleri aynı sırayı ve aynı gizli öğeleri paylaşır
 menuorder.keys:
   en: "Shift+Alt+Up or Shift+Alt+Down moves the item; Space hides it or shows it again"
   zh-TW: "Shift+Alt+上/下鍵移動項目；空白鍵隱藏或重新顯示"
@@ -1445,6 +1524,7 @@ menuorder.keys:
   uk: "Shift+Alt+Вгору або Shift+Alt+Вниз переміщує елемент, Пробіл приховує його або показує знову"
   sk: Shift+Alt+Šípka nahor alebo Shift+Alt+Šípka nadol presunie položku; Medzerník ju skryje alebo znova zobrazí
   cs: Shift+Alt+Šipka nahoru nebo Shift+Alt+Šipka dolů přesune položku; Mezerník ji skryje nebo znovu zobrazí
+  tr: Shift+Alt+Yukarı veya Shift+Alt+Aşağı öğeyi taşır; Boşluk gizler veya yeniden gösterir
 menuorder.hidden:
   en: "Hidden items"
   zh-TW: "不顯示的項目"
@@ -1463,6 +1543,7 @@ menuorder.hidden:
   uk: Приховані елементи
   sk: Skryté položky
   cs: Skryté položky
+  tr: Gizli öğeler
 menuorder.always_shown:
   en: "This one is always shown"
   zh-TW: "這個項目一定會顯示"
@@ -1481,6 +1562,7 @@ menuorder.always_shown:
   uk: "Цей елемент завжди показано"
   sk: Táto položka je vždy zobrazená
   cs: Tato položka je zobrazena vždy
+  tr: Bu her zaman gösterilir
 menuorder.icon_row:
   en: "Icon row"
   zh-TW: "圖示列"
@@ -1499,6 +1581,7 @@ menuorder.icon_row:
   uk: "Рядок значків"
   sk: "Riadok ikon"
   cs: "Řádek ikon"
+  tr: Simge satırı
 menuorder.icons_refused:
   en: "Only items with an icon and no submenu"
   zh-TW: "只能放有圖示、沒有子選單的項目"
@@ -1517,6 +1600,7 @@ menuorder.icons_refused:
   uk: "Лише елементи зі значком і без підменю"
   sk: "Len položky s ikonou a bez podponuky"
   cs: "Jen položky s ikonou a bez podnabídky"
+  tr: Yalnızca simgesi olan ve alt menüsü olmayan öğeler
 menuorder.icons_swapped:
   en: "Swapped with %{name}"
   zh-TW: "已和「%{name}」對調"
@@ -1535,6 +1619,7 @@ menuorder.icons_swapped:
   uk: "Поміняно місцями з «%{name}»"
   sk: "Vymenené s položkou %{name}"
   cs: "Vyměněno s položkou %{name}"
+  tr: "%{name} ile yer değiştirildi"
 menuorder.shown:
   en: "Shown in the menu again"
   zh-TW: "已放回選單"
@@ -1553,6 +1638,7 @@ menuorder.shown:
   uk: Знову показано в меню
   sk: V ponuke je opäť zobrazená
   cs: V nabídce je opět zobrazena
+  tr: Menüde yeniden gösteriliyor
 menuorder.add_line:
   en: "Add separator"
   zh-TW: "新增分隔線"
@@ -1571,6 +1657,7 @@ menuorder.add_line:
   uk: Додати роздільник
   sk: Pridať oddeľovač
   cs: Přidat oddělovač
+  tr: Ayırıcı ekle
 menuorder.line:
   en: "Separator"
   zh-TW: "分隔線"
@@ -1589,6 +1676,7 @@ menuorder.line:
   uk: Роздільник
   sk: Oddeľovač
   cs: Oddělovač
+  tr: Ayırıcı
 menuorder.add_group:
   en: "Add group"
   zh-TW: "新增分組"
@@ -1607,6 +1695,7 @@ menuorder.add_group:
   uk: "Додати групу"
   sk: Pridať skupinu
   cs: Přidat skupinu
+  tr: Grup ekle
 menuorder.group_new:
   en: "New group"
   zh-TW: "新分組"
@@ -1625,6 +1714,7 @@ menuorder.group_new:
   uk: "Нова група"
   sk: Nová skupina
   cs: Nová skupina
+  tr: Yeni grup
 menuorder.group_name:
   en: "Group name"
   zh-TW: "分組名稱"
@@ -1643,6 +1733,7 @@ menuorder.group_name:
   uk: "Назва групи"
   sk: Názov skupiny
   cs: Název skupiny
+  tr: Grup adı
 menuorder.group_apart:
   en: "Ungroup"
   zh-TW: "拆開分組"
@@ -1661,6 +1752,7 @@ menuorder.group_apart:
   uk: "Розгрупувати"
   sk: Zrušiť zoskupenie
   cs: Zrušit seskupení
+  tr: Grubu çöz
 menuorder.group_apart_done:
   en: "%{name} ungrouped"
   zh-TW: "已拆開「%{name}」"
@@ -1679,6 +1771,7 @@ menuorder.group_apart_done:
   uk: "Групу «%{name}» розгруповано"
   sk: "Zoskupenie zrušené: %{name}"
   cs: "Seskupení zrušeno: %{name}"
+  tr: "%{name} grubu çözüldü"
 menuorder.group_row:
   en: "%{name}, group, items: %{count}"
   zh-TW: "%{name}，分組，%{count} 個項目"
@@ -1697,6 +1790,7 @@ menuorder.group_row:
   uk: "%{name}, група, пунктів: %{count}"
   sk: "%{name}, skupina, položky: %{count}"
   cs: "%{name}, skupina, položky: %{count}"
+  tr: "%{name}, grup, öğe sayısı: %{count}"
 menuorder.group_empty:
   en: "Drag items here"
   zh-TW: "把項目拖進來"
@@ -1715,6 +1809,7 @@ menuorder.group_empty:
   uk: "Перетягніть пункти сюди"
   sk: Presuňte sem položky
   cs: Přetáhněte sem položky
+  tr: Öğeleri buraya sürükleyin
 menuorder.group_elsewhere:
   en: "Nothing in this group belongs in this kind of menu, so it isn't shown there. You can still drag items here."
   zh-TW: "這種選單裡沒有它的項目，所以不會顯示。可以把項目拖進來。"
@@ -1733,6 +1828,7 @@ menuorder.group_elsewhere:
   uk: "У меню цього виду немає пунктів цієї групи, тому там її не показано. Але пункти можна перетягнути сюди."
   sk: Žiadna položka tejto skupiny nepatrí do tohto druhu ponuky, preto sa v nej nezobrazuje. Položky sem môžete stále presúvať.
   cs: Žádná položka této skupiny do tohoto druhu nabídky nepatří, proto se v ní nezobrazuje. Položky sem můžete stále přetahovat.
+  tr: Bu gruptaki hiçbir öğe bu tür menüye ait olmadığından grup burada gösterilmez. Yine de buraya öğe sürükleyebilirsiniz.
 menuorder.main_only:
   en: "This one can only be in the main menu"
   zh-TW: "這個項目只能放在主選單"
@@ -1751,6 +1847,7 @@ menuorder.main_only:
   uk: "Цей пункт може бути лише в головному меню"
   sk: Táto položka môže byť iba v hlavnej ponuke
   cs: Tato položka může být pouze v hlavní nabídce
+  tr: Bu yalnızca ana menüde olabilir
 menuorder.group_in:
   en: "Moved into %{name}"
   zh-TW: "已放進「%{name}」"
@@ -1769,6 +1866,7 @@ menuorder.group_in:
   uk: "Переміщено до «%{name}»"
   sk: "Presunuté do: %{name}"
   cs: "Přesunuto do: %{name}"
+  tr: "%{name} grubuna taşındı"
 menuorder.group_out:
   en: "Moved out of %{name}"
   zh-TW: "已移出「%{name}」"
@@ -1787,6 +1885,7 @@ menuorder.group_out:
   uk: "Вийнято з «%{name}»"
   sk: "Vybraté z: %{name}"
   cs: "Vyjmuto z: %{name}"
+  tr: "%{name} grubundan çıkarıldı"
 menuorder.group_keys:
   en: "Right opens a group and Left goes back; Alt+Right puts the item into a group and Alt+Left takes it out; F2 renames a group"
   zh-TW: "向右鍵打開分組，向左鍵回主選單；Alt+向右鍵把項目放進分組，Alt+向左鍵移出；F2 重新命名分組"
@@ -1805,6 +1904,7 @@ menuorder.group_keys:
   uk: "Стрілка вправо відкриває групу, вліво повертає; Alt+Вправо кладе пункт у групу, Alt+Вліво виймає; F2 перейменовує групу"
   sk: Šípka doprava otvorí skupinu a šípka doľava sa vráti; Alt+Šípka doprava vloží položku do skupiny a Alt+Šípka doľava ju vyberie; F2 premenuje skupinu
   cs: Šipka vpravo otevře skupinu a šipka vlevo se vrátí; Alt+Šipka vpravo vloží položku do skupiny a Alt+Šipka vlevo ji vyjme; F2 přejmenuje skupinu
+  tr: Sağ ok grubu açar, Sol ok geri döner; Alt+Sağ öğeyi gruba koyar, Alt+Sol çıkarır; F2 grubu yeniden adlandırır
 menuorder.pin_keys:
   en: "Enter pins another program's item to the menu or unpins it"
   zh-TW: "Enter 鍵把其他程式的項目釘到選單，或取消釘選"
@@ -1823,6 +1923,7 @@ menuorder.pin_keys:
   uk: "Enter закріплює в меню пункт іншої програми або відкріплює його"
   sk: "Enter pripne položku iného programu do ponuky alebo ju odopne"
   cs: "Enter připne položku jiného programu do nabídky nebo ji odepne"
+  tr: Enter, başka bir programın öğesini menüye sabitler veya sabitlemeyi kaldırır
 menuorder.more_empty:
   en: "Everything here is pinned to the menu or hidden"
   zh-TW: "都釘到選單或隱藏了"
@@ -1841,6 +1942,7 @@ menuorder.more_empty:
   uk: "Усе звідси закріплено в меню або приховано"
   sk: "Všetko odtiaľto je pripnuté v ponuke alebo skryté"
   cs: "Vše odsud je připnuté v nabídce nebo skryté"
+  tr: Buradaki her şey menüye sabitlenmiş veya gizli
 menuorder.more_unknown:
   en: "Other programs' items show here once you have opened this kind of menu"
   zh-TW: "開過一次這種選單後，其他程式的項目就會列在這裡"
@@ -1859,6 +1961,7 @@ menuorder.more_unknown:
   uk: "Пункти інших програм з'являться тут, щойно ви раз відкриєте таке меню"
   sk: "Položky iných programov sa tu zobrazia, keď raz otvoríte takúto ponuku"
   cs: "Položky jiných programů se tu zobrazí, jakmile jednou otevřete takovou nabídku"
+  tr: Bu tür menüyü bir kez açtıktan sonra diğer programların öğeleri burada görünür
 menuorder.kind_file:
   en: "When right-clicking a file"
   zh-TW: "在檔案上按右鍵時"
@@ -1877,6 +1980,7 @@ menuorder.kind_file:
   uk: Клацання правою кнопкою на файлі
   sk: Pri pravom kliknutí na súbor
   cs: Po kliknutí pravým tlačítkem na soubor
+  tr: Bir dosyaya sağ tıklayınca
 menuorder.kind_folder:
   en: "When right-clicking a folder"
   zh-TW: "在資料夾上按右鍵時"
@@ -1895,6 +1999,7 @@ menuorder.kind_folder:
   uk: Клацання правою кнопкою на папці
   sk: Pri pravom kliknutí na priečinok
   cs: Po kliknutí pravým tlačítkem na složku
+  tr: Bir klasöre sağ tıklayınca
 menuorder.kind_background:
   en: "When right-clicking empty space"
   zh-TW: "在空白處按右鍵時"
@@ -1913,6 +2018,7 @@ menuorder.kind_background:
   uk: Клацання правою кнопкою на порожньому місці
   sk: Pri pravom kliknutí na prázdne miesto
   cs: Po kliknutí pravým tlačítkem na prázdné místo
+  tr: Boş alana sağ tıklayınca
 menuorder.kind_several:
   en: "When several items are selected"
   zh-TW: "選了多個項目時"
@@ -1931,6 +2037,7 @@ menuorder.kind_several:
   uk: Коли вибрано кілька елементів
   sk: Pri výbere viacerých položiek
   cs: Při výběru více položek
+  tr: Birden çok öğe seçiliyken
 menuorder.kind_archive:
   en: "When right-clicking inside an archive"
   zh-TW: "在壓縮檔裡按右鍵時"
@@ -1949,6 +2056,7 @@ menuorder.kind_archive:
   uk: Клацання правою кнопкою в архіві
   sk: Pri pravom kliknutí v archíve
   cs: Po kliknutí pravým tlačítkem uvnitř archivu
+  tr: Arşiv içinde sağ tıklayınca
 menuorder.kind_remote:
   en: "When right-clicking on a server or phone"
   zh-TW: "在伺服器或手機上按右鍵時"
@@ -1967,6 +2075,7 @@ menuorder.kind_remote:
   uk: Клацання правою кнопкою на сервері або телефоні
   sk: Pri pravom kliknutí na serveri alebo telefóne
   cs: Po kliknutí pravým tlačítkem na serveru nebo telefonu
+  tr: Sunucuda veya telefonda sağ tıklayınca
 menuorder.kind_search:
   en: "When right-clicking a search result"
   zh-TW: "在搜尋結果上按右鍵時"
@@ -1985,6 +2094,7 @@ menuorder.kind_search:
   uk: Клацання правою кнопкою на результаті пошуку
   sk: Pri pravom kliknutí na výsledok vyhľadávania
   cs: Po kliknutí pravým tlačítkem na výsledek hledání
+  tr: Arama sonucuna sağ tıklayınca
 menuorder.kind_side:
   en: "When right-clicking in the sidebar or on Home"
   zh-TW: "在側邊欄或首頁按右鍵時"
@@ -2003,6 +2113,7 @@ menuorder.kind_side:
   uk: Клацання правою кнопкою в бічній панелі або на Головній
   sk: Pri pravom kliknutí na bočnom paneli alebo na domovskej stránke
   cs: Po kliknutí pravým tlačítkem v bočním panelu nebo na úvodní stránce
+  tr: Kenar çubuğunda veya Giriş sayfasında sağ tıklayınca
 menupref.folders:
   en: On folders
   zh-TW: 在資料夾上
@@ -2021,6 +2132,7 @@ menupref.folders:
   uk: На папках
   sk: Pri priečinkoch
   cs: U složek
+  tr: Klasörlerde
 menupref.tree:
   en: "Details view, with “Expand folders in the list” on"
   zh-TW: "詳細資料檢視，開啟「在清單中展開資料夾」時"
@@ -2039,6 +2151,7 @@ menupref.tree:
   uk: Подання «Подробиці» з увімкненим параметром «Розгортати папки в списку»
   sk: Zobrazenie podrobností so zapnutou možnosťou „Rozbaľovať priečinky v zozname“
   cs: Zobrazení Podrobnosti se zapnutou volbou „Rozbalovat složky v seznamu“
+  tr: Ayrıntılar görünümü, “Listede klasörleri genişlet” açıkken
 menupref.images:
   en: On pictures
   zh-TW: 在圖片上
@@ -2057,6 +2170,7 @@ menupref.images:
   uk: На зображеннях
   sk: Pri obrázkoch
   cs: U obrázků
+  tr: Resimlerde
 menupref.json:
   en: On .json files
   zh-TW: 在 .json 檔上
@@ -2075,6 +2189,7 @@ menupref.json:
   uk: На файлах .json
   sk: Pri súboroch .json
   cs: U souborů .json
+  tr: ".json dosyalarında"
 menupref.blank:
   en: "On empty space in a folder"
   zh-TW: 在資料夾的空白處
@@ -2093,6 +2208,7 @@ menupref.blank:
   uk: На порожньому місці в папці
   sk: Pri prázdnom mieste v priečinku
   cs: U prázdného místa ve složce
+  tr: Klasördeki boş alanda
 menupref.more_note:
   en: "The original Windows menu"
   zh-TW: "Windows 原本的右鍵選單"
@@ -2111,6 +2227,7 @@ menupref.more_note:
   uk: Оригінальне меню Windows
   sk: Pôvodná ponuka systému Windows
   cs: Původní nabídka Windows
+  tr: Özgün Windows menüsü
 report.title:
   en: Report a problem or suggest an idea
   zh-TW: 回報問題與建議
@@ -2129,6 +2246,7 @@ report.title:
   uk: Повідомити про проблему або запропонувати ідею
   sk: Nahlásiť problém alebo navrhnúť nápad
   cs: Nahlásit problém nebo navrhnout nápad
+  tr: Sorun bildirin veya fikir önerin
 report.desc:
   en: "A problem report includes the version and recent log"
   zh-TW: "回報問題時附上版本與最近的記錄"
@@ -2147,6 +2265,7 @@ report.desc:
   uk: Звіт про проблему містить версію та останній журнал
   sk: Hlásenie problému obsahuje verziu a posledný záznam
   cs: Hlášení problému obsahuje verzi a nedávný protokol
+  tr: Sorun raporu sürümü ve son günlüğü içerir
 report.what:
   en: "Exactly this is copied or saved. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending."
   zh-TW: "複製或儲存的就是下面這些內容。帳戶名稱、個人資料夾和伺服器名稱都已替換；想先修改的話可以存成檔案再編輯。"
@@ -2165,6 +2284,7 @@ report.what:
   uk: Копіюється або зберігається саме це. Ім’я облікового запису, папка профілю й імена серверів замінюються; збережіть у файл, щоб відредагувати перед надсиланням.
   sk: Presne toto sa skopíruje alebo uloží. Názov vášho účtu, profilový priečinok a názvy serverov sú nahradené; uložte to ako súbor, aby ste to pred odoslaním mohli upraviť.
   cs: Přesně toto se zkopíruje nebo uloží. Název vašeho účtu, složka profilu a názvy serverů jsou nahrazeny; uložte to jako soubor, abyste to mohli před odesláním upravit.
+  tr: Tam olarak bu kopyalanır veya kaydedilir. Hesap adınız, profil klasörünüz ve sunucu adlarınız değiştirilir; göndermeden önce düzenlemek için dosya olarak kaydedin.
 report.what_cut:
   en: "Exactly this is saved. It is longer than a GitHub issue can be, so copying leaves out the oldest log lines. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending."
   zh-TW: "存成檔案的就是下面這些內容。它超過 GitHub 的長度上限，所以複製時會省略最舊的記錄。帳戶名稱、個人資料夾和伺服器名稱都已替換；想先修改的話可以存成檔案再編輯。"
@@ -2183,6 +2303,7 @@ report.what_cut:
   uk: Зберігається саме це. Воно довше, ніж дозволяє завдання на GitHub, тому під час копіювання найстаріші рядки журналу пропускаються. Ім’я облікового запису, папка профілю й імена серверів замінюються; збережіть у файл, щоб відредагувати перед надсиланням.
   sk: Presne toto sa uloží. Je dlhšie, než môže byť hlásenie na GitHube, preto kopírovanie vynechá najstaršie riadky záznamu. Názov vášho účtu, profilový priečinok a názvy serverov sú nahradené; uložte to ako súbor, aby ste to pred odoslaním mohli upraviť.
   cs: Přesně toto se uloží. Je to delší, než může být hlášení na GitHubu, proto kopírování vynechá nejstarší řádky protokolu. Název vašeho účtu, složka profilu a názvy serverů jsou nahrazeny; uložte to jako soubor, abyste to mohli před odesláním upravit.
+  tr: Tam olarak bu kaydedilir. Bir GitHub konusunun alabileceğinden uzun olduğu için kopyalarken en eski günlük satırları atlanır. Hesap adınız, profil klasörünüz ve sunucu adlarınız değiştirilir; göndermeden önce düzenlemek için dosya olarak kaydedin.
 report.paste_hint:
   en: "The GitHub form gets only the most useful log lines. The complete report is on the clipboard: press Ctrl+V in the form's Log box to replace them. If it is too long, drag the saved file in."
   zh-TW: "GitHub 表單只會填入最有用的記錄。完整內容在剪貼簿裡：在表單的 Log 欄按 Ctrl+V 取代；太長的話，把存好的檔案拖進去。"
@@ -2201,6 +2322,7 @@ report.paste_hint:
   uk: "Форма GitHub отримує лише найкорисніші рядки журналу. Повний звіт у буфері обміну: натисніть Ctrl+V у полі Log форми, щоб замінити їх. Якщо він задовгий, перетягніть збережений файл."
   sk: "Formulár GitHubu dostane iba najužitočnejšie riadky záznamu. Úplné hlásenie je v schránke: stlačením Ctrl+V v poli Log formulára ich nahradíte. Ak je príliš dlhé, presuňte do formulára uložený súbor."
   cs: "Formulář GitHubu dostane pouze nejužitečnější řádky protokolu. Úplné hlášení je ve schránce: stisknutím Ctrl+V v poli Log ve formuláři je nahradíte. Pokud je příliš dlouhé, přetáhněte do formuláře uložený soubor."
+  tr: "GitHub formuna yalnızca en yararlı günlük satırları gider. Raporun tamamı panoda: formun Log kutusunda Ctrl+V'ye basarak onlarla değiştirin. Çok uzunsa kaydettiğiniz dosyayı sürükleyip bırakın."
 report.github:
   en: Report a problem on GitHub
   zh-TW: 在 GitHub 回報問題
@@ -2219,6 +2341,7 @@ report.github:
   uk: Повідомити про проблему на GitHub
   sk: Nahlásiť problém na GitHube
   cs: Nahlásit problém na GitHubu
+  tr: "GitHub'da sorun bildir"
 report.github_idea:
   en: Suggest an idea on GitHub
   zh-TW: 在 GitHub 提建議
@@ -2237,6 +2360,7 @@ report.github_idea:
   uk: Запропонувати ідею на GitHub
   sk: Navrhnúť nápad na GitHube
   cs: Navrhnout nápad na GitHubu
+  tr: "GitHub'da fikir öner"
 report.copy:
   en: Copy report
   zh-TW: 複製回報內容
@@ -2255,6 +2379,7 @@ report.copy:
   uk: Копіювати звіт
   sk: Kopírovať hlásenie
   cs: Kopírovat hlášení
+  tr: Raporu kopyala
 report.save:
   en: Save as text file
   zh-TW: 存成文字檔
@@ -2273,6 +2398,7 @@ report.save:
   uk: Зберегти як текстовий файл
   sk: Uložiť ako textový súbor
   cs: Uložit jako textový soubor
+  tr: Metin dosyası olarak kaydet
 report.open_log:
   en: Show log file
   zh-TW: 顯示記錄檔
@@ -2291,6 +2417,7 @@ report.open_log:
   uk: Показати файл журналу
   sk: Zobraziť súbor záznamu
   cs: Zobrazit soubor protokolu
+  tr: Günlük dosyasını göster
 report.copied:
   en: "Copied. Paste it into the GitHub issue."
   zh-TW: "已複製，請貼到 GitHub 的回報欄位"
@@ -2309,6 +2436,7 @@ report.copied:
   uk: Скопійовано. Вставте в завдання на GitHub.
   sk: Skopírované. Vložte to do hlásenia na GitHube.
   cs: Zkopírováno. Vložte to do hlášení na GitHubu.
+  tr: Kopyalandı. GitHub konusuna yapıştırın.
 report.saved:
   en: "Saved: %{path}"
   zh-TW: 已存成：%{path}
@@ -2327,6 +2455,7 @@ report.saved:
   uk: "Збережено: %{path}"
   sk: "Uložené: %{path}"
   cs: "Uloženo: %{path}"
+  tr: "Kaydedildi: %{path}"
 report.file_stem:
   en: Arke problem report
   zh-TW: Arke 問題回報
@@ -2345,6 +2474,7 @@ report.file_stem:
   uk: Звіт про проблему Arke
   sk: Hlásenie problému Arke
   cs: Hlášení problému Arke
+  tr: Arke sorun raporu
 report.environment:
   en: Environment
   zh-TW: 環境
@@ -2363,6 +2493,7 @@ report.environment:
   uk: Середовище
   sk: Prostredie
   cs: Prostředí
+  tr: Ortam
 report.settings:
   en: Settings
   zh-TW: 設定
@@ -2381,6 +2512,7 @@ report.settings:
   uk: Налаштування
   sk: Nastavenia
   cs: Nastavení
+  tr: Ayarlar
 report.shell:
   en: "Open folders in Arke and Win+E"
   zh-TW: "用 Arke 開啟資料夾與 Win+E"
@@ -2399,6 +2531,7 @@ report.shell:
   uk: Відкривати папки в Arke і Win+E
   sk: Otváranie priečinkov v Arke a Win+E
   cs: Otevírání složek v Arke a Win+E
+  tr: "Klasörleri Arke'de açma ve Win+E"
 report.security:
   en: Security software
   zh-TW: 安全性軟體
@@ -2417,6 +2550,7 @@ report.security:
   uk: Захисне програмне забезпечення
   sk: Bezpečnostný softvér
   cs: Zabezpečovací software
+  tr: Güvenlik yazılımı
 report.disks:
   en: Disks
   zh-TW: 磁碟
@@ -2435,6 +2569,7 @@ report.disks:
   uk: Диски
   sk: Disky
   cs: Disky
+  tr: Diskler
 report.log:
   en: Recent log
   zh-TW: 最近的記錄
@@ -2453,6 +2588,7 @@ report.log:
   uk: Останній журнал
   sk: Posledný záznam
   cs: Nedávný protokol
+  tr: Son günlük
 report.no_log:
   en: (no log file; dev builds log to the console)
   zh-TW: （沒有記錄檔；開發版的記錄在主控台）
@@ -2471,6 +2607,7 @@ report.no_log:
   uk: "(немає файлу журналу; збірки для розробки пишуть журнал у консоль)"
   sk: "(žiadny súbor záznamu; vývojárske zostavy zapisujú záznam do konzoly)"
   cs: "(žádný soubor protokolu; vývojová sestavení zapisují protokol do konzoly)"
+  tr: "(günlük dosyası yok; geliştirme derlemeleri konsola yazar)"
 channel.stable:
   en: Stable
   zh-TW: 正式版
@@ -2489,6 +2626,7 @@ channel.stable:
   uk: Стабільний
   sk: Stabilný
   cs: Stabilní
+  tr: Kararlı
 channel.rc:
   en: RC
   zh-TW: RC
@@ -2507,6 +2645,7 @@ channel.rc:
   uk: RC
   sk: RC
   cs: RC
+  tr: RC
 channel.nightly:
   en: Nightly
   zh-TW: Nightly
@@ -2525,6 +2664,7 @@ channel.nightly:
   uk: Nightly
   sk: Nightly
   cs: Nightly
+  tr: Nightly
 channel.dev:
   en: Dev build
   zh-TW: 開發版
@@ -2543,6 +2683,7 @@ channel.dev:
   uk: Збірка для розробки
   sk: Vývojárska zostava
   cs: Vývojové sestavení
+  tr: Geliştirme derlemesi
 backup.title:
   en: Back up settings
   zh-TW: 備份設定
@@ -2561,6 +2702,7 @@ backup.title:
   uk: Резервне копіювання налаштувань
   sk: Zálohovať nastavenia
   cs: Záloha nastavení
+  tr: Ayarları yedekle
 backup.desc:
   en: "Move your settings to another computer or restore them"
   zh-TW: "把設定帶到另一台電腦，或從備份還原"
@@ -2579,6 +2721,7 @@ backup.desc:
   uk: Перенесіть налаштування на інший комп’ютер або відновіть їх
   sk: Preneste nastavenia do iného počítača alebo ich obnovte
   cs: Přeneste nastavení do jiného počítače nebo je obnovte
+  tr: Ayarlarınızı başka bir bilgisayara taşıyın veya geri yükleyin
 backup.summary:
   en: Export · Import
   zh-TW: 匯出 · 匯入
@@ -2597,6 +2740,7 @@ backup.summary:
   uk: Експорт · Імпорт
   sk: Exportovať · Importovať
   cs: Exportovat · Importovat
+  tr: Dışarı aktar · İçeri aktar
 backup.export_title:
   en: Export
   zh-TW: 匯出
@@ -2615,6 +2759,7 @@ backup.export_title:
   uk: Експорт
   sk: Exportovať
   cs: Export
+  tr: Dışarı aktar
 backup.export_desc:
   en: "All settings and favorites, not open tabs"
   zh-TW: "所有設定與最愛，不含開著的分頁"
@@ -2633,6 +2778,7 @@ backup.export_desc:
   uk: Усі налаштування й вибране, без відкритих вкладок
   sk: Všetky nastavenia a obľúbené, bez otvorených kariet
   cs: Všechna nastavení a oblíbené, bez otevřených karet
+  tr: Tüm ayarlar ve Sık Kullanılanlar; açık sekmeler hariç
 backup.export:
   en: Export to Downloads
   zh-TW: 匯出到「下載」
@@ -2651,6 +2797,7 @@ backup.export:
   uk: Експортувати до папки «Завантаження»
   sk: Exportovať do priečinka Stiahnuté súbory
   cs: Exportovat do složky Stažené soubory
+  tr: "İndirilenler'e aktar"
 backup.import_title:
   en: Import
   zh-TW: 匯入
@@ -2669,6 +2816,7 @@ backup.import_title:
   uk: Імпорт
   sk: Importovať
   cs: Import
+  tr: İçeri aktar
 backup.import_desc:
   en: "Browse for a .json file or paste its path and press Enter. You can also right-click the file › Import as Arke settings"
   zh-TW: "瀏覽選擇 .json 檔，或貼上路徑後按 Enter；也可以在檔案上按右鍵 →「匯入 Arke 設定」"
@@ -2687,6 +2835,7 @@ backup.import_desc:
   uk: Виберіть файл .json або вставте шлях і натисніть Enter. Також можна клацнути файл правою кнопкою › Імпортувати як налаштування Arke
   sk: Vyhľadajte súbor .json alebo prilepte jeho cestu a stlačte Enter. Môžete tiež kliknúť pravým tlačidlom na súbor › Importovať ako nastavenia Arke
   cs: Vyhledejte soubor .json nebo vložte jeho cestu a stiskněte Enter. Můžete také kliknout na soubor pravým tlačítkem › Importovat jako nastavení Arke
+  tr: "Bir .json dosyasına gözatın veya yolunu yapıştırıp Enter'a basın. Dosyaya sağ tıklayıp › Arke ayarı olarak içeri aktar seçeneğini de kullanabilirsiniz"
 backup.pick_title:
   en: Choose an Arke settings file
   zh-TW: 選擇 Arke 設定檔
@@ -2705,6 +2854,7 @@ backup.pick_title:
   uk: Виберіть файл налаштувань Arke
   sk: Vyberte súbor nastavení Arke
   cs: Vyberte soubor nastavení Arke
+  tr: Arke ayar dosyası seçin
 backup.filter:
   en: Arke settings (JSON)
   zh-TW: Arke 設定（JSON）
@@ -2723,6 +2873,7 @@ backup.filter:
   uk: Налаштування Arke (JSON)
   sk: Nastavenia Arke (JSON)
   cs: Nastavení Arke (JSON)
+  tr: Arke ayarları (JSON)
 backup.import_placeholder:
   en: Path to the .json file
   zh-TW: .json 檔的路徑
@@ -2741,6 +2892,7 @@ backup.import_placeholder:
   uk: Шлях до файлу .json
   sk: Cesta k súboru .json
   cs: Cesta k souboru .json
+  tr: ".json dosyasının yolu"
 backup.file_stem:
   en: Arke settings
   zh-TW: Arke 設定
@@ -2759,6 +2911,7 @@ backup.file_stem:
   uk: Налаштування Arke
   sk: Nastavenia Arke
   cs: Nastavení Arke
+  tr: Arke ayarları
 backup.file_stem_dated:
   en: Arke settings %{date}
   zh-TW: Arke 設定 %{date}
@@ -2777,6 +2930,7 @@ backup.file_stem_dated:
   uk: Налаштування Arke %{date}
   sk: Nastavenia Arke %{date}
   cs: Nastavení Arke %{date}
+  tr: Arke ayarları %{date}
 backup.exported:
   en: "Exported: %{path}"
   zh-TW: 已匯出：%{path}
@@ -2795,6 +2949,7 @@ backup.exported:
   uk: "Експортовано: %{path}"
   sk: "Exportované: %{path}"
   cs: "Exportováno: %{path}"
+  tr: "Dışarı aktarıldı: %{path}"
 backup.reveal:
   en: Show in Arke
   zh-TW: 在 Arke 裡顯示
@@ -2813,6 +2968,7 @@ backup.reveal:
   uk: Показати в Arke
   sk: Zobraziť v Arke
   cs: Zobrazit v Arke
+  tr: "Arke'de göster"
 backup.imported:
   en: Imported settings from “%{name}”
   zh-TW: 已從「%{name}」匯入設定
@@ -2831,6 +2987,7 @@ backup.imported:
   uk: Імпортовано налаштування з «%{name}»
   sk: Nastavenia importované z „%{name}“
   cs: Importována nastavení ze souboru „%{name}“
+  tr: "“%{name}” dosyasından ayarlar içeri aktarıldı"
 backup.undo:
   en: Undo
   zh-TW: 復原
@@ -2849,6 +3006,7 @@ backup.undo:
   uk: Скасувати
   sk: Vrátiť späť
   cs: Zpět
+  tr: Geri al
 backup.undone:
   en: "Restored the settings from before the import"
   zh-TW: "已還原成匯入前的設定"
@@ -2867,6 +3025,7 @@ backup.undone:
   uk: Відновлено налаштування, що були до імпорту
   sk: Nastavenia spred importu boli obnovené
   cs: Obnovena nastavení z doby před importem
+  tr: İçeri aktarmadan önceki ayarlar geri yüklendi
 backup.no_folder:
   en: Couldn't find the Downloads folder
   zh-TW: 找不到「下載」資料夾
@@ -2885,6 +3044,7 @@ backup.no_folder:
   uk: Не вдалося знайти папку «Завантаження»
   sk: Priečinok Stiahnuté súbory sa nenašiel
   cs: Složku Stažené soubory se nepodařilo najít
+  tr: İndirilenler klasörü bulunamadı
 backup.export_failed:
   en: "Couldn't export: %{error}"
   zh-TW: 無法匯出：%{error}
@@ -2903,6 +3063,7 @@ backup.export_failed:
   uk: "Не вдалося експортувати: %{error}"
   sk: "Export sa nepodaril: %{error}"
   cs: "Export se nezdařil: %{error}"
+  tr: "Dışarı aktarılamadı: %{error}"
 backup.import_failed:
   en: "Couldn't import “%{name}”: %{error}"
   zh-TW: 無法匯入「%{name}」：%{error}
@@ -2921,6 +3082,7 @@ backup.import_failed:
   uk: "Не вдалося імпортувати «%{name}»: %{error}"
   sk: "Nepodarilo sa importovať „%{name}“: %{error}"
   cs: "Import souboru „%{name}“ se nezdařil: %{error}"
+  tr: "“%{name}” içeri aktarılamadı: %{error}"
 backup.missing:
   en: the file doesn't exist
   zh-TW: 找不到這個檔案
@@ -2939,6 +3101,7 @@ backup.missing:
   uk: файлу не існує
   sk: súbor neexistuje
   cs: soubor neexistuje
+  tr: dosya yok
 backup.not_json:
   en: this isn't a JSON file
   zh-TW: 這不是 JSON 檔
@@ -2957,6 +3120,7 @@ backup.not_json:
   uk: це не файл JSON
   sk: toto nie je súbor JSON
   cs: toto není soubor JSON
+  tr: bu bir JSON dosyası değil
 backup.not_arke:
   en: this isn't an Arke settings backup
   zh-TW: 這不是 Arke 的設定備份
@@ -2975,6 +3139,7 @@ backup.not_arke:
   uk: це не резервна копія налаштувань Arke
   sk: toto nie je záloha nastavení Arke
   cs: toto není záloha nastavení Arke
+  tr: bu bir Arke ayar yedeği değil
 backup.broken:
   en: "the backup is damaged (%{error})"
   zh-TW: 備份的內容有問題（%{error}）
@@ -2993,6 +3158,7 @@ backup.broken:
   uk: резервну копію пошкоджено (%{error})
   sk: záloha je poškodená (%{error})
   cs: záloha je poškozená (%{error})
+  tr: yedek hasarlı (%{error})
 settings.font_weight:
   en: Font weight
   zh-TW: 字體粗細
@@ -3011,6 +3177,7 @@ settings.font_weight:
   uk: Насиченість шрифту
   sk: Hrúbka písma
   cs: Tloušťka písma
+  tr: Yazı tipi kalınlığı
 settings.text_size:
   en: Text size
   zh-TW: 文字大小
@@ -3029,6 +3196,7 @@ settings.text_size:
   uk: Розмір тексту
   sk: Veľkosť textu
   cs: Velikost textu
+  tr: Metin boyutu
 settings.text_size_system:
   en: "Same as system (%{percent}%)"
   zh-TW: "跟隨系統（%{percent}%）"
@@ -3047,6 +3215,7 @@ settings.text_size_system:
   uk: "Як у системі (%{percent} %)"
   sk: Rovnako ako v systéme (%{percent}%)
   cs: Stejná jako v systému (%{percent} %)
+  tr: Sistemle aynı (%{percent}%)
 settings.ui_scale:
   en: Interface scale
   zh-TW: 介面縮放
@@ -3065,6 +3234,7 @@ settings.ui_scale:
   uk: Масштаб інтерфейсу
   sk: Mierka rozhrania
   cs: Měřítko rozhraní
+  tr: Arayüz ölçeği
 settings.file_icons:
   en: File icons
   zh-TW: 檔案圖示
@@ -3083,6 +3253,7 @@ settings.file_icons:
   uk: Піктограми файлів
   sk: Ikony súborov
   cs: Ikony souborů
+  tr: Dosya simgeleri
 settings.file_icons_desc:
   en: Files, folders and drives
   zh-TW: 檔案、資料夾與磁碟機
@@ -3101,6 +3272,7 @@ settings.file_icons_desc:
   uk: Файли, папки та диски
   sk: Súbory, priečinky a jednotky
   cs: Soubory, složky a disky
+  tr: Dosyalar, klasörler ve sürücüler
 settings.file_icons_system:
   en: Windows
   zh-TW: Windows
@@ -3119,6 +3291,7 @@ settings.file_icons_system:
   uk: Windows
   sk: Windows
   cs: Windows
+  tr: Windows
 settings.file_icons_system_trash:
   en: System
   zh-TW: 系統
@@ -3137,6 +3310,7 @@ settings.file_icons_system_trash:
   uk: Системні
   sk: Systém
   cs: Systémové
+  tr: Sistem
 settings.list_density:
   en: List density
   zh-TW: 清單密度
@@ -3155,6 +3329,7 @@ settings.list_density:
   uk: Щільність списку
   sk: Hustota zoznamu
   cs: Hustota seznamu
+  tr: Liste yoğunluğu
 settings.layout:
   en: "Layout"
   zh-TW: "版面"
@@ -3173,6 +3348,7 @@ settings.layout:
   uk: Макет
   sk: Rozloženie
   cs: Rozložení
+  tr: Düzen
 settings.layout_reset:
   en: "Reset layout"
   zh-TW: "重設版面"
@@ -3191,6 +3367,7 @@ settings.layout_reset:
   uk: Скинути макет
   sk: Obnoviť rozloženie
   cs: Obnovit rozložení
+  tr: Düzeni sıfırla
 settings.layout_reset_done:
   en: "Layout reset"
   zh-TW: "已重設版面"
@@ -3209,6 +3386,7 @@ settings.layout_reset_done:
   uk: Макет скинуто
   sk: Rozloženie obnovené
   cs: Rozložení obnoveno
+  tr: Düzen sıfırlandı
 settings.layout_show:
   en: "Show"
   zh-TW: "顯示"
@@ -3227,6 +3405,7 @@ settings.layout_show:
   uk: Показати
   sk: Zobraziť
   cs: Zobrazit
+  tr: Göster
 settings.tabs:
   en: "Tab position"
   zh-TW: "分頁位置"
@@ -3245,6 +3424,7 @@ settings.tabs:
   uk: Розташування вкладок
   sk: Umiestnenie kariet
   cs: Umístění karet
+  tr: Sekme konumu
 settings.tabs_side:
   en: Sidebar
   zh-TW: 側邊欄
@@ -3263,6 +3443,7 @@ settings.tabs_side:
   uk: Бічна панель
   sk: Bočný panel
   cs: Boční panel
+  tr: Kenar çubuğu
 settings.tabs_top:
   en: Top
   zh-TW: 上方
@@ -3281,6 +3462,7 @@ settings.tabs_top:
   uk: Верх
   sk: Hore
   cs: Nahoře
+  tr: Üst
 settings.one_tab_per_folder:
   en: One tab per folder
   zh-TW: 每個資料夾只開一個分頁
@@ -3299,6 +3481,7 @@ settings.one_tab_per_folder:
   uk: Одна вкладка на папку
   sk: Jedna karta na priečinok
   cs: Jedna karta na složku
+  tr: Her klasör için tek sekme
 settings.double_click_closes_tab:
   en: Double-click a tab to close it
   zh-TW: 按兩下分頁即可關閉
@@ -3317,6 +3500,7 @@ settings.double_click_closes_tab:
   uk: Закривати вкладку подвійним клацанням
   sk: Dvojitým kliknutím na kartu ju zavriete
   cs: Dvojitým kliknutím na kartu ji zavřít
+  tr: Sekmeyi çift tıklayarak kapat
 settings.new_tab:
   en: "When you open a new tab"
   zh-TW: "開啟新分頁時"
@@ -3335,6 +3519,7 @@ settings.new_tab:
   uk: Під час відкриття нової вкладки
   sk: Pri otvorení novej karty
   cs: Při otevření nové karty
+  tr: Yeni sekme açtığınızda
 settings.new_tab_box:
   en: Go to folder
   zh-TW: 前往資料夾
@@ -3353,6 +3538,7 @@ settings.new_tab_box:
   uk: Перейти до папки
   sk: Prejsť do priečinka
   cs: Přejít do složky
+  tr: Klasöre git
 settings.new_tab_home:
   en: New tab with Home
   zh-TW: 新分頁開首頁
@@ -3371,6 +3557,7 @@ settings.new_tab_home:
   uk: Нова вкладка з Головною
   sk: Nová karta s domovskou stránkou
   cs: Nová karta s úvodní stránkou
+  tr: Giriş ile yeni sekme
 settings.last_tab:
   en: When the last tab is closed
   zh-TW: 關閉最後一個分頁時
@@ -3389,6 +3576,7 @@ settings.last_tab:
   uk: Під час закриття останньої вкладки
   sk: Po zavretí poslednej karty
   cs: Při zavření poslední karty
+  tr: Son sekme kapatıldığında
 settings.last_tab_close:
   en: Close the window
   zh-TW: 關閉視窗
@@ -3407,6 +3595,7 @@ settings.last_tab_close:
   uk: Закрити вікно
   sk: Zavrieť okno
   cs: Zavřít okno
+  tr: Pencereyi kapat
 settings.last_tab_home:
   en: Open Home
   zh-TW: 開啟首頁
@@ -3425,6 +3614,7 @@ settings.last_tab_home:
   uk: Відкрити Головну
   sk: Otvoriť domovskú stránku
   cs: Otevřít úvodní stránku
+  tr: "Giriş'i aç"
 settings.portable:
   en: "Portable mode: everything stays in the data folder next to arke.exe, so the options that would write to Windows (Start menu, startup, folder handling, the search service) are off."
   zh-TW: "可攜模式：所有檔案都放在 arke.exe 旁的 data 資料夾，所以會寫入 Windows 的選項（開始功能表、開機啟動、資料夾接管、搜尋服務）都已關閉。"
@@ -3443,6 +3633,7 @@ settings.portable:
   uk: "Портативний режим: усе зберігається в папці data поруч з arke.exe, тому параметри, що пишуть у Windows (меню «Пуск», автозапуск, обробка папок, служба пошуку), вимкнено."
   sk: "Prenosný režim: všetko zostáva v priečinku data vedľa arke.exe, preto sú vypnuté možnosti, ktoré by zapisovali do Windows (ponuka Štart, spúšťanie, spracovanie priečinkov, služba vyhľadávania)."
   cs: "Přenosný režim: vše zůstává ve složce data vedle arke.exe, proto jsou volby, které by zapisovaly do Windows (nabídka Start, spouštění, zpracování složek, vyhledávací služba), vypnuty."
+  tr: "Taşınabilir mod: her şey arke.exe'nin yanındaki data klasöründe kalır; bu yüzden Windows'a yazacak seçenekler (Başlat menüsü, başlangıç, klasör açma, arama hizmeti) kapalıdır."
 settings.sidebar_peek:
   en: Open the collapsed sidebar when the pointer rests at the window's left edge
   zh-TW: 滑鼠停在視窗左緣時展開收起的側邊欄
@@ -3461,6 +3652,7 @@ settings.sidebar_peek:
   uk: Розгортати згорнуту бічну панель, коли вказівник зупиняється біля лівого краю вікна
   sk: Otvoriť zbalený bočný panel, keď ukazovateľ zostane pri ľavom okraji okna
   cs: Otevřít sbalený boční panel, když ukazatel spočine u levého okraje okna
+  tr: İşaretçi pencerenin sol kenarında bekleyince daraltılmış kenar çubuğunu aç
 settings.sidebar_follow:
   en: Open This PC to the current folder
   zh-TW: 此電腦跟著目前資料夾展開
@@ -3479,6 +3671,7 @@ settings.sidebar_follow:
   uk: Розгортати «Цей ПК» до поточної папки
   sk: Rozbaliť Tento počítač až po aktuálny priečinok
   cs: Rozbalit Tento počítač až k aktuální složce
+  tr: "Bu bilgisayar'ı geçerli klasöre kadar aç"
 settings.list:
   en: List
   zh-TW: 清單
@@ -3497,6 +3690,7 @@ settings.list:
   uk: Список
   sk: Zoznam
   cs: Seznam
+  tr: Liste
 settings.show_hidden:
   en: Show hidden items
   zh-TW: 顯示隱藏的項目
@@ -3515,6 +3709,7 @@ settings.show_hidden:
   uk: Показувати приховані елементи
   sk: Zobraziť skryté položky
   cs: Zobrazit skryté položky
+  tr: Gizli öğeleri göster
 settings.show_protected:
   en: "Show protected system files"
   zh-TW: "顯示受保護的系統檔案"
@@ -3533,6 +3728,7 @@ settings.show_protected:
   uk: Показати захищені системні файли
   sk: Zobraziť chránené systémové súbory
   cs: Zobrazit chráněné systémové soubory
+  tr: Korunan sistem dosyalarını göster
 settings.show_protected_desc:
   en: "Such as pagefile.sys and $Recycle.Bin"
   zh-TW: "例如 pagefile.sys、$Recycle.Bin"
@@ -3551,6 +3747,7 @@ settings.show_protected_desc:
   uk: Наприклад, pagefile.sys і $Recycle.Bin
   sk: Napríklad pagefile.sys a $Recycle.Bin
   cs: Například pagefile.sys a $Recycle.Bin
+  tr: pagefile.sys ve $Recycle.Bin gibi
 settings.hide_dotfiles:
   en: "Treat names starting with a dot as hidden"
   zh-TW: "將以點開頭的項目視為隱藏"
@@ -3569,6 +3766,7 @@ settings.hide_dotfiles:
   uk: Вважати прихованими імена, що починаються з крапки
   sk: Považovať názvy začínajúce bodkou za skryté
   cs: Považovat názvy začínající tečkou za skryté
+  tr: Noktayla başlayan adları gizli say
 settings.hide_dotfiles_desc:
   en: "Such as .git and .vscode"
   zh-TW: "例如 .git、.vscode"
@@ -3587,6 +3785,7 @@ settings.hide_dotfiles_desc:
   uk: Наприклад, .git і .vscode
   sk: Napríklad .git a .vscode
   cs: Například .git a .vscode
+  tr: ".git ve .vscode gibi"
 settings.single_click:
   en: "Open items with a single click"
   zh-TW: "按一下就開啟"
@@ -3605,6 +3804,7 @@ settings.single_click:
   uk: Відкривати елементи одним клацанням
   sk: Otvárať položky jedným kliknutím
   cs: Otevírat položky jedním kliknutím
+  tr: Öğeleri tek tıklamayla aç
 settings.single_click_desc:
   en: "Ctrl+click or Shift+click to select"
   zh-TW: "按住 Ctrl 或 Shift 再按一下即可選取"
@@ -3623,6 +3823,7 @@ settings.single_click_desc:
   uk: Ctrl+клацання або Shift+клацання — для вибору
   sk: Na výber použite Ctrl+kliknutie alebo Shift+kliknutie
   cs: Výběr pomocí Ctrl+kliknutí nebo Shift+kliknutí
+  tr: Seçmek için Ctrl+tıklayın veya Shift+tıklayın
 settings.point_to_select:
   en: Select an item when the pointer rests on it
   zh-TW: 滑鼠停在項目上時選取
@@ -3641,6 +3842,7 @@ settings.point_to_select:
   uk: Вибирати елемент, коли на ньому зупиняється вказівник
   sk: Vybrať položku, keď na nej ukazovateľ spočinie
   cs: Vybrat položku, když na ní spočine ukazatel
+  tr: İşaretçi üzerinde bekleyince öğeyi seç
 settings.preview:
   en: Preview pane
   zh-TW: 預覽窗格
@@ -3659,6 +3861,7 @@ settings.preview:
   uk: Область перегляду
   sk: Panel ukážky
   cs: Panel náhledu
+  tr: Önizleme bölmesi
 settings.preview_desc:
   en: "Shows the selected item on the right"
   zh-TW: "在右側預覽選取的項目"
@@ -3677,6 +3880,7 @@ settings.preview_desc:
   uk: Показує вибраний елемент праворуч
   sk: Zobrazuje vybranú položku vpravo
   cs: Zobrazí vybranou položku vpravo
+  tr: Seçili öğeyi sağda gösterir
 settings.external_preview:
   en: Preview program for Quick Look
   zh-TW: 快速預覽用的預覽程式
@@ -3695,6 +3899,7 @@ settings.external_preview:
   uk: Програма перегляду для швидкого перегляду
   sk: Program ukážky pre Rýchlu ukážku
   cs: Program náhledu pro Rychlý náhled
+  tr: Hızlı Bakış için önizleme programı
 settings.external_preview_desc:
   en: 'Or a pipe: pipe:\\.\pipe\name message {file} || command to start it'
   zh-TW: '或具名管道：pipe:\\.\pipe\name 訊息 {file} || 啟動用的命令'
@@ -3713,6 +3918,7 @@ settings.external_preview_desc:
   uk: "Або канал: pipe:\\\\.\\pipe\\name повідомлення {file} || команда запуску"
   sk: "Alebo kanál: pipe:\\\\.\\pipe\\name správa {file} || príkaz na jeho spustenie"
   cs: "Nebo kanál: pipe:\\\\.\\pipe\\name zpráva {file} || příkaz pro jeho spuštění"
+  tr: "Ya da bir kanal: pipe:\\\\.\\pipe\\name ileti {file} || onu başlatan komut"
 settings.external_preview_switch:
   en: Message on selection change
   zh-TW: 選取改變時送出的訊息
@@ -3731,6 +3937,7 @@ settings.external_preview_switch:
   uk: Повідомлення під час зміни вибору
   sk: Správa pri zmene výberu
   cs: Zpráva při změně výběru
+  tr: Seçim değişince gönderilecek ileti
 settings.external_preview_switch_desc:
   en: "Sent to the pipe while its preview is open; empty: off"
   zh-TW: "預覽開著時送到管道；留空：不送"
@@ -3749,6 +3956,7 @@ settings.external_preview_switch_desc:
   uk: "Надсилається до каналу, поки відкрито його перегляд; порожньо: вимкнено"
   sk: "Odošle sa do kanála, kým je jeho ukážka otvorená; prázdne: vypnuté"
   cs: "Odesílá se do kanálu, dokud je jeho náhled otevřený; prázdné: vypnuto"
+  tr: "Önizlemesi açıkken kanala gönderilir; boş: kapalı"
 settings.start:
   en: "New windows open to"
   zh-TW: "新視窗開啟位置"
@@ -3767,6 +3975,7 @@ settings.start:
   uk: Нові вікна відкриваються на
   sk: Nové okná sa otvoria v
   cs: Nová okna se otevírají v
+  tr: Yeni pencerelerde açılacak yer
 settings.keep_running_alone:
   en: "Not while Arke runs as administrator or as another account: it then quits with its last window"
   zh-TW: "以系統管理員或其他帳號執行時不適用：關掉最後一個視窗就會結束"
@@ -3785,6 +3994,7 @@ settings.keep_running_alone:
   uk: "Не діє, коли Arke працює від імені адміністратора чи іншого облікового запису: тоді він закривається разом з останнім вікном"
   sk: "Neplatí, keď Arke beží ako správca alebo iný účet: vtedy sa ukončí spolu s posledným oknom"
   cs: "Neplatí, když Arke běží jako správce nebo jako jiný účet: ukončí se spolu s posledním oknem"
+  tr: "Arke yönetici veya başka bir hesap olarak çalışırken olmaz: o zaman son penceresiyle birlikte kapanır"
 settings.start_words:
   en: "startup, session, restore, reopen, previous tabs, last tabs"
   zh-TW: "啟動, 開啟時, 工作階段, 還原, 恢復, 上次的分頁"
@@ -3803,6 +4013,7 @@ settings.start_words:
   uk: запуск, сеанс, відновлення, повторне відкриття, попередні вкладки, останні вкладки
   sk: spustenie, štart, relácia, obnovenie, znovuotvorenie, predchádzajúce karty, posledné karty
   cs: spuštění, start, relace, obnovení, znovu otevřít, předchozí karty, poslední karty
+  tr: başlangıç, oturum, geri yükle, yeniden aç, önceki sekmeler, son sekmeler
 settings.start_home:
   en: User folder
   zh-TW: 使用者資料夾
@@ -3821,6 +4032,7 @@ settings.start_home:
   uk: Папка користувача
   sk: Používateľský priečinok
   cs: Uživatelská složka
+  tr: Kullanıcı klasörü
 settings.start_last:
   en: Last location
   zh-TW: 上次的位置
@@ -3839,6 +4051,7 @@ settings.start_last:
   uk: Останнє розташування
   sk: Posledné umiestnenie
   cs: Poslední umístění
+  tr: Son konum
 settings.search:
   en: Search
   zh-TW: 搜尋
@@ -3857,6 +4070,7 @@ settings.search:
   uk: Пошук
   sk: Hľadať
   cs: Hledání
+  tr: Arama
 settings.global_search:
   en: "Search this PC"
   zh-TW: "搜尋整台電腦"
@@ -3875,6 +4089,7 @@ settings.global_search:
   uk: Пошук на цьому ПК
   sk: Hľadať v tomto počítači
   cs: Hledat v tomto počítači
+  tr: Bu bilgisayarda ara
 settings.global_search_desc:
   en: "Indexes file names on local drives"
   zh-TW: "為本機磁碟的檔名建立索引"
@@ -3893,6 +4108,7 @@ settings.global_search_desc:
   uk: Індексує імена файлів на локальних дисках
   sk: Indexuje názvy súborov na lokálnych jednotkách
   cs: Indexuje názvy souborů na místních discích
+  tr: Yerel sürücülerdeki dosya adlarını dizine alır
 settings.show_extensions:
   en: "Show file name extensions"
   zh-TW: "顯示副檔名"
@@ -3911,6 +4127,7 @@ settings.show_extensions:
   uk: Показувати розширення імен файлів
   sk: Zobraziť prípony názvov súborov
   cs: Zobrazit přípony názvů souborů
+  tr: Dosya adı uzantılarını göster
 settings.show_thumbnails:
   en: "Show thumbnails"
   zh-TW: "顯示縮圖"
@@ -3929,6 +4146,7 @@ settings.show_thumbnails:
   uk: Відображати ескізи
   sk: Zobraziť miniatúry
   cs: Zobrazit miniatury
+  tr: Küçük resimleri göster
 settings.show_thumbnails_desc:
   en: "For pictures in Large icons view"
   zh-TW: "大圖示檢視中的圖片"
@@ -3947,6 +4165,7 @@ settings.show_thumbnails_desc:
   uk: Для зображень у поданні «Великі значки»
   sk: Pre obrázky v zobrazení veľkých ikon
   cs: U obrázků v zobrazení Velké ikony
+  tr: Büyük simgeler görünümündeki resimler için
 settings.clear_thumbnail_cache:
   en: "Clear cache (%{size})"
   zh-TW: "清除快取（%{size}）"
@@ -3965,6 +4184,7 @@ settings.clear_thumbnail_cache:
   uk: Очистити кеш (%{size})
   sk: Vymazať vyrovnávaciu pamäť (%{size})
   cs: Vymazat mezipaměť (%{size})
+  tr: Önbelleği temizle (%{size})
 settings.network_thumbnails:
   en: "Thumbnails on network locations"
   zh-TW: "網路位置也顯示縮圖"
@@ -3983,6 +4203,7 @@ settings.network_thumbnails:
   uk: Ескізи в мережевих розташуваннях
   sk: Miniatúry v sieťových umiestneniach
   cs: Miniatury v síťových umístěních
+  tr: Ağ konumlarında küçük resimler
 settings.network_thumbnails_desc:
   en: "Slower, since they're read from the server"
   zh-TW: "需從伺服器讀取，速度較慢"
@@ -4001,6 +4222,7 @@ settings.network_thumbnails_desc:
   uk: Повільніше, бо читаються із сервера
   sk: Pomalšie, keďže sa čítajú zo servera
   cs: Pomalejší, protože se čtou ze serveru
+  tr: Sunucudan okunduğu için daha yavaştır
 settings.network_thumbnails_words:
   en: "network, nas, share, smb, unc, mapped drive, network drive, server, photos, pictures, previews, no thumbnails"
   zh-TW: "網路, 網路磁碟機, 網路磁碟, 網路芳鄰, 共用資料夾, 伺服器, 縮圖, 預覽, 圖片, 照片, 沒有縮圖"
@@ -4019,6 +4241,7 @@ settings.network_thumbnails_words:
   uk: мережа, nas, спільна папка, smb, unc, мережевий диск, сервер, фото, зображення, перегляд, немає ескізів
   sk: sieť, nas, zdieľanie, smb, unc, namapovaná jednotka, sieťová jednotka, server, fotky, obrázky, ukážky, bez miniatúr
   cs: síť, nas, sdílení, smb, unc, mapovaný disk, síťový disk, server, fotky, obrázky, náhledy, bez miniatur
+  tr: ağ, nas, paylaşım, smb, unc, eşlenen sürücü, ağ sürücüsü, sunucu, fotoğraflar, resimler, önizlemeler, küçük resim yok
 settings.default_view:
   en: "Default view"
   zh-TW: "預設檢視"
@@ -4037,6 +4260,7 @@ settings.default_view:
   uk: Подання за замовчуванням
   sk: Predvolené zobrazenie
   cs: Výchozí zobrazení
+  tr: Varsayılan görünüm
 settings.view_details:
   en: "Details"
   zh-TW: "詳細資料"
@@ -4055,6 +4279,7 @@ settings.view_details:
   uk: Подробиці
   sk: Podrobnosti
   cs: Podrobnosti
+  tr: Ayrıntılar
 settings.view_icons:
   en: "Large icons"
   zh-TW: "大圖示"
@@ -4073,6 +4298,7 @@ settings.view_icons:
   uk: Великі значки
   sk: Veľké ikony
   cs: Velké ikony
+  tr: Büyük simgeler
 settings.view_columns:
   en: "Columns"
   zh-TW: "分欄"
@@ -4091,6 +4317,7 @@ settings.view_columns:
   uk: Стовпці
   sk: Stĺpce
   cs: Sloupce
+  tr: Sütunlar
 settings.view_photos:
   en: "Photos"
   zh-TW: "相片"
@@ -4109,6 +4336,7 @@ settings.view_photos:
   uk: Фотографії
   sk: Fotografie
   cs: Fotografie
+  tr: Fotoğraflar
 settings.sort_by:
   en: "Sort by"
   zh-TW: "排序方式"
@@ -4127,6 +4355,7 @@ settings.sort_by:
   uk: Сортування
   sk: Zoradiť podľa
   cs: Seřadit podle
+  tr: Sıralama ölçütü
 settings.sort_by_desc:
   en: "For tabs you haven't sorted yourself"
   zh-TW: "套用到未手動排序的分頁"
@@ -4145,6 +4374,7 @@ settings.sort_by_desc:
   uk: Застосовується до вкладок, які ви не сортували самі
   sk: Pre karty, ktoré ste sami nezoradili
   cs: Pro karty, které jste neřadili ručně
+  tr: Kendiniz sıralamadığınız sekmeler için
 settings.sort_by_desc_folders:
   en: "For folders you haven't sorted yourself"
   zh-TW: "套用到未手動排序的資料夾"
@@ -4163,6 +4393,7 @@ settings.sort_by_desc_folders:
   uk: Застосовується до папок, які ви не сортували самі
   sk: Pre priečinky, ktoré ste sami nezoradili
   cs: Pro složky, které jste neřadili ručně
+  tr: Kendiniz sıralamadığınız klasörler için
 settings.folder_views:
   en: "Remember view for each folder"
   zh-TW: "記住每個資料夾的檢視"
@@ -4181,6 +4412,7 @@ settings.folder_views:
   uk: Запам’ятовувати подання для кожної папки
   sk: Pamätať si zobrazenie každého priečinka
   cs: Pamatovat si zobrazení každé složky
+  tr: Her klasörün görünümünü anımsa
 settings.folder_views_desc:
   en: "Folders reopen with the view, sort, grouping and columns you last picked there. To use them in the folders inside as well, check “Also apply to subfolders” under the Sort button"
   zh-TW: "資料夾會以上次選擇的檢視、排序、分組與欄位開啟。要連裡面的資料夾一起，在排序按鈕裡勾選「也套用到子資料夾」"
@@ -4199,6 +4431,7 @@ settings.folder_views_desc:
   uk: Папки відкриваються з поданням, сортуванням, групуванням і стовпцями, які ви вибрали востаннє. Щоб вони діяли й у вкладених папках, позначте «Застосовувати й до вкладених папок» під кнопкою сортування
   sk: Priečinky sa znova otvoria so zobrazením, zoradením, zoskupením a stĺpcami, ktoré ste tam naposledy vybrali. Ak majú platiť aj pre priečinky v nich, začiarknite „Použiť aj na podpriečinky“ pod tlačidlom zoradenia
   cs: Složky se otevřou se zobrazením, řazením, seskupením a sloupci, které jste tam naposledy zvolili. Mají-li platit i pro složky v nich, zaškrtněte „Použít i na podsložky“ pod tlačítkem řazení
+  tr: Klasörler, orada son seçtiğiniz görünüm, sıralama, gruplandırma ve sütunlarla açılır. Bunları alt klasörlerde de kullanmak için Sırala düğmesinin altındaki “Alt klasörlere de uygula” seçeneğini işaretleyin
 settings.folder_views_reset:
   en: "Reset folder views"
   zh-TW: "重設資料夾檢視"
@@ -4217,6 +4450,7 @@ settings.folder_views_reset:
   uk: Скинути подання папок
   sk: Obnoviť zobrazenia priečinkov
   cs: Obnovit zobrazení složek
+  tr: Klasör görünümlerini sıfırla
 settings.folder_views_none:
   en: "None remembered yet"
   zh-TW: "還沒有記住的資料夾"
@@ -4235,6 +4469,7 @@ settings.folder_views_none:
   uk: Поки нічого не запам’ятано
   sk: Zatiaľ nie je nič zapamätané
   cs: Zatím nic zapamatováno
+  tr: Henüz anımsanan yok
 settings.search_ranking:
   en: "Results"
   zh-TW: "結果排序"
@@ -4253,6 +4488,7 @@ settings.search_ranking:
   uk: Результати
   sk: Výsledky
   cs: Výsledky
+  tr: Sonuçlar
 settings.search_default:
   en: Default search scope
   zh-TW: 搜尋框預設範圍
@@ -4271,6 +4507,7 @@ settings.search_default:
   uk: Область пошуку за замовчуванням
   sk: Predvolený rozsah vyhľadávania
   cs: Výchozí rozsah hledání
+  tr: Varsayılan arama kapsamı
 settings.search_default_desc:
   en: Where an empty search box starts, however you get into it
   zh-TW: 空的搜尋框從哪個範圍開始，不論怎麼進入搜尋框
@@ -4289,6 +4526,7 @@ settings.search_default_desc:
   uk: Звідки починається порожнє поле пошуку, незалежно від способу входу в нього
   sk: Odkiaľ začína prázdne vyhľadávacie pole, bez ohľadu na to, ako sa doň dostanete
   cs: Čím začíná prázdné vyhledávací pole, bez ohledu na to, jak se k němu dostanete
+  tr: Boş arama kutusunun, nasıl açarsanız açın, nereden başlayacağı
 settings.search_history:
   en: "Put what you open first"
   zh-TW: "常用的排前面"
@@ -4307,6 +4545,7 @@ settings.search_history:
   uk: Спершу показувати те, що ви відкриваєте
   sk: Uprednostniť to, čo otvárate
   cs: Dávat na začátek to, co otevíráte
+  tr: İlk açtıklarınızı öne al
 settings.search_history_desc:
   en: "Files you open often come first; the history stays on this PC"
   zh-TW: "常開的檔案排前面；記錄只存在這台電腦"
@@ -4325,6 +4564,7 @@ settings.search_history_desc:
   uk: Файли, які ви часто відкриваєте, йдуть першими; журнал зберігається лише на цьому ПК
   sk: Často otvárané súbory sú na začiatku; história zostáva v tomto počítači
   cs: Často otevírané soubory jsou první; historie zůstává v tomto počítači
+  tr: Sık açtığınız dosyalar önce gelir; geçmiş bu bilgisayarda kalır
 settings.remember_folders:
   en: "Remember folders you visit"
   zh-TW: "記住造訪過的資料夾"
@@ -4343,6 +4583,7 @@ settings.remember_folders:
   uk: Запам’ятовувати відвідані папки
   sk: Pamätať si navštívené priečinky
   cs: Pamatovat si navštívené složky
+  tr: Ziyaret ettiğiniz klasörleri anımsa
 settings.remember_folders_desc:
   en: "Listed by the path bar, the command palette and the taskbar jump list; nothing new is kept while off"
   zh-TW: "顯示在路徑列、命令面板與工作列的跳躍清單；關閉後不再記錄新的"
@@ -4361,6 +4602,7 @@ settings.remember_folders_desc:
   uk: Показуються в рядку шляху, палітрі команд і списку переходів на панелі завдань; поки вимкнено, нове не зберігається
   sk: Zobrazujú sa v paneli cesty, palete príkazov a v zozname odkazov na paneli úloh; kým je vypnuté, nič nové sa neukladá
   cs: Zobrazují se v adresním řádku, paletě příkazů a seznamu odkazů na hlavním panelu; po vypnutí se nic nového neukládá
+  tr: Yol çubuğu, komut paleti ve görev çubuğu atlama listesinde gösterilir; kapalıyken yeni bir şey tutulmaz
 settings.remember_commands:
   en: "Remember commands you run"
   zh-TW: "記住執行過的指令"
@@ -4379,6 +4621,7 @@ settings.remember_commands:
   uk: Запам’ятовувати виконані команди
   sk: Pamätať si spustené príkazy
   cs: Pamatovat si spuštěné příkazy
+  tr: Çalıştırdığınız komutları anımsa
 settings.remember_commands_desc:
   en: "The command palette lists them first; nothing new is kept while off"
   zh-TW: "命令面板會把它們排在最前面；關閉後不再記錄新的"
@@ -4397,6 +4640,7 @@ settings.remember_commands_desc:
   uk: Палітра команд показує їх першими; поки вимкнено, нове не зберігається
   sk: Paleta príkazov ich zobrazuje na začiatku; kým je vypnuté, nič nové sa neukladá
   cs: Paleta příkazů je uvádí na začátku; po vypnutí se nic nového neukládá
+  tr: Komut paleti onları önce listeler; kapalıyken yeni bir şey tutulmaz
 settings.search_history_clear:
   en: "Clear history"
   zh-TW: "清除記錄"
@@ -4415,6 +4659,7 @@ settings.search_history_clear:
   uk: Очистити журнал
   sk: Vymazať históriu
   cs: Vymazat historii
+  tr: Geçmişi temizle
 settings.search_history_none:
   en: "No history yet"
   zh-TW: "還沒有記錄"
@@ -4433,6 +4678,7 @@ settings.search_history_none:
   uk: Журналу ще немає
   sk: Zatiaľ žiadna história
   cs: Zatím žádná historie
+  tr: Henüz geçmiş yok
 settings.sort_direction:
   en: "Order"
   zh-TW: "排序方向"
@@ -4451,6 +4697,7 @@ settings.sort_direction:
   uk: Порядок
   sk: Poradie
   cs: Pořadí
+  tr: Sıra
 settings.ascending:
   en: "Ascending"
   zh-TW: "遞增"
@@ -4469,6 +4716,7 @@ settings.ascending:
   uk: За зростанням
   sk: Vzostupne
   cs: Vzestupně
+  tr: Artan
 settings.descending:
   en: "Descending"
   zh-TW: "遞減"
@@ -4487,6 +4735,7 @@ settings.descending:
   uk: За спаданням
   sk: Zostupne
   cs: Sestupně
+  tr: Azalan
 settings.folders:
   en: "Folders"
   zh-TW: "資料夾"
@@ -4505,6 +4754,7 @@ settings.folders:
   uk: Папки
   sk: Priečinky
   cs: Složky
+  tr: Klasörler
 settings.folders_first:
   en: "Follow the sort direction"
   zh-TW: "跟著排序方向"
@@ -4523,6 +4773,7 @@ settings.folders_first:
   uk: За напрямком сортування
   sk: Podľa smeru zoradenia
   cs: Podle směru řazení
+  tr: Sıralama yönünü izle
 settings.folders_always_first:
   en: "Always first"
   zh-TW: "永遠在最前面"
@@ -4541,6 +4792,7 @@ settings.folders_always_first:
   uk: Завжди першими
   sk: Vždy na začiatku
   cs: Vždy první
+  tr: Her zaman önce
 settings.folders_mixed:
   en: "Mixed with files"
   zh-TW: "和檔案一起排"
@@ -4559,6 +4811,7 @@ settings.folders_mixed:
   uk: Разом із файлами
   sk: Zmiešané so súbormi
   cs: Smíchané se soubory
+  tr: Dosyalarla karışık
 settings.language:
   en: "Language"
   zh-TW: "語言"
@@ -4577,6 +4830,7 @@ settings.language:
   uk: Мова
   sk: Jazyk
   cs: Jazyk
+  tr: Dil
 settings.language_system:
   en: "System"
   zh-TW: "跟隨系統"
@@ -4595,6 +4849,7 @@ settings.language_system:
   pl: Systemowy
   sk: Systémový
   cs: Systémový
+  tr: Sistem
 settings.columns:
   en: "Visible columns"
   zh-TW: 顯示的欄位
@@ -4613,6 +4868,7 @@ settings.columns:
   uk: Видимі стовпці
   sk: Viditeľné stĺpce
   cs: Viditelné sloupce
+  tr: Görünen sütunlar
 settings.columns_desc:
   en: "Name is always shown. Drag headers to reorder"
   zh-TW: "名稱一定會顯示，拖曳欄位標題可調整順序"
@@ -4631,6 +4887,7 @@ settings.columns_desc:
   uk: Ім’я показується завжди. Перетягніть заголовки, щоб змінити порядок
   sk: Názov je vždy zobrazený. Presúvaním hlavičiek zmeníte poradie
   cs: Název je vždy zobrazen. Přetažením záhlaví změníte pořadí
+  tr: Ad her zaman gösterilir. Sıralamak için başlıkları sürükleyin
 settings.dates:
   en: "Date format"
   zh-TW: "日期格式"
@@ -4649,6 +4906,7 @@ settings.dates:
   uk: Формат дати
   sk: Formát dátumu
   cs: Formát data
+  tr: Tarih biçimi
 settings.dates_short:
   en: "Short (%{example})"
   zh-TW: "簡短（%{example}）"
@@ -4667,6 +4925,7 @@ settings.dates_short:
   uk: Короткий (%{example})
   sk: Krátky (%{example})
   cs: Krátký (%{example})
+  tr: Kısa (%{example})
 settings.dates_full:
   en: "Full (%{example})"
   zh-TW: "完整（%{example}）"
@@ -4685,6 +4944,7 @@ settings.dates_full:
   uk: Повний (%{example})
   sk: Úplný (%{example})
   cs: Úplný (%{example})
+  tr: Tam (%{example})
 settings.size_units:
   en: "File size units"
   zh-TW: "檔案大小單位"
@@ -4703,6 +4963,7 @@ settings.size_units:
   uk: Одиниці розміру файлів
   sk: Jednotky veľkosti súborov
   cs: Jednotky velikosti souborů
+  tr: Dosya boyutu birimleri
 settings.size_units_binary:
   en: "1 KB = 1024 bytes (like Windows)"
   zh-TW: "1 KB = 1024 位元組（同 Windows）"
@@ -4721,6 +4982,7 @@ settings.size_units_binary:
   uk: 1 КБ = 1024 байт (як у Windows)
   sk: 1 KB = 1024 bajtov (ako vo Windows)
   cs: 1 KB = 1024 bajtů (jako ve Windows)
+  tr: 1 KB = 1024 bayt (Windows gibi)
 settings.size_units_decimal:
   en: "1 KB = 1000 bytes"
   zh-TW: "1 KB = 1000 位元組"
@@ -4739,6 +5001,7 @@ settings.size_units_decimal:
   uk: 1 КБ = 1000 байт
   sk: 1 KB = 1000 bajtov
   cs: 1 KB = 1000 bajtů
+  tr: 1 KB = 1000 bayt
 settings.kb_sizes:
   en: "Always show sizes in KB"
   zh-TW: "大小一律以 KB 顯示"
@@ -4757,6 +5020,7 @@ settings.kb_sizes:
   uk: Завжди показувати розміри в КБ
   sk: Vždy zobrazovať veľkosti v KB
   cs: Vždy zobrazovat velikosti v KB
+  tr: Boyutları her zaman KB olarak göster
 settings.kb_sizes_desc:
   en: "In the Size column, like File Explorer"
   zh-TW: "在大小欄，同檔案總管"
@@ -4775,6 +5039,7 @@ settings.kb_sizes_desc:
   uk: У стовпці «Розмір», як у Провіднику
   sk: V stĺpci Veľkosť, ako v Prieskumníkovi
   cs: Ve sloupci Velikost, jako v Průzkumníku souborů
+  tr: Boyut sütununda, Dosya Gezgini gibi
 settings.autostart:
   en: "Start when I sign in to Windows"
   zh-TW: "登入 Windows 時啟動"
@@ -4793,6 +5058,7 @@ settings.autostart:
   uk: Запускати під час входу в Windows
   sk: Spustiť po prihlásení do Windows
   cs: Spustit po přihlášení do Windows
+  tr: "Windows'ta oturum açınca başlat"
 settings.autostart_desc:
   en: "Waits in the background without a window"
   zh-TW: "在背景待命，不開視窗"
@@ -4811,6 +5077,7 @@ settings.autostart_desc:
   uk: Очікує у фоновому режимі без вікна
   sk: Čaká na pozadí bez okna
   cs: Čeká na pozadí bez okna
+  tr: Penceresiz olarak arka planda bekler
 settings.autostart_linux:
   en: "Start when I log in"
   zh-TW: "登入時啟動"
@@ -4829,6 +5096,7 @@ settings.autostart_linux:
   uk: Запускати під час входу
   sk: Spustiť po prihlásení
   cs: Spustit po přihlášení
+  tr: Oturum açınca başlat
 settings.start_menu_linux:
   en: "Show Arke in the application menu"
   zh-TW: "在應用程式選單顯示 Arke"
@@ -4847,6 +5115,7 @@ settings.start_menu_linux:
   uk: Показувати Arke в меню застосунків
   sk: Zobraziť Arke v ponuke aplikácií
   cs: Zobrazit Arke v nabídce aplikací
+  tr: "Arke'yi uygulama menüsünde göster"
 # Arke's entry in the Linux application menu (its desktop file): what kind of program it is, what
 # it does, and the action that opens a new window.
 settings.menu_entry_kind:
@@ -4867,6 +5136,7 @@ settings.menu_entry_kind:
   uk: Файловий менеджер
   sk: Správca súborov
   cs: Správce souborů
+  tr: Dosya Yöneticisi
 settings.menu_entry_comment:
   en: "Browse and manage your files"
   zh-TW: "瀏覽與管理檔案"
@@ -4885,6 +5155,7 @@ settings.menu_entry_comment:
   uk: Перегляд і керування файлами
   sk: Prehliadajte súbory a spravujte ich
   cs: Procházení a správa souborů
+  tr: Dosyalarınıza göz atın ve yönetin
 settings.menu_entry_new_window:
   en: "New Window"
   zh-TW: "開新視窗"
@@ -4903,6 +5174,7 @@ settings.menu_entry_new_window:
   uk: Нове вікно
   sk: Nové okno
   cs: Nové okno
+  tr: Yeni Pencere
 settings.tray:
   en: "Show icon in the notification area"
   zh-TW: "在通知區域顯示圖示"
@@ -4921,6 +5193,7 @@ settings.tray:
   uk: Показувати значок в області сповіщень
   sk: Zobraziť ikonu v oblasti oznámení
   cs: Zobrazit ikonu v oznamovací oblasti
+  tr: Bildirim alanında simge göster
 settings.tray_missing:
   en: "This desktop shows no notification area icons right now. GNOME needs its AppIndicator extension; the icon appears as soon as there is one."
   zh-TW: "這個桌面目前沒有顯示通知區域圖示。GNOME 需要 AppIndicator 擴充功能；一旦有了，圖示就會出現。"
@@ -4939,6 +5212,7 @@ settings.tray_missing:
   uk: Цей робочий стіл зараз не показує значки в області сповіщень. GNOME потребує розширення AppIndicator; щойно воно з’явиться, з’явиться й значок.
   sk: Táto plocha momentálne nezobrazuje ikony v oblasti oznámení. GNOME vyžaduje rozšírenie AppIndicator; ikona sa zobrazí, hneď ako bude k dispozícii.
   cs: Tato plocha momentálně nezobrazuje ikony v oznamovací oblasti. GNOME potřebuje rozšíření AppIndicator; ikona se objeví, jakmile bude k dispozici.
+  tr: "Bu masaüstü şu anda bildirim alanı simgesi göstermiyor. GNOME'un AppIndicator uzantısı gerekir; uzantı olur olmaz simge görünür."
 settings.keep_running:
   en: "Keep running after closing windows"
   zh-TW: "關閉視窗後繼續在背景執行"
@@ -4957,6 +5231,7 @@ settings.keep_running:
   uk: Продовжувати працювати після закриття вікон
   sk: Ponechať spustené po zavretí okien
   cs: Ponechat spuštěné po zavření oken
+  tr: Pencereler kapatıldıktan sonra çalışmaya devam et
 settings.keep_running_takeover:
   en: "Turning this off also stops opening folders in Arke"
   zh-TW: "關閉後，也會停止用 Arke 開啟資料夾"
@@ -4975,6 +5250,7 @@ settings.keep_running_takeover:
   uk: Вимкнення також припиняє відкривання папок в Arke
   sk: Vypnutím sa zastaví aj otváranie priečinkov v Arke
   cs: Vypnutím se zároveň přestanou otevírat složky v Arke
+  tr: "Bunu kapatmak, klasörleri Arke'de açmayı da durdurur"
 settings.keep_running_desc:
   en: "Opens faster next time"
   zh-TW: "下次開啟更快"
@@ -4993,6 +5269,7 @@ settings.keep_running_desc:
   uk: Наступного разу відкриється швидше
   sk: Nabudúce sa otvorí rýchlejšie
   cs: Příště se otevře rychleji
+  tr: Bir dahaki sefere daha hızlı açılır
 settings.also_keeps_running:
   en: "Also turns on “Keep running after closing windows”"
   zh-TW: "會一併開啟「關閉視窗後繼續在背景執行」"
@@ -5011,6 +5288,7 @@ settings.also_keeps_running:
   uk: "Також вмикає «Продовжувати працювати після закриття вікон»"
   sk: Zapne aj „Ponechať spustené po zavretí okien“
   cs: Zapne také „Ponechat spuštěné po zavření oken“
+  tr: "“Pencereler kapatıldıktan sonra çalışmaya devam et” seçeneğini de açar"
 settings.takeover:
   en: "Open folders in Arke"
   zh-TW: "用 Arke 開啟資料夾"
@@ -5029,6 +5307,7 @@ settings.takeover:
   uk: Відкривати папки в Arke
   sk: Otvárať priečinky v Arke
   cs: Otevírat složky v Arke
+  tr: "Klasörleri Arke'de aç"
 settings.takeover_desc:
   en: "Folders other apps open, \"Show in folder\" included, open in Arke; turn it off to undo it"
   zh-TW: "其他程式開的資料夾（含「在資料夾中顯示」）也用 Arke；關閉即還原"
@@ -5047,6 +5326,7 @@ settings.takeover_desc:
   uk: Папки, які відкривають інші застосунки (зокрема «Показати в папці»), відкриваються в Arke; вимкніть, щоб скасувати
   sk: Priečinky, ktoré otvárajú iné aplikácie, vrátane „Zobraziť v priečinku“, sa otvoria v Arke; vypnutím to vrátite späť
   cs: Složky otevírané jinými aplikacemi, včetně příkazu „Zobrazit ve složce“, se otevřou v Arke; vypnutím to vrátíte zpět
+  tr: "\"Klasörde göster\" dahil diğer uygulamaların açtığı klasörler Arke'de açılır; geri almak için kapatın"
 settings.takeover_admin:
   en: "Programs run as administrator, like Task Manager, still open File Explorer"
   zh-TW: "工作管理員等以系統管理員執行的程式還會用檔案總管開"
@@ -5065,6 +5345,7 @@ settings.takeover_admin:
   uk: Програми, запущені від імені адміністратора, як-от Диспетчер завдань, і далі відкривають Провідник
   sk: Programy spustené ako správca, napríklad Správca úloh, stále otvárajú Prieskumník
   cs: Programy spuštěné jako správce, například Správce úloh, stále otevírají Průzkumník souborů
+  tr: "Görev Yöneticisi gibi yönetici olarak çalışan programlar yine Dosya Gezgini'ni açar"
 settings.takeover_admin_fix:
   en: "Fix"
   zh-TW: "修正"
@@ -5083,6 +5364,7 @@ settings.takeover_admin_fix:
   uk: Виправити
   sk: Opraviť
   cs: Opravit
+  tr: Düzelt
 settings.takeover_icon:
   en: "On this PC the taskbar's File Explorer icon still opens File Explorer; unpin it and pin Arke instead"
   zh-TW: "這台電腦工作列上的檔案總管圖示仍會開啟檔案總管；可取消釘選它，改把 Arke 釘選到工作列"
@@ -5101,6 +5383,7 @@ settings.takeover_icon:
   uk: На цьому ПК значок Провідника на панелі завдань і далі відкриває Провідник; відкріпіть його й закріпіть Arke
   sk: V tomto počítači ikona Prieskumníka na paneli úloh stále otvára Prieskumník; odopnite ju a pripnite namiesto nej Arke
   cs: V tomto počítači ikona Průzkumníku souborů na hlavním panelu stále otevírá Průzkumník souborů; odepněte ji a připněte místo ní Arke
+  tr: "Bu bilgisayarda görev çubuğundaki Dosya Gezgini simgesi yine Dosya Gezgini'ni açar; onu kaldırıp yerine Arke'yi sabitleyin"
 settings.single_window:
   en: "Single window"
   zh-TW: "單一視窗"
@@ -5119,6 +5402,7 @@ settings.single_window:
   uk: Одне вікно
   sk: Jedno okno
   cs: Jedno okno
+  tr: Tek pencere
 settings.single_window_desc:
   en: "Folders opened from elsewhere open as tabs, not new windows"
   zh-TW: "從別處開的資料夾加成分頁，不另開視窗"
@@ -5137,6 +5421,7 @@ settings.single_window_desc:
   uk: Папки, відкриті ззовні, відкриваються як вкладки, а не нові вікна
   sk: Priečinky otvorené z iných miest sa otvoria ako karty, nie ako nové okná
   cs: Složky otevřené z jiných míst se otevřou jako karty, ne jako nová okna
+  tr: Başka yerden açılan klasörler yeni pencere yerine sekme olarak açılır
 settings.win_e:
   en: "Win+E and the File Explorer icon open Arke too"
   zh-TW: "Win+E 和檔案總管圖示也開 Arke"
@@ -5155,6 +5440,7 @@ settings.win_e:
   uk: Win+E і значок Провідника теж відкривають Arke
   sk: Win+E a ikona Prieskumníka otvoria tiež Arke
   cs: Win+E a ikona Průzkumníku souborů otevřou také Arke
+  tr: "Win+E ve Dosya Gezgini simgesi de Arke'yi açar"
 settings.win_e_desc:
   en: "Off: File Explorer you start yourself stays File Explorer"
   zh-TW: "關閉時，自己開的檔案總管仍是檔案總管"
@@ -5173,6 +5459,7 @@ settings.win_e_desc:
   uk: "Вимкнено: Провідник, який ви запускаєте самі, лишається Провідником"
   sk: "Vypnuté: Prieskumník, ktorý spustíte sami, zostane Prieskumníkom"
   cs: "Vypnuto: Průzkumník souborů, který spustíte sami, zůstane Průzkumníkem souborů"
+  tr: "Kapalı: kendiniz başlattığınız Dosya Gezgini, Dosya Gezgini olarak kalır"
 settings.nav_scope:
   en: "Back and forward"
   zh-TW: "上一頁／下一頁"
@@ -5191,6 +5478,7 @@ settings.nav_scope:
   uk: Назад і вперед
   sk: Späť a dopredu
   cs: Zpět a vpřed
+  tr: Geri ve ileri
 settings.nav_scope_desc:
   en: "Once a tab has gone back as far as it can, Back returns to the tab you came from"
   zh-TW: "分頁退到底時，回到你來之前的分頁"
@@ -5209,6 +5497,7 @@ settings.nav_scope_desc:
   uk: Коли вкладка повернулася якнайдалі, «Назад» повертає до вкладки, з якої ви прийшли
   sk: Keď sa karta vráti tak ďaleko, ako sa dá, tlačidlo Späť sa vráti na kartu, z ktorej ste prišli
   cs: Jakmile se karta vrátí co nejdále, Zpět se vrátí na kartu, ze které jste přišli
+  tr: Sekme gidebildiği kadar geri gidince, Geri geldiğiniz sekmeye döner
 settings.nav_scope_across:
   en: "Across tabs, in the order you went"
   zh-TW: "跨分頁，依你走過的順序"
@@ -5227,6 +5516,7 @@ settings.nav_scope_across:
   uk: Між вкладками, у порядку переходів
   sk: Medzi kartami v poradí, v akom ste prechádzali
   cs: Napříč kartami, v pořadí, jak jste postupovali
+  tr: Sekmeler arasında, gittiğiniz sırayla
 settings.nav_scope_within:
   en: "Within the current tab"
   zh-TW: "只在目前分頁"
@@ -5245,6 +5535,7 @@ settings.nav_scope_within:
   uk: Лише в поточній вкладці
   sk: V rámci aktuálnej karty
   cs: V rámci aktuální karty
+  tr: Geçerli sekme içinde
 settings.swipe_nav:
   en: "Swipe to go back and forward"
   zh-TW: "滑動切換上一頁／下一頁"
@@ -5263,6 +5554,7 @@ settings.swipe_nav:
   uk: Гортання для переходу назад і вперед
   sk: Potiahnutím prejsť späť a dopredu
   cs: Přejetím se vrátit zpět nebo vpřed
+  tr: Geri ve ileri gitmek için kaydır
 settings.swipe_nav_desc:
   en: "Swipe left or right with two fingers on the touchpad"
   zh-TW: "在觸控板上用兩指左右滑動"
@@ -5281,6 +5573,7 @@ settings.swipe_nav_desc:
   uk: Проведіть двома пальцями вліво або вправо по сенсорній панелі
   sk: Potiahnite dvoma prstami doľava alebo doprava na touchpade
   cs: Přejeďte dvěma prsty doleva nebo doprava po touchpadu
+  tr: Dokunmatik yüzeyde iki parmakla sola veya sağa kaydırın
 settings.fast_recycle:
   en: "Fast Recycle Bin"
   zh-TW: "快速丟回收筒"
@@ -5299,6 +5592,7 @@ settings.fast_recycle:
   uk: Швидкий кошик
   sk: Rýchly Kôš
   cs: Rychlý Koš
+  tr: Hızlı Geri Dönüşüm Kutusu
 settings.fast_recycle_desc:
   en: "Deleting big folders doesn't wait; restoring works the same"
   zh-TW: "大資料夾刪除不用等，還原方式不變"
@@ -5317,6 +5611,7 @@ settings.fast_recycle_desc:
   uk: Видалення великих папок не потребує очікування; відновлення працює так само
   sk: Odstraňovanie veľkých priečinkov nečaká; obnovenie funguje rovnako
   cs: Odstraňování velkých složek nevyžaduje čekání; obnovení funguje stejně
+  tr: Büyük klasörleri silerken beklenmez; geri yükleme aynı şekilde çalışır
 settings.fast_copy:
   en: "Fast copy"
   zh-TW: "快速複製"
@@ -5335,6 +5630,7 @@ settings.fast_copy:
   uk: Швидке копіювання
   sk: Rýchle kopírovanie
   cs: Rychlé kopírování
+  tr: Hızlı kopyalama
 settings.fast_copy_desc:
   en: "Copies several files at once on local SSDs; Windows handles the rest"
   zh-TW: "在本機 SSD 上同時複製多個檔案，其他情況交給 Windows"
@@ -5353,6 +5649,7 @@ settings.fast_copy_desc:
   uk: Копіює кілька файлів одночасно на локальних SSD; решту обробляє Windows
   sk: Kopíruje viac súborov naraz na lokálnych jednotkách SSD; zvyšok rieši Windows
   cs: Kopíruje více souborů najednou na místních discích SSD; zbytek zajišťuje Windows
+  tr: "Yerel SSD'lerde birkaç dosyayı aynı anda kopyalar; gerisini Windows halleder"
 settings.start_session:
   en: "Last tabs"
   zh-TW: "上次的分頁"
@@ -5371,6 +5668,7 @@ settings.start_session:
   uk: Останні вкладки
   sk: Posledné karty
   cs: Poslední karty
+  tr: Son sekmeler
 settings.confirm_recycle:
   en: "Ask before moving to the Recycle Bin"
   zh-TW: "移到資源回收筒前先確認"
@@ -5389,6 +5687,7 @@ settings.confirm_recycle:
   uk: Питати перед переміщенням до кошика
   sk: Pýtať sa pred presunutím do Koša
   cs: Zeptat se před přesunem do Koše
+  tr: "Geri Dönüşüm Kutusu'na taşımadan önce sor"
 settings.confirm_recycle_desc:
   en: "Permanent deletion always needs confirmation"
   zh-TW: "永久刪除一律會先確認"
@@ -5407,6 +5706,7 @@ settings.confirm_recycle_desc:
   uk: Безповоротне видалення завжди потребує підтвердження
   sk: Trvalé odstránenie vždy vyžaduje potvrdenie
   cs: Trvalé odstranění vždy vyžaduje potvrzení
+  tr: Kalıcı silme her zaman onay ister
 settings.drag_default:
   en: "Dragging files with no key held"
   zh-TW: "不按任何鍵拖曳檔案時"
@@ -5425,6 +5725,7 @@ settings.drag_default:
   uk: Перетягування файлів без натиснутих клавіш
   sk: Presúvanie súborov bez stlačeného klávesu
   cs: Přetahování souborů bez stisknuté klávesy
+  tr: Tuşa basmadan dosya sürükleme
 settings.drag_default_explorer:
   en: "Move on the same drive, copy to another"
   zh-TW: "同一磁碟內移動，到其他磁碟則複製"
@@ -5443,6 +5744,7 @@ settings.drag_default_explorer:
   uk: Переміщення в межах диска, копіювання на інший
   sk: Presunúť v rámci tej istej jednotky, kopírovať na inú
   cs: Přesunout na stejném disku, kopírovat na jiný
+  tr: Aynı sürücüde taşı, farklı sürücüye kopyala
 settings.drag_default_copy:
   en: "Always copy"
   zh-TW: "一律複製"
@@ -5461,6 +5763,7 @@ settings.drag_default_copy:
   uk: Завжди копіювати
   sk: Vždy kopírovať
   cs: Vždy kopírovat
+  tr: Her zaman kopyala
 settings.warn_extension:
   en: "Warn when changing a file extension"
   zh-TW: "變更副檔名時先提醒"
@@ -5479,6 +5782,7 @@ settings.warn_extension:
   uk: Попереджати під час зміни розширення файлу
   sk: Upozorniť pri zmene prípony súboru
   cs: Upozornit při změně přípony souboru
+  tr: Dosya uzantısı değiştirilirken uyar
 settings.archives_as_folders:
   en: Open archives as folders
   zh-TW: 把壓縮檔當成資料夾開啟
@@ -5497,6 +5801,7 @@ settings.archives_as_folders:
   uk: Відкривати архіви як папки
   sk: Otvárať archívy ako priečinky
   cs: Otevírat archivy jako složky
+  tr: Arşivleri klasör olarak aç
 settings.archives_as_folders_desc:
   en: Even when another program is their default
   zh-TW: 即使預設由其他程式開啟
@@ -5515,6 +5820,7 @@ settings.archives_as_folders_desc:
   uk: Навіть якщо типово їх відкриває інша програма
   sk: Aj keď je ich predvoleným programom iný program
   cs: I když je jejich výchozím programem jiný program
+  tr: Varsayılan programları başka olsa bile
 settings.double_click_up:
   en: "Double-click empty space to go up"
   zh-TW: "在空白處按兩下回到上一層"
@@ -5533,6 +5839,7 @@ settings.double_click_up:
   uk: Подвійне клацання на порожньому місці — на рівень вище
   sk: Dvojitým kliknutím na prázdne miesto prejdete nahor
   cs: Dvojitým kliknutím na prázdné místo přejít o úroveň výš
+  tr: Üst klasöre gitmek için boş alanı çift tıkla
 settings.status_marks:
   en: "Show status marks"
   zh-TW: "顯示狀態標記"
@@ -5551,6 +5858,7 @@ settings.status_marks:
   uk: Показувати позначки стану
   sk: Zobraziť značky stavu
   cs: Zobrazit stavové značky
+  tr: Durum işaretlerini göster
 settings.status_marks_desc:
   en: "Changes in Git and Subversion, and marks from programs such as Google Drive"
   zh-TW: "Git 和 Subversion 的變更，以及 Google 雲端硬碟等程式的標記"
@@ -5569,6 +5877,7 @@ settings.status_marks_desc:
   uk: Зміни в Git і Subversion, а також позначки програм, як-от Google Диска
   sk: Zmeny v Git a Subversion a značky z programov, ako je Disk Google
   cs: Změny v Gitu a Subversion a značky programů, například Disku Google
+  tr: "Git ve Subversion'daki değişiklikler ile Google Drive gibi programların işaretleri"
 settings.folder_sizes:
   en: "Calculate folder sizes"
   zh-TW: "計算資料夾大小"
@@ -5587,6 +5896,7 @@ settings.folder_sizes:
   uk: Обчислити розмір папки
   sk: Vypočítať veľkosti priečinkov
   cs: Vypočítat velikosti složek
+  tr: Klasör boyutlarını hesapla
 settings.folder_sizes_desc:
   en: "Local drives only"
   zh-TW: "只計算本機磁碟"
@@ -5605,6 +5915,7 @@ settings.folder_sizes_desc:
   uk: Лише локальні диски
   sk: Iba lokálne jednotky
   cs: Pouze místní disky
+  tr: Yalnızca yerel sürücüler
 settings.about:
   en: "About and updates"
   zh-TW: "關於與更新"
@@ -5623,6 +5934,7 @@ settings.about:
   uk: Про програму й оновлення
   sk: Informácie a aktualizácie
   cs: O aplikaci a aktualizace
+  tr: Hakkında ve güncelleştirmeler
 settings.about_tagline:
   en: A fast file explorer for Windows
   zh-TW: 快速的 Windows 檔案總管
@@ -5641,6 +5953,7 @@ settings.about_tagline:
   uk: Швидкий провідник для Windows
   sk: Rýchly správca súborov pre Windows
   cs: Rychlý průzkumník souborů pro Windows
+  tr: Windows için hızlı bir dosya gezgini
 # The same line on Linux.
 settings.about_tagline_linux:
   en: A fast file explorer for Linux
@@ -5660,6 +5973,7 @@ settings.about_tagline_linux:
   uk: Швидкий файловий менеджер для Linux
   sk: Rýchly správca súborov pre Linux
   cs: Rychlý průzkumník souborů pro Linux
+  tr: Linux için hızlı bir dosya gezgini
 settings.version_line:
   en: "Version %{version}"
   zh-TW: "版本 %{version}"
@@ -5678,6 +5992,7 @@ settings.version_line:
   uk: Версія %{version}
   sk: Verzia %{version}
   cs: Verze %{version}
+  tr: Sürüm %{version}
 settings.about_legal:
   en: "Free software that you can pass on under the AGPL-3.0, with no warranty."
   zh-TW: "自由軟體，可依 AGPL-3.0 再散布，不提供任何擔保。"
@@ -5696,6 +6011,7 @@ settings.about_legal:
   uk: Вільне програмне забезпечення, яке можна поширювати за ліцензією AGPL-3.0, без жодних гарантій.
   sk: Slobodný softvér, ktorý môžete ďalej šíriť podľa licencie AGPL-3.0, bez záruky.
   cs: Svobodný software, který můžete dále šířit podle licence AGPL-3.0, bez záruky.
+  tr: AGPL-3.0 kapsamında başkalarına verebileceğiniz, hiçbir garantisi olmayan özgür yazılım.
 settings.source_code:
   en: "Source code"
   zh-TW: "原始碼"
@@ -5714,6 +6030,7 @@ settings.source_code:
   uk: Вихідний код
   sk: Zdrojový kód
   cs: Zdrojový kód
+  tr: Kaynak kodu
 settings.licenses:
   en: "Licenses"
   zh-TW: "授權"
@@ -5732,6 +6049,7 @@ settings.licenses:
   uk: Ліцензії
   sk: Licencie
   cs: Licence
+  tr: Lisanslar
 settings.star_on_github:
   en: "Star Arke on GitHub"
   zh-TW: "到 GitHub 幫 Arke 點星"
@@ -5750,6 +6068,7 @@ settings.star_on_github:
   uk: Поставити зірку Arke на GitHub
   sk: Ohodnotiť Arke hviezdičkou na GitHube
   cs: Dát Arke hvězdičku na GitHubu
+  tr: "Arke'ye GitHub'da yıldız verin"
 settings.settings_file:
   en: Settings file
   zh-TW: 設定檔
@@ -5768,6 +6087,7 @@ settings.settings_file:
   uk: Файл налаштувань
   sk: Súbor nastavení
   cs: Soubor nastavení
+  tr: Ayar dosyası
 settings.version:
   en: "Arke %{version}"
   zh-TW: "Arke %{version}"
@@ -5786,6 +6106,7 @@ settings.version:
   uk: Arke %{version}
   sk: Arke %{version}
   cs: Arke %{version}
+  tr: Arke %{version}
 settings.open_folder:
   en: Show settings file
   zh-TW: 開啟設定檔位置
@@ -5804,6 +6125,7 @@ settings.open_folder:
   uk: Показати файл налаштувань
   sk: Zobraziť súbor nastavení
   cs: Zobrazit soubor nastavení
+  tr: Ayar dosyasını göster
 settings.service:
   en: Live updates (background service)
   zh-TW: 即時更新（背景服務）
@@ -5822,6 +6144,7 @@ settings.service:
   uk: Оновлення наживо (фонова служба)
   sk: Aktualizácie naživo (služba na pozadí)
   cs: Živé aktualizace (služba na pozadí)
+  tr: Canlı güncellemeler (arka plan hizmeti)
 settings.service_desc:
   en: "Changes made while Arke is closed are caught up too; needs administrator approval"
   zh-TW: "Arke 關閉時的變更也會補上；需系統管理員同意"
@@ -5840,6 +6163,7 @@ settings.service_desc:
   uk: Зміни, внесені, коли Arke закрито, теж наздоганяються; потрібне підтвердження адміністратора
   sk: Zachytia sa aj zmeny vykonané, keď je Arke zatvorený; vyžaduje schválenie správcom
   cs: Zachytí i změny provedené při zavřeném Arke; vyžaduje schválení správce
+  tr: Arke kapalıyken yapılan değişiklikler de yakalanır; yönetici onayı gerekir
 settings.service_outdated:
   en: "Installed with another version of Arke, so it misses this version's improvements. Update it to match; needs administrator approval."
   zh-TW: "是用另一個版本的 Arke 安裝的，沒有這個版本的改進。請更新成相同版本；需要系統管理員同意。"
@@ -5858,6 +6182,7 @@ settings.service_outdated:
   uk: Установлено з іншою версією Arke, тому не має покращень цієї версії. Оновіть її до тієї самої версії; потрібне підтвердження адміністратора.
   sk: Nainštalovaná s inou verziou Arke, preto jej chýbajú vylepšenia tejto verzie. Aktualizujte ju, aby zodpovedala; vyžaduje schválenie správcom.
   cs: Nainstalováno s jinou verzí Arke, proto jí chybí vylepšení této verze. Aktualizujte ji, aby odpovídala; vyžaduje schválení správce.
+  tr: Başka bir Arke sürümüyle yüklenmiş, bu yüzden bu sürümün iyileştirmeleri eksik. Eşleşmesi için güncelleyin; yönetici onayı gerekir.
 settings.service_from_config:
   en: "On NixOS, your system's configuration turns this on: import the NixOS module of Arke's flake (github:Koimsurai/arke-packages) and set programs.arke.searchService.enable = true."
   zh-TW: "在 NixOS 上，這要在系統設定裡開啟：匯入 Arke 的 flake（github:Koimsurai/arke-packages）的 NixOS 模組，並設定 programs.arke.searchService.enable = true。"
@@ -5876,6 +6201,7 @@ settings.service_from_config:
   uk: "У NixOS це вмикається в конфігурації системи: імпортуйте модуль NixOS з flake Arke (github:Koimsurai/arke-packages) і задайте programs.arke.searchService.enable = true."
   sk: "V NixOS to zapína konfigurácia vášho systému: importujte modul NixOS z flake Arke (github:Koimsurai/arke-packages) a nastavte programs.arke.searchService.enable = true."
   cs: "V NixOS to zapíná konfigurace vašeho systému: importujte modul NixOS z flake Arke (github:Koimsurai/arke-packages) a nastavte programs.arke.searchService.enable = true."
+  tr: "NixOS'ta bunu sistem yapılandırmanız açar: Arke'nin flake'indeki NixOS modülünü (github:Koimsurai/arke-packages) içeri aktarın ve programs.arke.searchService.enable = true olarak ayarlayın."
 settings.service_by_config:
   en: Set in your system's configuration
   zh-TW: 由系統設定決定
@@ -5894,6 +6220,7 @@ settings.service_by_config:
   uk: Задається в конфігурації системи
   sk: Nastavené v konfigurácii systému
   cs: Nastaveno v konfiguraci vašeho systému
+  tr: Sistem yapılandırmanızda ayarlanmış
 settings.service_update:
   en: Update
   zh-TW: 更新
@@ -5912,6 +6239,7 @@ settings.service_update:
   uk: Оновити
   sk: Aktualizovať
   cs: Aktualizovat
+  tr: Güncelle
 settings.service_install:
   en: Install
   zh-TW: 安裝
@@ -5930,6 +6258,7 @@ settings.service_install:
   uk: Інсталювати
   sk: Nainštalovať
   cs: Nainstalovat
+  tr: Yükle
 settings.service_remove:
   en: Remove
   zh-TW: 移除
@@ -5948,6 +6277,7 @@ settings.service_remove:
   uk: Вилучити
   sk: Odstrániť
   cs: Odebrat
+  tr: Kaldır
 settings.skip_build_dirs:
   en: "Skip build folders"
   zh-TW: "略過建置資料夾"
@@ -5966,6 +6296,7 @@ settings.skip_build_dirs:
   uk: Пропускати папки збірки
   sk: Preskakovať priečinky zostavenia
   cs: Přeskakovat složky sestavení
+  tr: Derleme klasörlerini atla
 settings.skip_build_dirs_desc:
   en: "Such as node_modules, .git and target. The folders themselves still show up in search."
   zh-TW: "node_modules、.git、target 等；資料夾本身仍搜尋得到"
@@ -5984,6 +6315,7 @@ settings.skip_build_dirs_desc:
   uk: Наприклад, node_modules, .git і target. Самі папки все одно відображаються в пошуку.
   sk: Napríklad node_modules, .git a target. Samotné priečinky sa vo vyhľadávaní stále zobrazujú.
   cs: Například node_modules, .git a target. Samotné složky se ve vyhledávání stále zobrazují.
+  tr: node_modules, .git ve target gibi. Klasörlerin kendisi aramada yine görünür.
 settings.search_network:
   en: "Network locations"
   zh-TW: "網路位置"
@@ -6002,6 +6334,7 @@ settings.search_network:
   uk: Мережеві розташування
   sk: Sieťové umiestnenia
   cs: Síťová umístění
+  tr: Ağ konumları
 settings.search_network_desc:
   en: "Only updated after you open a location, so idle NAS drives aren't woken up"
   zh-TW: "開啟過的位置才會在背景更新，不會喚醒閒置的 NAS"
@@ -6020,6 +6353,7 @@ settings.search_network_desc:
   uk: Оновлюється лише після відкриття розташування, тож NAS у режимі очікування не прокидаються
   sk: Aktualizujú sa až po otvorení umiestnenia, aby sa nebudili nečinné disky NAS
   cs: Aktualizují se až po otevření umístění, aby se neprobouzely nečinné disky NAS
+  tr: Yalnızca bir konumu açtıktan sonra güncellenir; böylece boştaki NAS diskleri uyandırılmaz
 settings.search_index:
   en: Index
   zh-TW: 索引
@@ -6038,6 +6372,7 @@ settings.search_index:
   uk: Індекс
   sk: Index
   cs: Index
+  tr: Dizin
 settings.index_status:
   en: Index status
   zh-TW: 索引狀態
@@ -6056,6 +6391,7 @@ settings.index_status:
   uk: Стан індексу
   sk: Stav indexu
   cs: Stav indexu
+  tr: Dizin durumu
 settings.index_status_off:
   en: This PC search is off, so no index is kept
   zh-TW: 「搜尋整台電腦」已關閉，沒有建立索引
@@ -6074,6 +6410,7 @@ settings.index_status_off:
   uk: Пошук на цьому ПК вимкнено, тому індекс не зберігається
   sk: Vyhľadávanie v tomto počítači je vypnuté, preto sa index nevedie
   cs: Hledání v tomto počítači je vypnuto, proto se index nevytváří
+  tr: Bu bilgisayarda arama kapalı olduğundan dizin tutulmuyor
 settings.index_status_starting:
   en: Starting…
   zh-TW: "啟動中…"
@@ -6092,6 +6429,7 @@ settings.index_status_starting:
   uk: Запуск…
   sk: Spúšťa sa…
   cs: Spouštění…
+  tr: Başlatılıyor…
 settings.index_status_updating:
   en: Updating
   zh-TW: 更新中
@@ -6110,6 +6448,7 @@ settings.index_status_updating:
   uk: Оновлення
   sk: Aktualizuje sa
   cs: Aktualizace
+  tr: Güncelleniyor
 settings.index_status_counting:
   en: Counting…
   zh-TW: "計算中…"
@@ -6128,6 +6467,7 @@ settings.index_status_counting:
   uk: Підрахунок…
   sk: Počíta sa…
   cs: Počítání…
+  tr: Sayılıyor…
 settings.index_status_changed:
   en: "Last change: %{when}"
   zh-TW: "最近變更：%{when}"
@@ -6146,6 +6486,7 @@ settings.index_status_changed:
   uk: "Остання зміна: %{when}"
   sk: "Posledná zmena: %{when}"
   cs: "Poslední změna: %{when}"
+  tr: "Son değişiklik: %{when}"
 settings.index_status_items_one:
   en: 1 item
   zh-TW: "%{count} 項"
@@ -6164,6 +6505,7 @@ settings.index_status_items_one:
   uk: 1 елемент
   sk: 1 položka
   cs: 1 položka
+  tr: 1 öğe
 settings.index_status_items_other:
   en: "%{count} items"
   zh-TW: "%{count} 項"
@@ -6182,6 +6524,7 @@ settings.index_status_items_other:
   uk: "Елементи: %{count}"
   sk: "Položky: %{count}"
   cs: "Položky: %{count}"
+  tr: "%{count} öğe"
 settings.index_hot:
   en: Folders updated most in the last hour
   zh-TW: 最近一小時更新最多的資料夾
@@ -6200,6 +6543,7 @@ settings.index_hot:
   uk: Папки, що найбільше оновлювалися за останню годину
   sk: Priečinky najviac aktualizované za poslednú hodinu
   cs: Složky nejčastěji aktualizované za poslední hodinu
+  tr: Son bir saatte en çok güncellenen klasörler
 settings.index_hot_desc:
   en: "Only folders with more than %{count} changes are listed. Excluding one leaves what is inside it out of the search results; the folder itself can still be found."
   zh-TW: 只列出變更超過 %{count} 次的資料夾。排除後，裡面的內容不會出現在搜尋結果，資料夾本身仍搜尋得到。
@@ -6218,6 +6562,7 @@ settings.index_hot_desc:
   uk: Наведено лише папки, у яких кількість змін перевищує %{count}. Після виключення вміст папки не потрапляє в результати пошуку; саму папку все одно можна знайти.
   sk: Zobrazené sú iba priečinky s viac ako %{count} zmenami. Vylúčením priečinka sa jeho obsah vynechá z výsledkov vyhľadávania; samotný priečinok je stále možné nájsť.
   cs: Zobrazeny jsou pouze složky s počtem změn vyšším než %{count}. Vyloučením složky se její obsah vynechá z výsledků hledání; samotná složka zůstane dohledatelná.
+  tr: Yalnızca %{count} değişiklikten fazlasını alan klasörler listelenir. Birini hariç tutmak içindekileri arama sonuçlarından çıkarır; klasörün kendisi yine bulunabilir.
 settings.index_hot_changes_one:
   en: 1 change
   zh-TW: "%{count} 次變更"
@@ -6236,6 +6581,7 @@ settings.index_hot_changes_one:
   uk: 1 зміна
   sk: 1 zmena
   cs: 1 změna
+  tr: 1 değişiklik
 settings.index_hot_changes_other:
   en: "%{count} changes"
   zh-TW: "%{count} 次變更"
@@ -6254,6 +6600,7 @@ settings.index_hot_changes_other:
   uk: "Змін: %{count}"
   sk: "Zmeny: %{count}"
   cs: "Změny: %{count}"
+  tr: "%{count} değişiklik"
 settings.index_hot_exclude:
   en: Exclude from search
   zh-TW: 從搜尋排除
@@ -6272,6 +6619,7 @@ settings.index_hot_exclude:
   uk: Виключити з пошуку
   sk: Vylúčiť z vyhľadávania
   cs: Vyloučit z hledání
+  tr: Aramadan hariç tut
 settings.search_network_auto:
   en: "Add network drives and recently opened shares automatically"
   zh-TW: "自動加入網路磁碟機與最近開啟的共用資料夾"
@@ -6290,6 +6638,7 @@ settings.search_network_auto:
   uk: Автоматично додавати мережеві диски та нещодавно відкриті спільні папки
   sk: Pridávať automaticky sieťové jednotky a nedávno otvorené zdieľania
   cs: Automaticky přidávat síťové disky a nedávno otevřená sdílení
+  tr: Ağ sürücülerini ve son açılan paylaşımları otomatik ekle
 settings.search_network_skip:
   en: "Exclude"
   zh-TW: "排除"
@@ -6308,6 +6657,7 @@ settings.search_network_skip:
   uk: Виключити
   sk: Vylúčiť
   cs: Vyloučit
+  tr: Hariç tut
 settings.search_scope:
   en: "Drives"
   zh-TW: "要搜尋的磁碟"
@@ -6326,6 +6676,7 @@ settings.search_scope:
   uk: Диски
   sk: Jednotky
   cs: Disky
+  tr: Sürücüler
 settings.search_exclude:
   en: "Exclude a folder"
   zh-TW: "排除資料夾"
@@ -6344,6 +6695,7 @@ settings.search_exclude:
   uk: Виключити папку
   sk: Vylúčiť priečinok
   cs: Vyloučit složku
+  tr: Bir klasörü hariç tut
 settings.search_exclude_hint:
   en: "Folder name or path"
   zh-TW: "資料夾名稱或路徑"
@@ -6362,6 +6714,7 @@ settings.search_exclude_hint:
   uk: Ім’я або шлях папки
   sk: Názov alebo cesta priečinka
   cs: Název nebo cesta složky
+  tr: Klasör adı veya yolu
 settings.search_exclude_none:
   en: "No folder found to exclude"
   zh-TW: "找不到可以排除的資料夾"
@@ -6380,6 +6733,7 @@ settings.search_exclude_none:
   uk: Не знайдено папки для виключення
   sk: Nenašiel sa žiadny priečinok na vylúčenie
   cs: Nebyla nalezena žádná složka k vyloučení
+  tr: Hariç tutulacak klasör bulunamadı
 settings.search_network_readd:
   en: "Add back"
   zh-TW: "加回"
@@ -6398,6 +6752,7 @@ settings.search_network_readd:
   uk: Додати назад
   sk: Pridať znova
   cs: Přidat zpět
+  tr: Geri ekle
 settings.search_network_excluded:
   en: "Excluded"
   zh-TW: "已排除"
@@ -6416,6 +6771,7 @@ settings.search_network_excluded:
   uk: Виключено
   sk: Vylúčené
   cs: Vyloučeno
+  tr: Hariç tutulan
 settings.search_network_empty:
   en: "No network locations yet"
   zh-TW: "還沒有網路位置"
@@ -6434,6 +6790,7 @@ settings.search_network_empty:
   uk: Мережевих розташувань ще немає
   sk: Zatiaľ žiadne sieťové umiestnenia
   cs: Zatím žádná síťová umístění
+  tr: Henüz ağ konumu yok
 menupref.cloud_note:
   en: Only in OneDrive and other cloud folders
   zh-TW: 只在 OneDrive 等雲端資料夾裡
@@ -6452,6 +6809,7 @@ menupref.cloud_note:
   uk: Лише в OneDrive та інших хмарних папках
   sk: Iba v OneDrive a ďalších cloudových priečinkoch
   cs: Pouze v OneDrive a dalších cloudových složkách
+  tr: Yalnızca OneDrive ve diğer bulut klasörlerinde
 # ─── Density
 density.compact:
   en: Compact
@@ -6471,6 +6829,7 @@ density.compact:
   uk: Компактний
   sk: Kompaktná
   cs: Kompaktní
+  tr: Sıkı
 density.standard:
   en: Standard
   zh-TW: 標準
@@ -6489,6 +6848,7 @@ density.standard:
   uk: Стандартна
   sk: Štandardná
   cs: Standardní
+  tr: Standart
 density.comfortable:
   en: Comfortable
   zh-TW: 寬鬆
@@ -6507,6 +6867,7 @@ density.comfortable:
   uk: Комфортна
   sk: Voľná
   cs: Pohodlná
+  tr: Rahat
 settings.group_file_ops:
   en: "Copy and move"
   zh-TW: "複製與移動"
@@ -6525,6 +6886,7 @@ settings.group_file_ops:
   uk: Копіювання й переміщення
   sk: Kopírovanie a presúvanie
   cs: Kopírování a přesun
+  tr: Kopyalama ve taşıma
 settings.queue_same_drive:
   en: "One job at a time per drive"
   zh-TW: "同一個磁碟一次只做一項工作"
@@ -6543,6 +6905,7 @@ settings.queue_same_drive:
   uk: Одне завдання на диск за раз
   sk: Jedna úloha naraz na jednotku
   cs: Jedna úloha najednou na disk
+  tr: Sürücü başına aynı anda tek iş
 settings.queue_same_drive_desc:
   en: "Large copies and moves on the same drive wait their turn instead of running at once"
   zh-TW: "同一個磁碟上的大量複製和移動會依序進行，不會同時搶著跑"
@@ -6561,6 +6924,7 @@ settings.queue_same_drive_desc:
   uk: Великі копіювання й переміщення на одному диску чекають своєї черги, а не виконуються одночасно
   sk: Veľké kopírovania a presuny na tej istej jednotke čakajú na svoj rad namiesto súbežného spustenia
   cs: Velká kopírování a přesuny na stejném disku čekají, až na ně přijde řada, místo aby běžely současně
+  tr: Aynı sürücüdeki büyük kopyalama ve taşımalar aynı anda çalışmak yerine sıra bekler
 settings.verify_copies:
   en: "Verify after copy"
   zh-TW: "複製後驗證"
@@ -6579,6 +6943,7 @@ settings.verify_copies:
   uk: Перевіряти після копіювання
   sk: Overiť po skopírovaní
   cs: Ověřit po zkopírování
+  tr: Kopyaladıktan sonra doğrula
 settings.verify_copies_desc:
   en: "Reads each copy back and compares it with the original. Takes longer."
   zh-TW: "把每個複本讀回來和原檔比對，會比較久"
@@ -6597,6 +6962,7 @@ settings.verify_copies_desc:
   uk: Зчитує кожну копію й порівнює з оригіналом. Триває довше.
   sk: Prečíta každú kópiu späť a porovná ju s originálom. Trvá dlhšie.
   cs: Přečte každou kopii zpět a porovná ji s originálem. Trvá déle.
+  tr: Her kopyayı yeniden okuyup özgün dosyayla karşılaştırır. Daha uzun sürer.
 settings.external_copy:
   en: External copy program
   zh-TW: 外部複製程式
@@ -6615,6 +6981,7 @@ settings.external_copy:
   uk: Зовнішня програма копіювання
   sk: Externý program na kopírovanie
   cs: Externí program pro kopírování
+  tr: Harici kopyalama programı
 settings.expand_more_options:
   en: Show More options in the menu itself
   zh-TW: 直接在選單中顯示「更多選項」的項目
@@ -6633,6 +7000,7 @@ settings.expand_more_options:
   uk: Показувати «Додаткові параметри» просто в меню
   sk: Zobraziť Ďalšie možnosti priamo v ponuke
   cs: Zobrazit Další možnosti přímo v nabídce
+  tr: "Diğer seçenekler'i doğrudan menüde göster"
 settings.expand_more_options_desc:
   en: Items from Windows and other programs go under a line in the main menu, filled in as they are read
   zh-TW: Windows 與其他程式加的項目放在主選單分隔線下，讀好再補上
@@ -6651,6 +7019,7 @@ settings.expand_more_options_desc:
   uk: Елементи від Windows та інших програм розміщуються під лінією в головному меню й додаються в міру читання
   sk: Položky zo systému Windows a iných programov sa zobrazia pod čiarou v hlavnej ponuke a dopĺňajú sa podľa toho, ako sa čítajú
   cs: Položky z Windows a dalších programů se zobrazí pod čárou v hlavní nabídce a doplňují se průběžně, jak se čtou
+  tr: Windows ve diğer programların öğeleri ana menüde bir çizginin altına gelir, okundukça doldurulur
 settings.copy_path_style:
   en: Copy path as
   zh-TW: 複製路徑的格式
@@ -6669,6 +7038,7 @@ settings.copy_path_style:
   uk: Копіювати шлях як
   sk: Kopírovať cestu ako
   cs: Kopírovat cestu jako
+  tr: Yolu kopyalama biçimi
 settings.copy_path_style_desc:
   en: How Copy path writes a path to the clipboard
   zh-TW: 「複製路徑」寫進剪貼簿的路徑格式
@@ -6687,6 +7057,7 @@ settings.copy_path_style_desc:
   uk: Як «Копіювати шлях» записує шлях у буфер обміну
   sk: Ako príkaz Kopírovať cestu zapíše cestu do schránky
   cs: Jak příkaz Kopírovat cestu zapíše cestu do schránky
+  tr: Yolu kopyala komutunun yolu panoya nasıl yazacağı
 settings.copy_path_quoted:
   en: In quotes (C:\a\b)
   zh-TW: 加引號（C:\a\b）
@@ -6705,6 +7076,7 @@ settings.copy_path_quoted:
   uk: "У лапках (C:\\a\\b)"
   sk: "V úvodzovkách (C:\\a\\b)"
   cs: "V uvozovkách (C:\\a\\b)"
+  tr: "Tırnak içinde (C:\\a\\b)"
 settings.copy_path_plain:
   en: Plain (C:\a\b)
   zh-TW: 不加引號（C:\a\b）
@@ -6723,6 +7095,7 @@ settings.copy_path_plain:
   uk: "Без лапок (C:\\a\\b)"
   sk: "Obyčajná (C:\\a\\b)"
   cs: "Prostá (C:\\a\\b)"
+  tr: "Düz (C:\\a\\b)"
 settings.copy_path_slash:
   en: With / (C:/a/b)
   zh-TW: 使用 /（C:/a/b）
@@ -6741,6 +7114,7 @@ settings.copy_path_slash:
   uk: З / (C:/a/b)
   sk: S / (C:/a/b)
   cs: S lomítky / (C:/a/b)
+  tr: "/ ile (C:/a/b)"
 # ─── Start menu (Settings > Startup, first-run card)
 settings.start_menu:
   en: "Show Arke in the Start menu"
@@ -6760,6 +7134,7 @@ settings.start_menu:
   uk: Показувати Arke в меню «Пуск»
   sk: Zobraziť Arke v ponuke Štart
   cs: Zobrazit Arke v nabídce Start
+  tr: "Arke'yi Başlat menüsünde göster"
 # ─── Uninstall (Settings > About, arke --uninstall)
 uninstall.title:
   en: "Remove Arke from this PC"
@@ -6779,6 +7154,7 @@ uninstall.title:
   uk: Вилучити Arke з цього ПК
   sk: Odstrániť Arke z tohto počítača
   cs: Odebrat Arke z tohoto počítače
+  tr: "Arke'yi bu bilgisayardan kaldır"
 uninstall.desc:
   en: "Removes the program, its shortcuts and everything it saved"
   zh-TW: "移除程式、捷徑和它存下的所有資料"
@@ -6797,6 +7173,7 @@ uninstall.desc:
   uk: Вилучає програму, її ярлики та все, що вона зберегла
   sk: Odstráni program, jeho odkazy a všetko, čo uložil
   cs: Odebere program, jeho zástupce a vše, co uložil
+  tr: Programı, kısayollarını ve kaydettiği her şeyi kaldırır
 uninstall.button:
   en: "Remove…"
   zh-TW: "移除…"
@@ -6815,6 +7192,7 @@ uninstall.button:
   uk: Вилучити…
   sk: Odstrániť…
   cs: Odebrat…
+  tr: Kaldır…
 uninstall.confirm_title:
   en: "Remove Arke from this PC?"
   zh-TW: "要從這台電腦移除 Arke 嗎？"
@@ -6833,6 +7211,7 @@ uninstall.confirm_title:
   uk: Вилучити Arke з цього ПК?
   sk: Odstrániť Arke z tohto počítača?
   cs: Odebrat Arke z tohoto počítače?
+  tr: Arke bu bilgisayardan kaldırılsın mı?
 uninstall.intro:
   en: "This removes:"
   zh-TW: "會移除："
@@ -6851,6 +7230,7 @@ uninstall.intro:
   uk: "Буде вилучено:"
   sk: "Odstráni sa:"
   cs: "Odebere se:"
+  tr: "Şunlar kaldırılır:"
 uninstall.keep:
   en: "Keep my settings"
   zh-TW: "保留我的設定"
@@ -6869,6 +7249,7 @@ uninstall.keep:
   uk: Зберегти мої налаштування
   sk: Ponechať moje nastavenia
   cs: Ponechat moje nastavení
+  tr: Ayarlarımı sakla
 uninstall.keep_desc:
   en: "Settings, favorites, workspaces and trusted hosts stay for a later reinstall"
   zh-TW: "設定、最愛、工作區和信任的主機都會留著，之後重新安裝可以接著用"
@@ -6887,6 +7268,7 @@ uninstall.keep_desc:
   uk: Налаштування, вибране, робочі області та довірені вузли залишаться для подальшого перевстановлення
   sk: Nastavenia, obľúbené, pracovné priestory a dôveryhodné hostiteľské servery zostanú pre prípadnú neskoršiu opätovnú inštaláciu
   cs: Nastavení, oblíbené, pracovní prostory a důvěryhodné hostitele zůstanou pro pozdější novou instalaci
+  tr: Ayarlar, Sık Kullanılanlar, çalışma alanları ve güvenilen sunucular sonraki bir yükleme için kalır
 uninstall.uac_note:
   en: "Windows will ask for administrator approval to remove the search service."
   zh-TW: "移除搜尋服務時，Windows 會要求系統管理員核准。"
@@ -6905,6 +7287,7 @@ uninstall.uac_note:
   uk: Для вилучення служби пошуку Windows попросить підтвердження адміністратора.
   sk: Windows požiada o schválenie správcom na odstránenie služby vyhľadávania.
   cs: Windows požádá o schválení správce k odebrání vyhledávací služby.
+  tr: Windows, arama hizmetini kaldırmak için yönetici onayı isteyecek.
 uninstall.closes_note:
   en: "Arke closes now, finishes in the background and then shows what was removed."
   zh-TW: "Arke 會先關閉，在背景完成後顯示移除了哪些項目。"
@@ -6923,6 +7306,7 @@ uninstall.closes_note:
   uk: Arke закриється зараз, завершить роботу у фоновому режимі й покаже, що було вилучено.
   sk: Arke sa teraz zavrie, dokončí odstránenie na pozadí a potom zobrazí, čo sa odstránilo.
   cs: Arke se nyní zavře, dokončí odebrání na pozadí a poté zobrazí, co bylo odebráno.
+  tr: Arke şimdi kapanır, işi arka planda bitirir ve ardından kaldırılanları gösterir.
 uninstall.ok:
   en: "Remove Arke"
   zh-TW: "移除 Arke"
@@ -6941,6 +7325,7 @@ uninstall.ok:
   uk: Вилучити Arke
   sk: Odstrániť Arke
   cs: Odebrat Arke
+  tr: "Arke'yi kaldır"
 uninstall.start_failed:
   en: "Couldn't start the removal: %{error}"
   zh-TW: "無法開始移除：%{error}"
@@ -6959,6 +7344,7 @@ uninstall.start_failed:
   uk: "Не вдалося розпочати вилучення: %{error}"
   sk: "Odstránenie sa nepodarilo spustiť: %{error}"
   cs: "Odebírání se nepodařilo spustit: %{error}"
+  tr: "Kaldırma başlatılamadı: %{error}"
 uninstall.step_quit:
   en: "Close Arke"
   zh-TW: "關閉 Arke"
@@ -6977,6 +7363,7 @@ uninstall.step_quit:
   uk: Закрити Arke
   sk: Zavretie Arke
   cs: Zavření Arke
+  tr: "Arke'yi kapatma"
 uninstall.step_service:
   en: "The search service"
   zh-TW: "搜尋服務"
@@ -6995,6 +7382,7 @@ uninstall.step_service:
   uk: Служба пошуку
   sk: Služba vyhľadávania
   cs: Vyhledávací služba
+  tr: Arama hizmeti
 uninstall.step_takeover:
   en: "\"Open folders in Arke\" (folders open in File Explorer again)"
   zh-TW: "「在 Arke 開啟資料夾」（資料夾改回由檔案總管開啟）"
@@ -7013,6 +7401,7 @@ uninstall.step_takeover:
   uk: "«Відкривати папки в Arke» (папки знову відкриватиме Провідник)"
   sk: "„Otvárať priečinky v Arke“ (priečinky sa opäť otvoria v Prieskumníkovi)"
   cs: Volba „Otevírat složky v Arke“ (složky se opět otevírají v Průzkumníku souborů)
+  tr: "\"Klasörleri Arke'de aç\" (klasörler yeniden Dosya Gezgini'nde açılır)"
 uninstall.step_start_menu:
   en: "The Start menu shortcut"
   zh-TW: "開始功能表的捷徑"
@@ -7031,6 +7420,7 @@ uninstall.step_start_menu:
   uk: Ярлик у меню «Пуск»
   sk: Odkaz v ponuke Štart
   cs: Zástupce v nabídce Start
+  tr: Başlat menüsü kısayolu
 uninstall.step_startup:
   en: "The shortcut that starts Arke when you sign in"
   zh-TW: "登入時啟動 Arke 的捷徑"
@@ -7049,6 +7439,7 @@ uninstall.step_startup:
   uk: Ярлик, що запускає Arke під час входу
   sk: Odkaz, ktorý spúšťa Arke po prihlásení
   cs: Zástupce, který spouští Arke po přihlášení
+  tr: "Oturum açtığınızda Arke'yi başlatan kısayol"
 uninstall.step_passwords:
   en: "Saved SFTP, WebDAV and FTP passwords"
   zh-TW: "記住的 SFTP、WebDAV 與 FTP 密碼"
@@ -7067,6 +7458,7 @@ uninstall.step_passwords:
   uk: Збережені паролі SFTP, WebDAV і FTP
   sk: Uložené heslá SFTP, WebDAV a FTP
   cs: Uložená hesla SFTP, WebDAV a FTP
+  tr: Kayıtlı SFTP, WebDAV ve FTP parolaları
 uninstall.step_jump_list:
   en: "The taskbar jump list"
   zh-TW: "工作列的捷徑清單"
@@ -7085,6 +7477,7 @@ uninstall.step_jump_list:
   uk: Список переходів на панелі завдань
   sk: Zoznam odkazov na paneli úloh
   cs: Seznam odkazů na hlavním panelu
+  tr: Görev çubuğu atlama listesi
 uninstall.step_data:
   en: "Search index, log and downloaded updates (%{path})"
   zh-TW: "搜尋索引、記錄與下載的更新（%{path}）"
@@ -7103,6 +7496,7 @@ uninstall.step_data:
   uk: Індекс пошуку, журнал і завантажені оновлення (%{path})
   sk: Index vyhľadávania, záznam a stiahnuté aktualizácie (%{path})
   cs: Vyhledávací index, protokol a stažené aktualizace (%{path})
+  tr: Arama dizini, günlük ve indirilen güncelleştirmeler (%{path})
 uninstall.step_settings:
   en: "Settings, favorites, workspaces and trusted hosts (%{path})"
   zh-TW: "設定、最愛、工作區與信任的主機（%{path}）"
@@ -7121,6 +7515,7 @@ uninstall.step_settings:
   uk: Налаштування, вибране, робочі області та довірені вузли (%{path})
   sk: Nastavenia, obľúbené, pracovné priestory a dôveryhodné hostiteľské servery (%{path})
   cs: Nastavení, oblíbené, pracovní prostory a důvěryhodné hostitele (%{path})
+  tr: Ayarlar, Sık Kullanılanlar, çalışma alanları ve güvenilen sunucular (%{path})
 uninstall.step_keep_settings:
   en: "Your settings stay in %{path}"
   zh-TW: "你的設定會留在 %{path}"
@@ -7139,6 +7534,7 @@ uninstall.step_keep_settings:
   uk: Ваші налаштування залишаться в %{path}
   sk: Vaše nastavenia zostanú v %{path}
   cs: Vaše nastavení zůstanou v %{path}
+  tr: Ayarlarınız %{path} konumunda kalır
 uninstall.step_keep_for_retry:
   en: "Keep %{path}: it holds what folders are handed back with"
   zh-TW: "保留 %{path}：還原資料夾關聯需要裡面的備份"
@@ -7157,6 +7553,7 @@ uninstall.step_keep_for_retry:
   uk: "Залишити %{path}: там зберігається те, з чим папки повертаються"
   sk: "Ponechať %{path}: obsahuje to, s čím sa priečinky vracajú"
   cs: "Ponechat %{path}: obsahuje údaje potřebné k vrácení složek"
+  tr: "%{path} saklanır: klasörlerin geri verilmesinde kullanılan bilgileri tutar"
 uninstall.kept_for_retry:
   en: "folders weren't handed back yet; run the removal again to finish"
   zh-TW: "資料夾還沒還給檔案總管，再執行一次移除即可完成"
@@ -7175,6 +7572,7 @@ uninstall.kept_for_retry:
   uk: папки ще не повернуто; запустіть вилучення знову, щоб завершити
   sk: priečinky sa ešte nevrátili; dokončite spustením odstránenia znova
   cs: složky ještě nebyly vráceny; dokončete spuštěním odebrání znovu
+  tr: klasörler henüz geri verilmedi; bitirmek için kaldırmayı yeniden çalıştırın
 uninstall.step_exe:
   en: "The program (%{path})"
   zh-TW: "程式本身（%{path}）"
@@ -7193,6 +7591,7 @@ uninstall.step_exe:
   uk: Програма (%{path})
   sk: Program (%{path})
   cs: Program (%{path})
+  tr: Program (%{path})
 uninstall.step_keep_exe:
   en: "The program stays, since %{manager} installed it: remove it with %{command}"
   zh-TW: "程式本身由 %{manager} 管理，會留著：請用 %{command} 移除"
@@ -7211,6 +7610,7 @@ uninstall.step_keep_exe:
   uk: "Програма залишається, бо її встановив %{manager}: вилучіть її за допомогою %{command}"
   sk: "Program zostane, pretože ho nainštaloval %{manager}: odstráňte ho príkazom %{command}"
   cs: "Program zůstane, protože ho nainstaloval %{manager}: odeberte ho příkazem %{command}"
+  tr: "%{manager} yüklediği için program kalır: %{command} ile kaldırın"
 uninstall.step_leave_to_setup:
   en: "The program files, Start menu shortcut and entry in Settings › Apps go with Arke's uninstaller"
   zh-TW: "程式檔案、開始功能表捷徑和「設定 › 應用程式」裡的項目，由 Arke 的解除安裝程式移除"
@@ -7229,6 +7629,7 @@ uninstall.step_leave_to_setup:
   uk: Файли програми, ярлик у меню «Пуск» і запис у розділі Налаштування › Застосунки вилучить програма видалення Arke
   sk: Súbory programu, odkaz v ponuke Štart a položku v Nastaveniach › Aplikácie odstráni odinštalátor Arke
   cs: Soubory programu, zástupce v nabídce Start a položku v Nastavení › Aplikace odebere odinstalační program Arke
+  tr: "Program dosyaları, Başlat menüsü kısayolu ve Ayarlar › Uygulamalar'daki kayıt Arke'nin kaldırıcısıyla silinir"
 uninstall.step_keep_shared:
   en: "Another Arke stays at %{path}, so the search service, settings, saved passwords and index are kept for it"
   zh-TW: "另一份 Arke 還在（%{path}），所以搜尋服務、設定、儲存的密碼和索引都留給它"
@@ -7247,6 +7648,7 @@ uninstall.step_keep_shared:
   uk: Інша копія Arke залишається в %{path}, тому для неї збережено службу пошуку, налаштування, збережені паролі та індекс
   sk: Ďalší Arke zostáva v %{path}, preto sa pre neho zachová služba vyhľadávania, nastavenia, uložené heslá a index
   cs: Jiné Arke zůstává v %{path}, proto se pro něj ponechá vyhledávací služba, nastavení, uložená hesla a index
+  tr: "%{path} konumunda başka bir Arke kaldığı için arama hizmeti, ayarlar, kayıtlı parolalar ve dizin onun için saklanır"
 uninstall.other_running:
   en: "the Arke running now is another copy (%{path}), left open"
   zh-TW: "正在執行的是另一份 Arke（%{path}），保持開著"
@@ -7265,6 +7667,7 @@ uninstall.other_running:
   uk: Arke, що працює зараз, — інша копія (%{path}), її залишено відкритою
   sk: práve spustený Arke je iná kópia (%{path}), ponechaná otvorená
   cs: právě spuštěné Arke je jiná kopie (%{path}), ponechaná otevřenou
+  tr: şu anda çalışan Arke başka bir kopya (%{path}), açık bırakıldı
 uninstall.none:
   en: "nothing to remove"
   zh-TW: "沒有需要移除的"
@@ -7283,6 +7686,7 @@ uninstall.none:
   uk: нічого вилучати
   sk: nie je čo odstrániť
   cs: není co odebírat
+  tr: kaldırılacak bir şey yok
 uninstall.passwords_removed_one:
   en: "%{count} removed"
   zh-TW: "移除了 %{count} 個"
@@ -7301,6 +7705,7 @@ uninstall.passwords_removed_one:
   uk: "Вилучено: %{count}"
   sk: odstránený %{count}
   cs: "odebráno: %{count}"
+  tr: "%{count} tanesi kaldırıldı"
 uninstall.passwords_removed_other:
   en: "%{count} removed"
   zh-TW: "移除了 %{count} 個"
@@ -7319,6 +7724,7 @@ uninstall.passwords_removed_other:
   uk: "Вилучено: %{count}"
   sk: "odstránené: %{count}"
   cs: "odebráno: %{count}"
+  tr: "%{count} tanesi kaldırıldı"
 uninstall.exe_later:
   en: "deleted as soon as Arke has closed"
   zh-TW: "Arke 關閉後就會刪除"
@@ -7337,6 +7743,7 @@ uninstall.exe_later:
   uk: буде видалено одразу після закриття Arke
   sk: odstráni sa hneď po zavretí Arke
   cs: bude odstraněn ihned po zavření Arke
+  tr: Arke kapanır kapanmaz silinir
 uninstall.still_running:
   en: "Arke is still running; close it and try again"
   zh-TW: "Arke 還在執行，請關閉後再試一次"
@@ -7355,6 +7762,7 @@ uninstall.still_running:
   uk: Arke ще працює; закрийте його й повторіть спробу
   sk: Arke stále beží; zavrite ho a skúste to znova
   cs: Arke stále běží; zavřete ho a zkuste to znovu
+  tr: Arke hâlâ çalışıyor; kapatıp yeniden deneyin
 uninstall.exit_code:
   en: "not removed (exit code %{code})"
   zh-TW: "沒有移除（結束代碼 %{code}）"
@@ -7373,6 +7781,7 @@ uninstall.exit_code:
   uk: не вилучено (код завершення %{code})
   sk: neodstránené (ukončovací kód %{code})
   cs: neodebráno (kód ukončení %{code})
+  tr: kaldırılamadı (çıkış kodu %{code})
 uninstall.settings_unreadable:
   en: "the settings file could not be read, so the setting is left as it was"
   zh-TW: "讀不到設定檔，這個設定維持原狀"
@@ -7391,6 +7800,7 @@ uninstall.settings_unreadable:
   uk: файл налаштувань не вдалося прочитати, тому налаштування залишено як було
   sk: súbor nastavení sa nepodarilo prečítať, preto nastavenie zostalo nezmenené
   cs: soubor nastavení se nepodařilo přečíst, proto zůstalo nastavení beze změny
+  tr: ayar dosyası okunamadığı için ayar olduğu gibi bırakıldı
 uninstall.refused:
   en: "not deleted, %{path} is not Arke's own folder"
   zh-TW: "沒有刪除，%{path} 不是 Arke 自己的資料夾"
@@ -7409,6 +7819,7 @@ uninstall.refused:
   uk: не видалено, %{path} не є власною папкою Arke
   sk: neodstránené, %{path} nie je vlastný priečinok Arke
   cs: neodstraněno, %{path} není vlastní složka Arke
+  tr: "silinmedi, %{path} Arke'nin kendi klasörü değil"
 uninstall.summary_ok:
   en: "Arke was removed from this PC."
   zh-TW: "已從這台電腦移除 Arke。"
@@ -7427,6 +7838,7 @@ uninstall.summary_ok:
   uk: Arke вилучено з цього ПК.
   sk: Arke bol odstránený z tohto počítača.
   cs: Arke byl odebrán z tohoto počítače.
+  tr: Arke bu bilgisayardan kaldırıldı.
 uninstall.summary_failed:
   en: "Arke was removed, but some steps didn't go through:"
   zh-TW: "Arke 已移除，但有些步驟沒有完成："
@@ -7445,6 +7857,7 @@ uninstall.summary_failed:
   uk: "Arke вилучено, але деякі кроки не виконано:"
   sk: "Arke bol odstránený, ale niektoré kroky sa nepodarili:"
   cs: "Arke byl odebrán, ale některé kroky se nezdařily:"
+  tr: "Arke kaldırıldı, ancak bazı adımlar tamamlanamadı:"
 # ─── Report a problem: privacy
 report.mask_names:
   en: "Hide file and folder names"
@@ -7464,6 +7877,7 @@ report.mask_names:
   uk: Приховати імена файлів і папок
   sk: Skryť názvy súborov a priečinkov
   cs: Skrýt názvy souborů a složek
+  tr: Dosya ve klasör adlarını gizle
 report.include_log:
   en: "Include the recent log"
   zh-TW: "附上最近的記錄"
@@ -7482,6 +7896,7 @@ report.include_log:
   uk: Додати останній журнал
   sk: Zahrnúť posledný záznam
   cs: Zahrnout nedávný protokol
+  tr: Son günlüğü ekle
 report.preview_loading:
   en: "Preparing the report…"
   zh-TW: "正在準備回報內容…"
@@ -7500,6 +7915,7 @@ report.preview_loading:
   uk: Підготовка звіту…
   sk: Pripravuje sa hlásenie…
   cs: Příprava hlášení…
+  tr: Rapor hazırlanıyor…
 report.refresh:
   en: "Refresh"
   zh-TW: "重新整理"
@@ -7518,6 +7934,7 @@ report.refresh:
   uk: Оновити
   sk: Obnoviť
   cs: Aktualizovat
+  tr: Yenile
 report.email:
   en: "Problems can also be sent to %{address}"
   zh-TW: "也可以把問題寄到 %{address}"
@@ -7536,6 +7953,7 @@ report.email:
   uk: Про проблеми також можна надсилати на %{address}
   sk: Problémy môžete poslať aj na adresu %{address}
   cs: Problémy lze také odeslat na adresu %{address}
+  tr: Sorunlar %{address} adresine de gönderilebilir
 report.email_copied:
   en: "Address copied"
   zh-TW: "已複製地址"
@@ -7554,6 +7972,7 @@ report.email_copied:
   uk: Адресу скопійовано
   sk: Adresa skopírovaná
   cs: Adresa zkopírována
+  tr: Adres kopyalandı
 settings.shortcuts:
   en: Keyboard shortcuts
   zh-TW: 鍵盤快速鍵
@@ -7572,6 +7991,7 @@ settings.shortcuts:
   uk: Комбінації клавіш
   sk: Klávesové skratky
   cs: Klávesové zkratky
+  tr: Klavye kısayolları
 shortcuts.search:
   en: Search commands or keys
   zh-TW: 搜尋命令或按鍵
@@ -7590,6 +8010,7 @@ shortcuts.search:
   uk: Пошук команд або клавіш
   sk: Hľadať príkazy alebo klávesy
   cs: Hledat příkazy nebo klávesy
+  tr: Komut veya tuş ara
 shortcuts.press:
   en: Press a key (Esc to cancel)
   zh-TW: 請按下按鍵（Esc 取消）
@@ -7608,6 +8029,7 @@ shortcuts.press:
   uk: Натисніть клавішу (Esc — скасувати)
   sk: Stlačte kláves (Esc zruší)
   cs: Stiskněte klávesu (Esc zruší)
+  tr: Bir tuşa basın (iptal için Esc)
 shortcuts.remove:
   en: "Remove %{key} from %{name}"
   zh-TW: 移除「%{name}」的 %{key}
@@ -7626,6 +8048,7 @@ shortcuts.remove:
   uk: "Вилучити %{key} для «%{name}»"
   sk: "Odstrániť %{key} z: „%{name}“"
   cs: "Odebrat %{key}: „%{name}“"
+  tr: "%{key} kısayolunu %{name} komutundan kaldır"
 shortcuts.change:
   en: "Change %{key}"
   zh-TW: "變更 %{key}"
@@ -7644,6 +8067,7 @@ shortcuts.change:
   uk: "Змінити %{key}"
   sk: Zmeniť %{key}
   cs: Změnit %{key}
+  tr: "%{key} kısayolunu değiştir"
 shortcuts.add:
   en: "Add another shortcut for %{name}"
   zh-TW: 為「%{name}」再加一組快速鍵
@@ -7662,6 +8086,7 @@ shortcuts.add:
   uk: "Додати ще одну швидку клавішу для «%{name}»"
   sk: "Pridať ďalšiu klávesovú skratku pre: „%{name}“"
   cs: "Přidat další zkratku: „%{name}“"
+  tr: "%{name} için başka bir kısayol ekle"
 shortcuts.none:
   en: Not set
   zh-TW: 未設定
@@ -7680,6 +8105,7 @@ shortcuts.none:
   uk: Не задано
   sk: Nenastavené
   cs: Nenastaveno
+  tr: Ayarlanmadı
 shortcuts.no_match:
   en: No command or key matches
   zh-TW: 沒有符合的指令或按鍵
@@ -7698,6 +8124,7 @@ shortcuts.no_match:
   uk: Немає відповідної команди чи клавіші
   sk: Nezodpovedá žiadny príkaz ani kláves
   cs: Žádný příkaz ani klávesa neodpovídá
+  tr: Eşleşen komut veya tuş yok
 shortcuts.taken:
   en: "%{key} is already used by %{command}"
   zh-TW: "%{key} 已被「%{command}」使用"
@@ -7716,6 +8143,7 @@ shortcuts.taken:
   uk: "%{key} уже використовується для «%{command}»"
   sk: "%{key} už používa „%{command}“"
   cs: "%{key} už používá příkaz „%{command}“"
+  tr: "%{key} zaten %{command} tarafından kullanılıyor"
 shortcuts.global:
   en: Works in any program
   zh-TW: 在任何程式裡都有效
@@ -7734,6 +8162,7 @@ shortcuts.global:
   uk: Працює в будь-якій програмі
   sk: Funguje v každom programe
   cs: Funguje v libovolném programu
+  tr: Tüm programlarda çalışır
 shortcuts.global_taken:
   en: "%{key} is already used by another program"
   zh-TW: "%{key} 已被其他程式使用"
@@ -7752,6 +8181,7 @@ shortcuts.global_taken:
   uk: "%{key} уже використовується іншою програмою"
   sk: "%{key} už používa iný program"
   cs: "%{key} už používá jiný program"
+  tr: "%{key} zaten başka bir program tarafından kullanılıyor"
 shortcuts.global_failed:
   en: "%{key} can't be used in every program"
   zh-TW: "%{key} 無法用在所有程式"
@@ -7770,6 +8200,7 @@ shortcuts.global_failed:
   uk: "%{key} не можна використовувати в кожній програмі"
   sk: "%{key} sa nedá použiť v každom programe"
   cs: "%{key} nelze použít ve všech programech"
+  tr: "%{key} tüm programlarda kullanılamaz"
 shortcuts.swap:
   en: Swap
   zh-TW: 互換
@@ -7788,6 +8219,7 @@ shortcuts.swap:
   uk: Поміняти місцями
   sk: Vymeniť
   cs: Vyměnit
+  tr: Takas et
 shortcuts.take:
   en: Use here
   zh-TW: 改用在這裡
@@ -7806,6 +8238,7 @@ shortcuts.take:
   uk: Використати тут
   sk: Použiť tu
   cs: Použít zde
+  tr: Burada kullan
 shortcuts.cancel:
   en: Cancel
   zh-TW: 取消
@@ -7824,6 +8257,7 @@ shortcuts.cancel:
   uk: Скасувати
   sk: Zrušiť
   cs: Zrušit
+  tr: İptal
 shortcuts.reset_all:
   en: Reset all
   zh-TW: 全部還原
@@ -7842,6 +8276,7 @@ shortcuts.reset_all:
   uk: Скинути все
   sk: Obnoviť všetko
   cs: Obnovit vše
+  tr: Tümünü sıfırla
 # ─── Settings: pages, groups and resets (registry.rs, reset.rs)
 settings.page_general:
   en: "General"
@@ -7861,6 +8296,7 @@ settings.page_general:
   uk: Основні
   sk: Všeobecné
   cs: Obecné
+  tr: Genel
 settings.page_browsing:
   en: "Browsing"
   zh-TW: "瀏覽"
@@ -7879,6 +8315,7 @@ settings.page_browsing:
   uk: Перегляд
   sk: Prehliadanie
   cs: Procházení
+  tr: Gezinme
 settings.page_tabs_windows:
   en: "Tabs and windows"
   zh-TW: "分頁與視窗"
@@ -7897,6 +8334,7 @@ settings.page_tabs_windows:
   uk: Вкладки та вікна
   sk: Karty a okná
   cs: Karty a okna
+  tr: Sekmeler ve pencereler
 settings.page_sidebar_home:
   en: "Sidebar and Home"
   zh-TW: "側邊欄與首頁"
@@ -7915,6 +8353,7 @@ settings.page_sidebar_home:
   uk: Бічна панель і Головна
   sk: Bočný panel a domovská stránka
   cs: Boční panel a úvodní stránka
+  tr: Kenar çubuğu ve Giriş
 settings.page_file_ops:
   en: "File operations"
   zh-TW: "檔案操作"
@@ -7933,6 +8372,7 @@ settings.page_file_ops:
   uk: Операції з файлами
   sk: Operácie so súbormi
   cs: Operace se soubory
+  tr: Dosya işlemleri
 settings.page_integration:
   en: "Integration"
   zh-TW: "整合"
@@ -7951,6 +8391,7 @@ settings.page_integration:
   uk: Інтеграція
   sk: Integrácia
   cs: Integrace
+  tr: Tümleştirme
 settings.group_startup:
   en: "Startup and background"
   zh-TW: "啟動與背景"
@@ -7969,6 +8410,7 @@ settings.group_startup:
   uk: Запуск і фонова робота
   sk: Spustenie a pozadie
   cs: Spuštění a pozadí
+  tr: Başlangıç ve arka plan
 settings.group_advanced:
   en: "Network and file locations"
   zh-TW: "網路與檔案位置"
@@ -7987,6 +8429,7 @@ settings.group_advanced:
   uk: Мережа та розташування файлів
   sk: Sieť a umiestnenia súborov
   cs: Síť a umístění souborů
+  tr: Ağ ve dosya konumları
 settings.group_data:
   en: "Settings data"
   zh-TW: "設定資料"
@@ -8005,6 +8448,7 @@ settings.group_data:
   uk: Дані налаштувань
   sk: Údaje nastavení
   cs: Data nastavení
+  tr: Ayar verileri
 settings.group_type:
   en: "Font and size"
   zh-TW: "字體與大小"
@@ -8023,6 +8467,7 @@ settings.group_type:
   uk: Шрифт і розмір
   sk: Písmo a veľkosť
   cs: Písmo a velikost
+  tr: Yazı tipi ve boyut
 settings.group_shown:
   en: "Shown items"
   zh-TW: "顯示的項目"
@@ -8041,6 +8486,7 @@ settings.group_shown:
   uk: Показані елементи
   sk: Zobrazované položky
   cs: Zobrazené položky
+  tr: Gösterilen öğeler
 settings.group_clicking:
   en: "Clicking and navigating"
   zh-TW: "點按與導覽"
@@ -8059,6 +8505,7 @@ settings.group_clicking:
   uk: Клацання й навігація
   sk: Klikanie a navigácia
   cs: Klikání a navigace
+  tr: Tıklama ve gezinme
 settings.group_view_sort:
   en: "View and sort"
   zh-TW: "檢視與排序"
@@ -8077,6 +8524,7 @@ settings.group_view_sort:
   uk: Подання та сортування
   sk: Zobrazenie a zoradenie
   cs: Zobrazení a řazení
+  tr: Görünüm ve sıralama
 settings.group_view_sort_note:
   en: "For folders without a remembered view"
   zh-TW: "套用到沒有記住檢視的資料夾"
@@ -8095,6 +8543,7 @@ settings.group_view_sort_note:
   uk: Для папок без запам’ятованого подання
   sk: Pre priečinky bez zapamätaného zobrazenia
   cs: Pro složky bez zapamatovaného zobrazení
+  tr: Anımsanan görünümü olmayan klasörler için
 settings.group_tabs:
   en: "Tabs"
   zh-TW: "分頁"
@@ -8113,6 +8562,7 @@ settings.group_tabs:
   uk: Вкладки
   sk: Karty
   cs: Karty
+  tr: Sekmeler
 settings.group_windows:
   en: "Windows"
   zh-TW: "視窗"
@@ -8131,6 +8581,7 @@ settings.group_windows:
   uk: Вікна
   sk: Okná
   cs: Okna
+  tr: Pencereler
 settings.group_sidebar:
   en: "Sidebar"
   zh-TW: "側邊欄"
@@ -8149,6 +8600,7 @@ settings.group_sidebar:
   uk: Бічна панель
   sk: Bočný panel
   cs: Boční panel
+  tr: Kenar çubuğu
 settings.group_delete:
   en: "Delete and rename"
   zh-TW: "刪除與重新命名"
@@ -8167,6 +8619,7 @@ settings.group_delete:
   uk: Видалення й перейменування
   sk: Odstraňovanie a premenovanie
   cs: Odstranění a přejmenování
+  tr: Silme ve yeniden adlandırma
 settings.group_windows_shell:
   en: "Windows"
   zh-TW: "Windows"
@@ -8185,6 +8638,7 @@ settings.group_windows_shell:
   uk: Windows
   sk: Windows
   cs: Windows
+  tr: Windows
 # The same group on Linux: opening folders in Arke and its entry in the application menu.
 settings.group_desktop_linux:
   en: "Desktop"
@@ -8204,6 +8658,7 @@ settings.group_desktop_linux:
   uk: Робочий стіл
   sk: Pracovná plocha
   cs: Plocha
+  tr: Masaüstü
 settings.group_programs:
   en: "Other programs"
   zh-TW: "其他程式"
@@ -8222,6 +8677,7 @@ settings.group_programs:
   uk: Інші програми
   sk: Ďalšie programy
   cs: Další programy
+  tr: Diğer programlar
 settings.recycle_pinned:
   en: "Recycle Bin in the sidebar"
   zh-TW: "資源回收筒放在側邊欄"
@@ -8240,6 +8696,7 @@ settings.recycle_pinned:
   uk: Кошик у бічній панелі
   sk: Kôš na bočnom paneli
   cs: Koš v bočním panelu
+  tr: Kenar çubuğunda Geri Dönüşüm Kutusu
 settings.value_none:
   en: "None"
   zh-TW: "無"
@@ -8258,6 +8715,7 @@ settings.value_none:
   uk: Немає
   sk: Žiadne
   cs: Žádné
+  tr: Yok
 settings.reset_row:
   en: "Reset %{name} to default"
   zh-TW: "將「%{name}」重設為預設值"
@@ -8276,6 +8734,7 @@ settings.reset_row:
   uk: Скинути «%{name}» до значення за замовчуванням
   sk: "Obnoviť predvolenú hodnotu: „%{name}“"
   cs: "Obnovit výchozí hodnotu: „%{name}“"
+  tr: "%{name} ayarını varsayılana sıfırla"
 settings.reset_to:
   en: "Reset to default: %{value}"
   zh-TW: "重設為預設值：%{value}"
@@ -8294,6 +8753,7 @@ settings.reset_to:
   uk: "Скинути до значення за замовчуванням: %{value}"
   sk: "Obnoviť predvolenú hodnotu: %{value}"
   cs: "Obnovit výchozí hodnotu: %{value}"
+  tr: "Varsayılana sıfırla: %{value}"
 settings.reset_all:
   en: "Reset all to defaults"
   zh-TW: "全部重設為預設值"
@@ -8312,6 +8772,7 @@ settings.reset_all:
   uk: Скинути все до значень за замовчуванням
   sk: Obnoviť všetko na predvolené hodnoty
   cs: Obnovit vše na výchozí hodnoty
+  tr: Tümünü varsayılanlara sıfırla
 settings.reset_all_none:
   en: "Every setting is at its default"
   zh-TW: "所有設定都是預設值"
@@ -8330,6 +8791,7 @@ settings.reset_all_none:
   uk: Усі налаштування мають значення за замовчуванням
   sk: Všetky nastavenia majú predvolené hodnoty
   cs: Všechna nastavení mají výchozí hodnoty
+  tr: Tüm ayarlar varsayılan değerinde
 settings.reset_all_changed_one:
   en: "1 setting differs from the default"
   zh-TW: "目前有 %{count} 項跟預設不同"
@@ -8348,6 +8810,7 @@ settings.reset_all_changed_one:
   uk: 1 налаштування відрізняється від значення за замовчуванням
   sk: 1 nastavenie sa líši od predvoleného
   cs: 1 nastavení se liší od výchozího
+  tr: 1 ayar varsayılandan farklı
 settings.reset_all_changed_other:
   en: "%{count} settings differ from the default"
   zh-TW: "目前有 %{count} 項跟預設不同"
@@ -8366,6 +8829,7 @@ settings.reset_all_changed_other:
   uk: "Налаштувань, що відрізняються від значення за замовчуванням: %{count}"
   sk: "Nastavenia odlišné od predvolených: %{count}"
   cs: "Nastavení lišící se od výchozích: %{count}"
+  tr: "%{count} ayar varsayılandan farklı"
 settings.reset_all_button:
   en: "Reset…"
   zh-TW: "重設…"
@@ -8384,6 +8848,7 @@ settings.reset_all_button:
   uk: Скинути…
   sk: Obnoviť…
   cs: Obnovit…
+  tr: Sıfırla…
 settings.reset_all_title_one:
   en: "Reset 1 setting to its default?"
   zh-TW: "要把 %{count} 項設定重設為預設值嗎？"
@@ -8402,6 +8867,7 @@ settings.reset_all_title_one:
   uk: Скинути 1 налаштування до значення за замовчуванням?
   sk: Obnoviť predvolenú hodnotu 1 nastavenia?
   cs: Obnovit výchozí hodnotu 1 nastavení?
+  tr: 1 ayar varsayılanına sıfırlansın mı?
 settings.reset_all_title_other:
   en: "Reset %{count} settings to their defaults?"
   zh-TW: "要把 %{count} 項設定都重設為預設值嗎？"
@@ -8420,6 +8886,7 @@ settings.reset_all_title_other:
   uk: Скинути налаштування до значень за замовчуванням (%{count})?
   sk: "Obnoviť predvolené hodnoty nastavení (počet: %{count})?"
   cs: Obnovit výchozí hodnoty nastavení (%{count})?
+  tr: "%{count} ayar varsayılanlarına sıfırlansın mı?"
 settings.reset_all_message:
   en: "Appearance, browsing, tabs and the other settings go back to their defaults. Your favorites, context menu, keyboard shortcuts, the folders left out of search and how Arke works with Windows (opening folders, Win+E, the Start menu, starting at sign-in, running in the background) stay as they are."
   zh-TW: "外觀、瀏覽、分頁等設定會回到預設。最愛、右鍵選單、快速鍵、搜尋排除的資料夾，以及與 Windows 的整合（開啟資料夾、Win+E、開始功能表、登入時啟動、背景執行）不會變。"
@@ -8438,6 +8905,7 @@ settings.reset_all_message:
   uk: Зовнішній вигляд, перегляд, вкладки та інші налаштування повернуться до значень за замовчуванням. Ваше вибране, контекстне меню, комбінації клавіш, папки, виключені з пошуку, і взаємодія Arke з Windows (відкриття папок, Win+E, меню «Пуск», запуск під час входу, фонова робота) не зміняться.
   sk: Vzhľad, prehliadanie, karty a ostatné nastavenia sa vrátia na predvolené hodnoty. Vaše obľúbené, kontextová ponuka, klávesové skratky, priečinky vylúčené z vyhľadávania a spôsob spolupráce Arke s Windows (otváranie priečinkov, Win+E, ponuka Štart, spúšťanie po prihlásení, beh na pozadí) zostanú nezmenené.
   cs: Vzhled, procházení, karty a další nastavení se vrátí na výchozí hodnoty. Oblíbené, místní nabídka, klávesové zkratky, složky vyloučené z hledání a způsob, jakým Arke spolupracuje s Windows (otevírání složek, Win+E, nabídka Start, spuštění po přihlášení, běh na pozadí), zůstanou beze změny.
+  tr: "Görünüm, gezinme, sekmeler ve diğer ayarlar varsayılanlarına döner. Sık Kullanılanlarınız, bağlam menünüz, klavye kısayollarınız, aramadan hariç tutulan klasörler ve Arke'nin Windows ile çalışma biçimi (klasör açma, Win+E, Başlat menüsü, oturum açınca başlatma, arka planda çalışma) olduğu gibi kalır."
 settings.reset_page_one:
   en: "Reset this page (1 changed)"
   zh-TW: "重設這頁（%{count} 項已變更）"
@@ -8456,6 +8924,7 @@ settings.reset_page_one:
   uk: "Скинути цю сторінку (змінено: 1)"
   sk: "Obnoviť túto stránku (zmenené: 1)"
   cs: Obnovit tuto stránku (1 změněno)
+  tr: Bu sayfayı sıfırla (1 değişiklik)
 settings.reset_page_other:
   en: "Reset this page (%{count} changed)"
   zh-TW: "重設這頁（%{count} 項已變更）"
@@ -8474,6 +8943,7 @@ settings.reset_page_other:
   uk: "Скинути цю сторінку (змінено: %{count})"
   sk: "Obnoviť túto stránku (zmenené: %{count})"
   cs: "Obnovit tuto stránku (změněno: %{count})"
+  tr: Bu sayfayı sıfırla (%{count} değişiklik)
 settings.reset_page_title_one:
   en: "Reset 1 setting on %{page}?"
   zh-TW: "要把「%{page}」的 %{count} 項設定重設為預設值嗎？"
@@ -8492,6 +8962,7 @@ settings.reset_page_title_one:
   uk: Скинути 1 налаштування на сторінці «%{page}»?
   sk: Obnoviť predvolenú hodnotu 1 nastavenia na stránke „%{page}“?
   cs: Obnovit výchozí hodnotu 1 nastavení na stránce „%{page}“?
+  tr: "%{page} sayfasındaki 1 ayar sıfırlansın mı?"
 settings.reset_page_title_other:
   en: "Reset %{count} settings on %{page}?"
   zh-TW: "要把「%{page}」的 %{count} 項設定重設為預設值嗎？"
@@ -8510,6 +8981,7 @@ settings.reset_page_title_other:
   uk: Скинути налаштування на сторінці «%{page}» (%{count})?
   sk: "Obnoviť predvolené hodnoty nastavení na stránke „%{page}“ (počet: %{count})?"
   cs: Obnovit výchozí hodnoty nastavení na stránce „%{page}“ (%{count})?
+  tr: "%{page} sayfasındaki %{count} ayar sıfırlansın mı?"
 settings.reset_page_message:
   en: "These go back to their defaults: %{names}."
   zh-TW: "這些會回到預設值：%{names}。"
@@ -8528,6 +9000,7 @@ settings.reset_page_message:
   uk: "До значень за замовчуванням повернуться: %{names}."
   sk: "Tieto sa vrátia na predvolené hodnoty: %{names}."
   cs: "Vrátí se na výchozí hodnoty: %{names}."
+  tr: "Şunlar varsayılanlarına döner: %{names}."
 settings.reset_names_separator:
   en: ", "
   zh-TW: "、"
@@ -8546,6 +9019,7 @@ settings.reset_names_separator:
   uk: ", "
   sk: ", "
   cs: ", "
+  tr: ", "
 settings.reset_more_one:
   en: " and 1 more"
   zh-TW: "，以及其他 %{count} 項"
@@ -8564,6 +9038,7 @@ settings.reset_more_one:
   uk: " і ще 1"
   sk: " a ešte 1"
   cs: " a ještě 1"
+  tr: " ve 1 tane daha"
 settings.reset_more_other:
   en: " and %{count} more"
   zh-TW: "，以及其他 %{count} 項"
@@ -8582,6 +9057,7 @@ settings.reset_more_other:
   uk: " і ще %{count}"
   sk: " a ešte: %{count}"
   cs: " a ještě: %{count}"
+  tr: " ve %{count} tane daha"
 settings.reset_confirm:
   en: "Reset"
   zh-TW: "重設"
@@ -8600,6 +9076,7 @@ settings.reset_confirm:
   uk: Скинути
   sk: Obnoviť
   cs: Obnovit
+  tr: Sıfırla
 settings.reset_export_first:
   en: "Export a backup first"
   zh-TW: "先匯出備份"
@@ -8618,6 +9095,7 @@ settings.reset_export_first:
   uk: Спершу експортувати резервну копію
   sk: Najprv exportovať zálohu
   cs: Nejprve exportovat zálohu
+  tr: Önce yedeği dışarı aktar
 settings.reset_done_one:
   en: "Reset 1 setting"
   zh-TW: "已重設 %{count} 項設定"
@@ -8636,6 +9114,7 @@ settings.reset_done_one:
   uk: Скинуто 1 налаштування
   sk: Obnovené 1 nastavenie
   cs: Obnoveno 1 nastavení
+  tr: 1 ayar sıfırlandı
 settings.reset_done_other:
   en: "Reset %{count} settings"
   zh-TW: "已重設 %{count} 項設定"
@@ -8654,6 +9133,7 @@ settings.reset_done_other:
   uk: "Скинуто налаштувань: %{count}"
   sk: "Obnovené nastavenia: %{count}"
   cs: "Obnovená nastavení: %{count}"
+  tr: "%{count} ayar sıfırlandı"
 settings.reset_undo:
   en: "Undo"
   zh-TW: "復原"
@@ -8672,6 +9152,7 @@ settings.reset_undo:
   uk: Скасувати
   sk: Vrátiť späť
   cs: Zpět
+  tr: Geri al
 settings.search_defaults:
   en: "System default exclusions (%{count})"
   zh-TW: "系統預設排除（%{count} 項）"
@@ -8690,6 +9171,7 @@ settings.search_defaults:
   uk: "Типові системні виключення (%{count})"
   sk: Predvolené systémové vylúčenia (%{count})
   cs: Výchozí systémová vyloučení (%{count})
+  tr: Sistemin varsayılan hariç tutmaları (%{count})
 settings.search_defaults_desc:
   en: "Temporary files, caches and Windows' own folders change all the time and are left out; the folders themselves can still be found."
   zh-TW: "暫存檔、快取與 Windows 自己的資料夾一直在變動，預設不收進搜尋；資料夾本身仍搜尋得到。"
@@ -8708,6 +9190,7 @@ settings.search_defaults_desc:
   uk: "Тимчасові файли, кеші та власні папки Windows постійно змінюються й не індексуються; самі папки й далі знаходяться."
   sk: Dočasné súbory, vyrovnávacie pamäte a vlastné priečinky Windows sa neustále menia a sú vynechané; samotné priečinky je stále možné nájsť.
   cs: Dočasné soubory, mezipaměti a vlastní složky Windows se neustále mění a jsou vynechány; samotné složky zůstanou dohledatelné.
+  tr: "Geçici dosyalar, önbellekler ve Windows'un kendi klasörleri sürekli değiştiği için dışarıda bırakılır; klasörlerin kendisi yine bulunabilir."
 settings.search_defaults_show:
   en: "Show"
   zh-TW: "顯示"
@@ -8726,6 +9209,7 @@ settings.search_defaults_show:
   uk: "Показати"
   sk: Zobraziť
   cs: Zobrazit
+  tr: Göster
 settings.search_defaults_hide:
   en: "Hide"
   zh-TW: "收合"
@@ -8744,6 +9228,7 @@ settings.search_defaults_hide:
   uk: "Сховати"
   sk: Skryť
   cs: Skrýt
+  tr: Gizle
 settings.search_default_temp:
   en: "Temporary files"
   zh-TW: "暫存檔"
@@ -8762,6 +9247,7 @@ settings.search_default_temp:
   uk: "Тимчасові файли"
   sk: Dočasné súbory
   cs: Dočasné soubory
+  tr: Geçici dosyalar
 settings.search_default_cache:
   en: "App caches"
   zh-TW: "程式快取"
@@ -8780,6 +9266,7 @@ settings.search_default_cache:
   uk: "Кеші застосунків"
   sk: Vyrovnávacie pamäte aplikácií
   cs: Mezipaměti aplikací
+  tr: Uygulama önbellekleri
 settings.search_default_browser:
   en: "Browser profiles"
   zh-TW: "瀏覽器設定檔"
@@ -8798,6 +9285,7 @@ settings.search_default_browser:
   uk: "Профілі браузерів"
   sk: Profily prehliadačov
   cs: Profily prohlížečů
+  tr: Tarayıcı profilleri
 settings.search_default_prefetch:
   en: "Windows Prefetch"
   zh-TW: "Windows 預先擷取"
@@ -8816,6 +9304,7 @@ settings.search_default_prefetch:
   uk: "Попередня вибірка Windows"
   sk: Prefetch systému Windows
   cs: Windows Prefetch
+  tr: Windows Prefetch
 settings.search_default_updates:
   en: "Windows Update downloads"
   zh-TW: "Windows Update 下載檔"
@@ -8834,6 +9323,7 @@ settings.search_default_updates:
   uk: "Завантаження Windows Update"
   sk: Stiahnuté súbory Windows Update
   cs: Soubory stažené službou Windows Update
+  tr: Windows Update indirmeleri
 settings.search_default_appcompat:
   en: "Compatibility data"
   zh-TW: "相容性資料"
@@ -8852,6 +9342,7 @@ settings.search_default_appcompat:
   uk: "Дані сумісності"
   sk: Údaje o kompatibilite
   cs: Data kompatibility
+  tr: Uyumluluk verileri
 settings.search_default_winsxs:
   en: "Windows component store"
   zh-TW: "Windows 元件存放區"
@@ -8870,6 +9361,7 @@ settings.search_default_winsxs:
   uk: "Сховище компонентів Windows"
   sk: Úložisko súčastí systému Windows
   cs: Úložiště součástí Windows
+  tr: Windows bileşen deposu
 settings.search_default_containers:
   en: "Windows containers"
   zh-TW: "Windows 容器"
@@ -8888,6 +9380,7 @@ settings.search_default_containers:
   uk: "Контейнери Windows"
   sk: Kontajnery systému Windows
   cs: Kontejnery Windows
+  tr: Windows kapsayıcıları
 settings.index_hot_newer:
   en: "The counts changed since this list was shown"
   zh-TW: "清單顯示後次數已有變化"
@@ -8906,6 +9399,7 @@ settings.index_hot_newer:
   uk: "Лічильники змінилися після показу списку"
   sk: Počty sa od zobrazenia tohto zoznamu zmenili
   cs: Počty se od zobrazení tohoto seznamu změnily
+  tr: Bu liste gösterildikten sonra sayılar değişti
 settings.index_hot_refresh:
   en: "Show the latest"
   zh-TW: "顯示最新"
@@ -8924,6 +9418,7 @@ settings.index_hot_refresh:
   uk: "Показати найновіші"
   sk: Zobraziť najnovšie
   cs: Zobrazit nejnovější
+  tr: Güncelini göster
 settings.index_hot_exclude_checked:
   en: "Exclude selected (%{count})"
   zh-TW: "排除所選（%{count}）"
@@ -8942,6 +9437,7 @@ settings.index_hot_exclude_checked:
   uk: "Виключити вибрані (%{count})"
   sk: Vylúčiť vybraté (%{count})
   cs: Vyloučit vybrané (%{count})
+  tr: Seçilenleri hariç tut (%{count})
 settings.unsaved_note:
   en: "The settings file can't be read right now, so changes to the settings aren't being saved."
   zh-TW: "目前無法讀取設定檔，因此設定的變更不會儲存。"
@@ -8960,6 +9456,7 @@ settings.unsaved_note:
   uk: "Зараз не вдається прочитати файл налаштувань, тому зміни налаштувань не зберігаються."
   sk: "Súbor nastavení sa momentálne nedá prečítať, preto sa zmeny nastavení neukladajú."
   cs: "Soubor nastavení teď nelze přečíst, proto se změny nastavení neukládají."
+  tr: Ayar dosyası şu anda okunamıyor; bu yüzden ayarlardaki değişiklikler kaydedilmiyor.
 settings.search_default_arke:
   en: Arke's own files
   zh-TW: Arke 自己的檔案
@@ -8978,3 +9475,4 @@ settings.search_default_arke:
   uk: Власні файли Arke
   sk: Vlastné súbory Arke
   cs: Vlastní soubory Arke
+  tr: "Arke'nin kendi dosyaları"

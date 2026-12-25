@@ -23,6 +23,7 @@ start.too_old:
   uk: "Ця версія Windows застаріла для Arke. Потрібна Windows 10 версії 1809, Windows Server 2019 або новіша."
   sk: Táto verzia systému Windows je pre Arke príliš stará. Vyžaduje Windows 10 verzie 1809, Windows Server 2019 alebo novší.
   cs: Tato verze systému Windows je pro Arke příliš stará. Vyžaduje Windows 10 verze 1809, Windows Server 2019 nebo novější.
+  tr: Bu Windows sürümü Arke için çok eski. Windows 10 sürüm 1809, Windows Server 2019 veya daha yenisi gerekir.
 update.title:
   en: Updates
   zh-TW: 更新
@@ -41,6 +42,7 @@ update.title:
   uk: Оновлення
   sk: Aktualizácie
   cs: Aktualizace
+  tr: Güncelleştirmeler
 update.desc_short:
   en: "Release channel, automatic checks and installing new versions"
   zh-TW: "更新頻道、自動檢查與安裝新版本"
@@ -59,6 +61,7 @@ update.desc_short:
   uk: Канал випуску, автоматична перевірка та встановлення нових версій
   sk: Kanál vydaní, automatická kontrola a inštalácia nových verzií
   cs: Kanál vydání, automatická kontrola a instalace nových verzí
+  tr: Sürüm kanalı, otomatik denetim ve yeni sürümlerin yüklenmesi
 update.desc:
   en: "Current version: Arke %{version}"
   zh-TW: "目前版本：Arke %{version}"
@@ -77,6 +80,7 @@ update.desc:
   uk: "Поточна версія: Arke %{version}"
   sk: "Aktuálna verzia: Arke %{version}"
   cs: "Aktuální verze: Arke %{version}"
+  tr: "Geçerli sürüm: Arke %{version}"
 update.channel:
   en: Channel
   zh-TW: "更新通道"
@@ -95,6 +99,7 @@ update.channel:
   uk: Канал
   sk: Kanál
   cs: Kanál
+  tr: Kanal
 update.channel_desc:
   en: "Stable is the safest; RC is the next release; Nightly updates daily"
   zh-TW: "正式版最穩定；RC 是下一版的候選；Nightly 每天更新"
@@ -113,6 +118,7 @@ update.channel_desc:
   uk: Стабільний — найнадійніший; RC — наступний випуск; Nightly оновлюється щодня
   sk: Stabilný je najbezpečnejší; RC je nasledujúce vydanie; Nightly sa aktualizuje denne
   cs: Stabilní je nejbezpečnější; RC je příští vydání; Nightly se aktualizuje denně
+  tr: Kararlı en güvenlisidir; RC bir sonraki sürümdür; Nightly her gün güncellenir
 update.auto:
   en: Update automatically
   zh-TW: 自動更新
@@ -131,6 +137,7 @@ update.auto:
   uk: Оновлювати автоматично
   sk: Aktualizovať automaticky
   cs: Aktualizovat automaticky
+  tr: Otomatik güncelle
 update.auto_desc:
   en: "Checks about once an hour and downloads in the background; installs the next time Arke restarts"
   zh-TW: "大約每小時檢查一次並在背景下載，下次 Arke 重新啟動時安裝"
@@ -149,6 +156,7 @@ update.auto_desc:
   uk: Перевіряє приблизно щогодини й завантажує у фоновому режимі; установлює під час наступного перезапуску Arke
   sk: Kontroluje približne raz za hodinu a sťahuje na pozadí; nainštaluje sa pri ďalšom reštarte Arke
   cs: Kontroluje zhruba každou hodinu a stahuje na pozadí; nainstaluje se při dalším restartu Arke
+  tr: Yaklaşık saatte bir denetler ve arka planda indirir; Arke bir sonraki başlatıldığında yükler
 update.check:
   en: Check now
   zh-TW: "立即檢查"
@@ -167,6 +175,7 @@ update.check:
   uk: Перевірити зараз
   sk: Skontrolovať teraz
   cs: Zkontrolovat nyní
+  tr: Şimdi denetle
 update.checking:
   en: Checking…
   zh-TW: 檢查中…
@@ -185,6 +194,7 @@ update.checking:
   uk: Перевірка…
   sk: Kontrola…
   cs: Kontrola…
+  tr: Denetleniyor…
 update.never_checked:
   en: Not checked yet
   zh-TW: 還沒檢查過
@@ -203,6 +213,7 @@ update.never_checked:
   uk: Ще не перевірялося
   sk: Zatiaľ nekontrolované
   cs: Zatím nezkontrolováno
+  tr: Henüz denetlenmedi
 update.up_to_date:
   en: "You're up to date"
   zh-TW: 已經是最新版
@@ -221,6 +232,7 @@ update.up_to_date:
   uk: У вас найновіша версія
   sk: Máte najnovšiu verziu
   cs: Máte nejnovější verzi
+  tr: Güncelsiniz
 update.available:
   en: "Arke %{version} is available"
   zh-TW: 有新版 %{version}
@@ -239,6 +251,7 @@ update.available:
   uk: "Доступна нова версія: Arke %{version}"
   sk: Je dostupná verzia Arke %{version}
   cs: Je dostupná verze Arke %{version}
+  tr: Arke %{version} kullanılabilir
 update.notes:
   en: What's new
   zh-TW: "看改了什麼"
@@ -257,6 +270,7 @@ update.notes:
   uk: Що нового
   sk: Čo je nové
   cs: Co je nového
+  tr: Yenilikler
 update.install:
   en: Download and update
   zh-TW: 下載並更新
@@ -275,6 +289,7 @@ update.install:
   uk: Завантажити й оновити
   sk: Stiahnuť a aktualizovať
   cs: Stáhnout a aktualizovat
+  tr: İndir ve güncelle
 update.downloading:
   en: "Downloading %{version}: %{got} / %{total} MB"
   zh-TW: 下載 %{version} 中：%{got} / %{total} MB
@@ -293,6 +308,7 @@ update.downloading:
   uk: "Завантаження %{version}: %{got} / %{total} МБ"
   sk: "Sťahuje sa %{version}: %{got} / %{total} MB"
   cs: "Stahování %{version}: %{got} / %{total} MB"
+  tr: "%{version} indiriliyor: %{got} / %{total} MB"
 update.downloading_short:
   en: Downloading…
   zh-TW: 下載中…
@@ -311,6 +327,7 @@ update.downloading_short:
   uk: Завантаження…
   sk: Sťahovanie…
   cs: Stahování…
+  tr: İndiriliyor…
 update.ready:
   en: "%{version} downloaded; restart Arke to update"
   zh-TW: "%{version} 已下載，重新啟動 Arke 後套用"
@@ -329,6 +346,7 @@ update.ready:
   uk: "%{version} завантажено; перезапустіть Arke, щоб оновити"
   sk: Verzia %{version} je stiahnutá; aktualizujte reštartovaním Arke
   cs: Verze %{version} je stažena; aktualizujte restartováním Arke
+  tr: "%{version} indirildi; güncellemek için Arke'yi yeniden başlatın"
 update.ready_short:
   en: Restart to update
   zh-TW: "重新啟動以更新"
@@ -347,6 +365,7 @@ update.ready_short:
   uk: Перезапустіть, щоб оновити
   sk: Reštartovať a aktualizovať
   cs: Restartovat a aktualizovat
+  tr: Güncellemek için yeniden başlatın
 update.restart:
   en: Restart now
   zh-TW: "立即重新啟動"
@@ -365,6 +384,7 @@ update.restart:
   uk: Перезапустити зараз
   sk: Reštartovať teraz
   cs: Restartovat nyní
+  tr: Şimdi yeniden başlat
 update.restart_after_ops:
   en: Restarts when file tasks finish
   zh-TW: 檔案作業完成後重新啟動
@@ -383,6 +403,7 @@ update.restart_after_ops:
   uk: Перезапуститься після завершення файлових операцій
   sk: Reštartuje sa po dokončení operácií so súbormi
   cs: Restartuje se po dokončení operací se soubory
+  tr: Dosya işlemleri bitince yeniden başlar
 update.admin_ready:
   en: "Downloaded. Windows asks for permission once when it installs."
   zh-TW: "已經下載好，安裝時 Windows 會問一次權限。"
@@ -401,6 +422,7 @@ update.admin_ready:
   uk: "Завантажено. Під час встановлення Windows один раз запитає дозвіл."
   sk: "Stiahnuté. Pri inštalácii sa Windows raz opýta na povolenie."
   cs: "Staženo. Při instalaci se Windows jednou zeptá na oprávnění."
+  tr: İndirildi. Yüklerken Windows bir kez izin ister.
 update.now:
   en: Update
   zh-TW: 更新
@@ -419,6 +441,7 @@ update.now:
   uk: Оновити
   sk: Aktualizovať
   cs: Aktualizovat
+  tr: Güncelle
 update.admin_auto:
   en: "Downloads by itself, but Arke is in a folder that needs permission to change, so installing waits for your OK"
   zh-TW: "會自動下載，但 Arke 裝在需要權限的資料夾，安裝時要你同意"
@@ -437,6 +460,7 @@ update.admin_auto:
   uk: "Завантажує сама, але Arke міститься в папці, що потребує дозволу, тож встановлення чекає на вашу згоду"
   sk: "Sťahuje sama, ale Arke je v priečinku, ktorý vyžaduje povolenie, preto inštalácia čaká na váš súhlas"
   cs: "Stahuje sama, ale Arke je ve složce, která vyžaduje oprávnění, proto instalace čeká na váš souhlas"
+  tr: Kendiliğinden indirilir, ancak Arke değiştirmek için izin gereken bir klasörde olduğundan yükleme onayınızı bekler
 update.admin_how:
   en: How to make it fully automatic
   zh-TW: 怎麼改成全自動
@@ -455,6 +479,7 @@ update.admin_how:
   uk: Як зробити повністю автоматичним
   sk: Ako to nastaviť úplne automaticky
   cs: Jak to nastavit zcela automaticky
+  tr: Tamamen otomatik nasıl yapılır
 update.admin_reinstall:
   en: "To update automatically again, reinstall Arke in its default folder (%LOCALAPPDATA%\\Programs\\Arke)."
   zh-TW: "若要恢復自動更新，請把 Arke 重新安裝到預設資料夾（%LOCALAPPDATA%\\Programs\\Arke）。"
@@ -473,6 +498,7 @@ update.admin_reinstall:
   uk: "Щоб знову оновлюватися автоматично, перевстановіть Arke у типову папку (%LOCALAPPDATA%\\Programs\\Arke)."
   sk: "Ak chcete znova aktualizovať automaticky, nainštalujte Arke znova do predvoleného priečinka (%LOCALAPPDATA%\\Programs\\Arke)."
   cs: "Chcete-li znovu aktualizovat automaticky, nainstalujte Arke znovu do výchozí složky (%LOCALAPPDATA%\\Programs\\Arke)."
+  tr: "Yeniden otomatik güncellemek için Arke'yi varsayılan klasörüne (%LOCALAPPDATA%\\Programs\\Arke) yeniden yükleyin."
 update.found_downloading:
   en: "Found %{version}, downloading in the background %{percent}%"
   zh-TW: 找到 %{version}，背景下載中 %{percent}%
@@ -491,6 +517,7 @@ update.found_downloading:
   uk: "Знайдено %{version}, фонове завантаження: %{percent}%"
   sk: Nájdená verzia %{version}, sťahuje sa na pozadí %{percent}%
   cs: Nalezena verze %{version}, stahování na pozadí %{percent} %
+  tr: "%{version} bulundu, arka planda indiriliyor %{percent}%"
 update.found_downloading_start:
   en: "Found %{version}, downloading in the background"
   zh-TW: 找到 %{version}，背景下載中
@@ -509,6 +536,7 @@ update.found_downloading_start:
   uk: Знайдено %{version}, фонове завантаження
   sk: Nájdená verzia %{version}, sťahuje sa na pozadí
   cs: Nalezena verze %{version}, stahování na pozadí
+  tr: "%{version} bulundu, arka planda indiriliyor"
 update.last_checked:
   en: "Last checked: %{when}"
   zh-TW: 上次檢查：%{when}
@@ -527,6 +555,7 @@ update.last_checked:
   uk: "Остання перевірка: %{when}"
   sk: "Naposledy skontrolované: %{when}"
   cs: "Naposledy zkontrolováno: %{when}"
+  tr: "Son denetim: %{when}"
 update.ahead_of_stable:
   en: "This test version is newer than the stable release; Arke switches to the stable channel when %{version} is released"
   zh-TW: 這個測試版比正式版新；%{version} 正式版推出時，Arke 會自動換到正式版通道
@@ -545,6 +574,7 @@ update.ahead_of_stable:
   uk: Ця тестова версія новіша за стабільну; коли вийде %{version}, Arke перейде на стабільний канал
   sk: Táto testovacia verzia je novšia ako stabilné vydanie; Arke prejde na stabilný kanál po vydaní verzie %{version}
   cs: Tato testovací verze je novější než stabilní vydání; Arke přepne na stabilní kanál, jakmile bude vydána verze %{version}
+  tr: Bu test sürümü kararlı sürümden daha yeni; %{version} yayımlanınca Arke kararlı kanala geçer
 update.failed:
   en: "Couldn't update"
   zh-TW: 無法更新
@@ -563,6 +593,7 @@ update.failed:
   uk: Не вдалося оновити
   sk: Aktualizácia sa nepodarila
   cs: Aktualizace se nezdařila
+  tr: Güncellenemedi
 update.rolled_back:
   en: "the new version couldn't start (antivirus software may have blocked it), so Arke stays on this version. Allow arke.exe in your antivirus and update again. (%{error})"
   zh-TW: 新版本無法啟動（可能被防毒軟體擋下），Arke 維持在目前版本。請在防毒軟體中允許 arke.exe 後再更新一次。（%{error}）
@@ -581,6 +612,7 @@ update.rolled_back:
   uk: нова версія не запустилася (можливо, її заблокувала антивірусна програма), тож Arke залишається на цій версії. Дозвольте arke.exe в антивірусі й оновіть ще раз. (%{error})
   sk: nová verzia sa nemohla spustiť (mohol ju zablokovať antivírusový program), preto Arke zostáva na tejto verzii. Povoľte arke.exe v antivírusovom programe a aktualizujte znova. (%{error})
   cs: nová verze se nemohla spustit (mohl ji zablokovat antivirový program), proto Arke zůstává u této verze. Povolte arke.exe v antivirovém programu a aktualizujte znovu. (%{error})
+  tr: yeni sürüm başlatılamadı (virüsten koruma yazılımı engellemiş olabilir), bu yüzden Arke bu sürümde kalıyor. Virüsten koruma programınızda arke.exe dosyasına izin verip yeniden güncelleyin. (%{error})
 update.setup_canceled:
   en: "the installer stopped before installing (for example, the Windows approval prompt was declined), so Arke stays on this version. Update again to retry."
   zh-TW: 安裝程式在安裝前就結束了（例如在 Windows 的權限確認視窗按了「否」），Arke 維持在目前版本。再更新一次即可重試。
@@ -599,6 +631,7 @@ update.setup_canceled:
   uk: інсталятор зупинився до встановлення (наприклад, ви відхилили запит Windows на підтвердження), тож Arke залишається на цій версії. Оновіть ще раз, щоб повторити спробу.
   sk: inštalátor sa ukončil pred inštaláciou (napríklad bola zamietnutá výzva Windows na schválenie), preto Arke zostáva na tejto verzii. Skúste aktualizovať znova.
   cs: instalační program skončil před instalací (například byla zamítnuta výzva systému Windows ke schválení), proto Arke zůstává u této verze. Opakujte aktualizaci.
+  tr: yükleyici yüklemeden önce durdu (örneğin Windows onay istemi reddedildi), bu yüzden Arke bu sürümde kalıyor. Yeniden denemek için tekrar güncelleyin.
 update.canceled_short:
   en: Not updated
   zh-TW: 未更新
@@ -617,6 +650,7 @@ update.canceled_short:
   uk: Не оновлено
   sk: Neaktualizované
   cs: Neaktualizováno
+  tr: Güncellenmedi
 update.canceled:
   en: "%{version} isn't installed yet"
   zh-TW: "%{version} 還沒裝好"
@@ -635,6 +669,7 @@ update.canceled:
   uk: "Версію %{version} ще не встановлено"
   sk: "Verzia %{version} ešte nie je nainštalovaná"
   cs: "Verze %{version} ještě není nainstalována"
+  tr: "%{version} henüz yüklenmedi"
 update.declined:
   en: "Windows asked for permission and didn't get a “Yes”."
   zh-TW: "Windows 詢問權限時沒有按「是」。"
@@ -653,6 +688,7 @@ update.declined:
   uk: "На запит дозволу Windows не відповіли «Так»."
   sk: "Na otázku systému Windows o povolenie nebola odpoveď „Áno“."
   cs: "Na dotaz systému Windows na oprávnění nebyla odpověď „Ano“."
+  tr: Windows izin istedi ve “Evet” yanıtı alamadı.
 update.setup_stopped:
   en: "The installer stopped before it was done."
   zh-TW: "安裝程式中途停了。"
@@ -671,6 +707,7 @@ update.setup_stopped:
   uk: "Інсталятор зупинився, не завершивши роботу."
   sk: "Inštalátor sa zastavil pred dokončením."
   cs: "Instalační program se zastavil před dokončením."
+  tr: Yükleyici işini bitirmeden durdu.
 update.stays:
   en: "%{why} You still have %{version}."
   zh-TW: "%{why}現在仍是 %{version}。"
@@ -689,6 +726,7 @@ update.stays:
   uk: "%{why} У вас досі версія %{version}."
   sk: "%{why} Stále máte verziu %{version}."
   cs: "%{why} Stále máte verzi %{version}."
+  tr: "%{why} Hâlâ %{version} sürümündesiniz."
 update.retry:
   en: Try again
   zh-TW: 再試一次
@@ -707,6 +745,7 @@ update.retry:
   uk: Спробувати ще раз
   sk: Skúsiť znova
   cs: Zkusit znovu
+  tr: Yeniden dene
 update.failed_short:
   en: Couldn't check
   zh-TW: 無法檢查
@@ -725,6 +764,7 @@ update.failed_short:
   uk: Не вдалося перевірити
   sk: Kontrola sa nepodarila
   cs: Kontrola se nezdařila
+  tr: Denetlenemedi
 update.managed:
   en: "Updates come through %{manager}. Run `%{command}` to update."
   zh-TW: "更新由 %{manager} 管理，請執行「%{command}」更新。"
@@ -743,6 +783,7 @@ update.managed:
   uk: Оновлення надходять через %{manager}. Щоб оновити, виконайте `%{command}`.
   sk: Aktualizácie prichádzajú cez %{manager}. Aktualizujte príkazom `%{command}`.
   cs: Aktualizace zajišťuje %{manager}. Aktualizujte příkazem `%{command}`.
+  tr: Güncelleştirmeler %{manager} üzerinden gelir. Güncellemek için `%{command}` komutunu çalıştırın.
 update.repository:
   en: "%{manager} sees new versions of Arke once Arke's package repository is added."
   zh-TW: "加入 Arke 的套件庫後，%{manager} 才會收到 Arke 的新版本。"
@@ -761,6 +802,7 @@ update.repository:
   uk: "%{manager} побачить нові версії Arke, щойно буде додано репозиторій пакетів Arke."
   sk: "%{manager} uvidí nové verzie Arke po pridaní balíčkového repozitára Arke."
   cs: "%{manager} uvidí nové verze Arke, až bude přidáno úložiště balíčků Arke."
+  tr: "Arke'nin paket deposu eklendikten sonra %{manager} yeni Arke sürümlerini görür."
 update.repository_how:
   en: "How to add it"
   zh-TW: "如何加入"
@@ -779,6 +821,7 @@ update.repository_how:
   uk: Як додати
   sk: Ako ho pridať
   cs: Jak ho přidat
+  tr: Nasıl eklenir
 update.no_source:
   en: "This build has no update source"
   zh-TW: "這個版本沒有設定更新來源"
@@ -797,6 +840,7 @@ update.no_source:
   uk: Для цієї збірки не вказано джерело оновлень
   sk: Táto zostava nemá zdroj aktualizácií
   cs: Toto sestavení nemá zdroj aktualizací
+  tr: Bu derlemenin güncelleme kaynağı yok
 update.bad_hash:
   en: the download doesn't match its checksum
   zh-TW: "下載的檔案與檢查碼不符"
@@ -815,6 +859,7 @@ update.bad_hash:
   uk: завантажений файл не збігається з контрольною сумою
   sk: stiahnutý súbor nezodpovedá kontrolnému súčtu
   cs: stažený soubor neodpovídá kontrolnímu součtu
+  tr: indirilen dosya sağlama toplamıyla eşleşmiyor
 update.bad_signature:
   en: the download isn't signed by Arke, so it wasn't installed
   zh-TW: "下載的檔案沒有 Arke 的簽章，所以沒有安裝"
@@ -833,6 +878,7 @@ update.bad_signature:
   uk: завантажений файл не підписано Arke, тому його не встановлено
   sk: stiahnutý súbor nie je podpísaný Arke, preto sa nenainštaloval
   cs: stažený soubor není podepsán Arke, proto nebyl nainstalován
+  tr: indirilen dosya Arke tarafından imzalanmamış, bu yüzden yüklenmedi
 update.route:
   en: Download route
   zh-TW: "下載線路"
@@ -851,6 +897,7 @@ update.route:
   uk: Маршрут завантаження
   sk: Trasa sťahovania
   cs: Trasa stahování
+  tr: İndirme yolu
 update.route_desc:
   en: Only for updates. Empty uses GitHub directly
   zh-TW: "只用在更新。留空就直接連 GitHub"
@@ -869,6 +916,7 @@ update.route_desc:
   uk: Лише для оновлень. Якщо порожньо, використовується прямий доступ до GitHub
   sk: Iba pre aktualizácie. Prázdne pole znamená priame pripojenie ku GitHubu
   cs: Pouze pro aktualizace. Prázdné pole znamená přímé připojení ke GitHubu
+  tr: Yalnızca güncellemeler için. Boşsa doğrudan GitHub kullanılır
 update.route_placeholder:
   en: "https://mirror/ or host:port"
   zh-TW: "https://鏡像/ 或 主機:埠"
@@ -887,6 +935,7 @@ update.route_placeholder:
   uk: https://дзеркало/ або хост:порт
   sk: https://mirror/ alebo host:port
   cs: https://mirror/ nebo host:port
+  tr: https://mirror/ veya host:port
 update.route_not_https:
   en: "Use an https:// address, or a proxy as host:port"
   zh-TW: "請用 https:// 開頭的網址，或「主機:埠」格式的代理"
@@ -905,6 +954,7 @@ update.route_not_https:
   uk: Використайте адресу https:// або проксі у форматі хост:порт
   sk: Použite adresu https:// alebo proxy vo formáte host:port
   cs: Použijte adresu https:// nebo proxy ve tvaru host:port
+  tr: Bir https:// adresi ya da host:port biçiminde bir ara sunucu kullanın
 update.route_socks:
   en: SOCKS isn't supported. Use the proxy's HTTP or mixed port
   zh-TW: "不支援 SOCKS，請改用代理程式的 HTTP 或混合埠"
@@ -923,6 +973,7 @@ update.route_socks:
   uk: SOCKS не підтримується. Використайте HTTP- або змішаний порт проксі
   sk: SOCKS nie je podporovaný. Použite port HTTP alebo zmiešaný port proxy
   cs: SOCKS není podporován. Použijte port HTTP nebo smíšený port proxy
+  tr: SOCKS desteklenmiyor. Ara sunucunun HTTP veya karma bağlantı noktasını kullanın
 update.route_bad:
   en: "Not an https:// address or a host:port"
   zh-TW: "不是 https:// 網址，也不是「主機:埠」"
@@ -941,6 +992,7 @@ update.route_bad:
   uk: Це не адреса https:// і не хост:порт
   sk: Nie je to adresa https:// ani host:port
   cs: Není to adresa https:// ani host:port
+  tr: https:// adresi veya host:port değil
 update.route_used:
   en: "Last update request went through %{host}"
   zh-TW: "上次更新連線經由 %{host}"
@@ -959,6 +1011,7 @@ update.route_used:
   uk: Останній запит оновлення пройшов через %{host}
   sk: Posledná žiadosť o aktualizáciu prešla cez %{host}
   cs: Poslední požadavek na aktualizaci prošel přes %{host}
+  tr: Son güncelleme isteği %{host} üzerinden gitti
 update.route_fell_back:
   en: "%{host} didn't work (%{error}), so GitHub was used directly"
   zh-TW: "%{host} 連不上（%{error}），已改直接連 GitHub"
@@ -977,6 +1030,7 @@ update.route_fell_back:
   uk: "%{host} не спрацював (%{error}), тож використано прямий доступ до GitHub"
   sk: "%{host} nefungoval (%{error}), preto sa použilo priame pripojenie ku GitHubu"
   cs: "%{host} nefungoval (%{error}), proto bylo použito přímé připojení ke GitHubu"
+  tr: "%{host} çalışmadı (%{error}), bu yüzden doğrudan GitHub kullanıldı"
 update.cannot_replace:
   en: "couldn't replace arke.exe (%{error}); download it from the release page instead"
   zh-TW: "無法取代 arke.exe（%{error}）；請從發行頁面手動下載"
@@ -995,6 +1049,7 @@ update.cannot_replace:
   uk: не вдалося замінити arke.exe (%{error}); натомість завантажте його зі сторінки випуску
   sk: nepodarilo sa nahradiť arke.exe (%{error}); stiahnite ho radšej zo stránky vydania
   cs: nelze nahradit arke.exe (%{error}); stáhněte jej místo toho ze stránky vydání
+  tr: arke.exe değiştirilemedi (%{error}); bunun yerine sürüm sayfasından indirin
 update.badge:
   en: Update
   zh-TW: 有更新
@@ -1013,6 +1068,7 @@ update.badge:
   uk: Оновити
   sk: Aktualizovať
   cs: Aktualizace
+  tr: Güncelle
 update.notice_body:
   en: "Nothing changes until you choose to update; the new version starts when Arke restarts"
   zh-TW: "按下更新之前不會有任何變動；Arke 重新啟動後才會換成新版本"
@@ -1031,6 +1087,7 @@ update.notice_body:
   uk: Нічого не зміниться, доки ви не вирішите оновитися; нова версія запуститься після перезапуску Arke
   sk: Nič sa nezmení, kým sa nerozhodnete aktualizovať; nová verzia sa spustí po reštarte Arke
   cs: Nic se nezmění, dokud se nerozhodnete aktualizovat; nová verze se spustí po restartu Arke
+  tr: Siz güncellemeyi seçene kadar hiçbir şey değişmez; yeni sürüm Arke yeniden başlatılınca açılır
 whats_new.title:
   en: "What's new"
   zh-TW: "新功能"
@@ -1049,6 +1106,7 @@ whats_new.title:
   uk: Що нового
   sk: Čo je nové
   cs: Co je nového
+  tr: Yenilikler
 whats_new.in_version:
   en: "What's new in Arke %{version}"
   zh-TW: "Arke %{version} 的新功能"
@@ -1067,6 +1125,7 @@ whats_new.in_version:
   uk: "Що нового в Arke %{version}"
   sk: "Čo je nové v Arke %{version}"
   cs: "Co je nového v Arke %{version}"
+  tr: Arke %{version} yenilikleri
 whats_new.try:
   en: "Try it"
   zh-TW: "試試看"
@@ -1085,6 +1144,7 @@ whats_new.try:
   uk: "Спробувати"
   sk: "Vyskúšať"
   cs: "Vyzkoušet"
+  tr: Deneyin
 whats_new.rest:
   en: "Everything else"
   zh-TW: "其他更新"
@@ -1103,6 +1163,7 @@ whats_new.rest:
   uk: "Усе інше"
   sk: "Všetko ostatné"
   cs: "Vše ostatní"
+  tr: Diğer her şey
 whats_new.next:
   en: "Next"
   zh-TW: "下一個"
@@ -1121,6 +1182,7 @@ whats_new.next:
   uk: "Далі"
   sk: "Ďalej"
   cs: "Další"
+  tr: İleri
 whats_new.link:
   en: "What's new in this version"
   zh-TW: "這版新功能"
@@ -1139,6 +1201,7 @@ whats_new.link:
   uk: Що нового в цій версії
   sk: Čo je nové v tejto verzii
   cs: Co je nového v této verzi
+  tr: Bu sürümdeki yenilikler
 whats_new.auto:
   en: "Show what's new after updating"
   zh-TW: "更新後顯示新功能"
@@ -1157,6 +1220,7 @@ whats_new.auto:
   uk: Показувати, що нового, після оновлення
   sk: Zobraziť novinky po aktualizácii
   cs: Po aktualizaci zobrazit novinky
+  tr: Güncellemeden sonra yenilikleri göster
 whats_new.auto_desc:
   en: "After an update, opens a tab once if the new version has highlights; other updates only show a notice"
   zh-TW: "更新後若新版本有亮點，第一次啟動時開一個分頁（只開一次）；其他更新只顯示通知"
@@ -1175,6 +1239,7 @@ whats_new.auto_desc:
   uk: Після оновлення один раз відкриває вкладку, якщо в новій версії є помітні зміни; інші оновлення показують лише сповіщення
   sk: Po aktualizácii raz otvorí kartu, ak nová verzia obsahuje hlavné novinky; ostatné aktualizácie zobrazia iba oznámenie
   cs: Po aktualizaci jednou otevře kartu, pokud nová verze obsahuje hlavní novinky; jiné aktualizace zobrazí jen oznámení
+  tr: Güncellemeden sonra, yeni sürümde öne çıkanlar varsa bir kez sekme açar; diğer güncellemeler yalnızca bildirim gösterir
 whats_new.updated:
   en: "Arke is now %{version}"
   zh-TW: "Arke 已更新到 %{version}"
@@ -1193,6 +1258,7 @@ whats_new.updated:
   uk: Тепер Arke версії %{version}
   sk: Arke má teraz verziu %{version}
   cs: Arke je nyní ve verzi %{version}
+  tr: Arke artık %{version}
 whats_new.since:
   en: "What changed since %{version}"
   zh-TW: "自 %{version} 以來的改動"
@@ -1211,6 +1277,7 @@ whats_new.since:
   uk: Зміни з версії %{version}
   sk: Čo sa zmenilo od verzie %{version}
   cs: Co se změnilo od verze %{version}
+  tr: "%{version} sürümünden bu yana değişenler"
 whats_new.not_installed:
   en: "Not installed yet. The notes come from the release page, in English"
   zh-TW: "還沒安裝。說明來自發行頁面（英文）"
@@ -1229,6 +1296,7 @@ whats_new.not_installed:
   uk: Ще не встановлено. Примітки взято зі сторінки випуску, англійською мовою
   sk: Zatiaľ nenainštalované. Poznámky pochádzajú zo stránky vydania, v angličtine
   cs: Zatím nenainstalováno. Poznámky pocházejí ze stránky vydání, v angličtině
+  tr: Henüz yüklenmedi. Notlar sürüm sayfasından alınır, İngilizcedir
 whats_new.not_installed_tag:
   en: "Available"
   zh-TW: "可以更新"
@@ -1247,6 +1315,7 @@ whats_new.not_installed_tag:
   uk: Доступно
   sk: Dostupné
   cs: K dispozici
+  tr: Kullanılabilir
 whats_new.testing:
   en: "In testing"
   zh-TW: "測試中"
@@ -1265,6 +1334,7 @@ whats_new.testing:
   uk: Тестується
   sk: Testuje sa
   cs: Testuje se
+  tr: Test aşamasında
 whats_new.no_notes:
   en: "No notes for this version"
   zh-TW: "這個版本沒有說明"
@@ -1283,6 +1353,7 @@ whats_new.no_notes:
   uk: Для цієї версії немає приміток
   sk: Pre túto verziu nie sú poznámky
   cs: Pro tuto verzi nejsou žádné poznámky
+  tr: Bu sürüm için not yok
 whats_new.reopen:
   en: "You can open this page again from Settings › About and updates"
   zh-TW: "之後可以從「設定 › 關於與更新」再打開這頁"
@@ -1301,6 +1372,7 @@ whats_new.reopen:
   uk: Цю сторінку можна відкрити знову в розділі Налаштування › Про програму й оновлення
   sk: Túto stránku môžete znova otvoriť v časti Nastavenia › Informácie a aktualizácie
   cs: Tuto stránku můžete znovu otevřít v části Nastavení › O aplikaci a aktualizace
+  tr: Bu sayfayı Ayarlar › Hakkında ve güncelleştirmeler bölümünden yeniden açabilirsiniz
 whats_new.changelog:
   en: "Full changelog"
   zh-TW: "完整更新紀錄"
@@ -1319,6 +1391,7 @@ whats_new.changelog:
   uk: Повний журнал змін
   sk: Úplný zoznam zmien
   cs: Úplný seznam změn
+  tr: Tüm değişiklik günlüğü
 whats_new.star:
   en: "If Arke is useful to you, a ⭐ on GitHub helps other people find it."
   zh-TW: "覺得 Arke 好用的話，到 GitHub 點個 ⭐，能讓更多人找到它。"
@@ -1337,6 +1410,7 @@ whats_new.star:
   uk: Якщо Arke вам корисний, ⭐ на GitHub допоможе іншим його знайти.
   sk: Ak je Arke pre vás užitočný, ⭐ na GitHube pomôže ďalším ľuďom ho nájsť.
   cs: Pokud je Arke užitečný, ⭐ na GitHubu pomůže ostatním ho najít.
+  tr: "Arke işinize yarıyorsa GitHub'da vereceğiniz bir ⭐ başkalarının onu bulmasına yardımcı olur."
 whats_new.highlights:
   en: Highlights of this version
   zh-TW: 這版重點
@@ -1355,6 +1429,7 @@ whats_new.highlights:
   uk: Головне в цій версії
   sk: To hlavné v tejto verzii
   cs: To hlavní v této verzi
+  tr: Bu sürümün öne çıkanları
 whats_new.watch_again:
   en: See the introduction again
   zh-TW: 再看一次介紹
@@ -1373,6 +1448,7 @@ whats_new.watch_again:
   uk: Переглянути огляд ще раз
   sk: Pozrieť si predstavenie znova
   cs: Podívat se na představení znovu
+  tr: Tanıtımı yeniden izle
 whats_new.others:
   en: "Other new features and fixes"
   zh-TW: "其他新功能與修正"
@@ -1391,6 +1467,7 @@ whats_new.others:
   uk: Інші нові функції та виправлення
   sk: Ďalšie nové funkcie a opravy
   cs: Další novinky a opravy
+  tr: Diğer yeni özellikler ve düzeltmeler
 whats_new.group_count:
   en: "%{heading} %{count}"
   zh-TW: "%{heading} %{count}"
@@ -1409,6 +1486,7 @@ whats_new.group_count:
   uk: "%{heading}: %{count}"
   sk: "%{heading}: %{count}"
   cs: "%{heading}: %{count}"
+  tr: "%{heading} %{count}"
 whats_new.notice_title:
   en: "Updated to %{version}"
   zh-TW: "已更新到 %{version}"
@@ -1427,6 +1505,7 @@ whats_new.notice_title:
   uk: Оновлено до %{version}
   sk: Aktualizované na %{version}
   cs: Aktualizováno na %{version}
+  tr: "%{version} sürümüne güncellendi"
 whats_new.notice_open:
   en: "See what changed"
   zh-TW: "看改了什麼"
@@ -1445,6 +1524,7 @@ whats_new.notice_open:
   uk: Переглянути зміни
   sk: Pozrieť, čo sa zmenilo
   cs: Zobrazit změny
+  tr: Neler değişti, bakın
 
 onboarding.welcome:
   en: "Welcome to Arke"
@@ -1464,6 +1544,7 @@ onboarding.welcome:
   uk: Вітаємо в Arke
   sk: Vitajte v Arke
   cs: Vítejte v Arke
+  tr: "Arke'ye hoş geldiniz"
 
 
 onboarding.from_explorer:
@@ -1484,6 +1565,7 @@ onboarding.from_explorer:
   uk: Провідник Windows
   sk: Prieskumník Windows
   cs: Průzkumník souborů ve Windows
+  tr: Windows Dosya Gezgini
 
 
 
@@ -1505,6 +1587,7 @@ onboarding.on:
   uk: Увімкнено
   sk: Zapnuté
   cs: Zapnuto
+  tr: Açık
 onboarding.off:
   en: "Off"
   zh-TW: "關閉"
@@ -1523,6 +1606,7 @@ onboarding.off:
   uk: Вимкнено
   sk: Vypnuté
   cs: Vypnuto
+  tr: Kapalı
 onboarding.look_title:
   en: "Pick a look you like"
   zh-TW: "選個喜歡的樣子"
@@ -1541,6 +1625,7 @@ onboarding.look_title:
   uk: "Виберіть вигляд до смаку"
   sk: "Vyberte si vzhľad"
   cs: "Vyberte si vzhled"
+  tr: Beğendiğiniz bir görünüm seçin
 onboarding.look_desc:
   en: "It applies right away, to this page too."
   zh-TW: "選了馬上套用，整頁也會跟著換。"
@@ -1559,6 +1644,7 @@ onboarding.look_desc:
   uk: "Застосовується одразу, зокрема й до цієї сторінки."
   sk: "Použije sa hneď, aj na tejto stránke."
   cs: "Použije se hned, i na této stránce."
+  tr: Hemen uygulanır, bu sayfaya da.
 onboarding.connect_title:
   en: "Open folders in Arke?"
   zh-TW: "要用 Arke 開啟資料夾嗎？"
@@ -1577,6 +1663,7 @@ onboarding.connect_title:
   uk: Відкривати папки в Arke?
   sk: Otvárať priečinky v Arke?
   cs: Otevírat složky v Arke?
+  tr: "Klasörler Arke'de açılsın mı?"
 
 onboarding.takeover_off:
   en: "Keep File Explorer"
@@ -1596,6 +1683,7 @@ onboarding.takeover_off:
   uk: Залишити Провідник
   sk: Ponechať Prieskumník
   cs: Ponechat Průzkumník souborů
+  tr: Dosya Gezgini kalsın
 # The same choice on Linux, where the desktop's own file manager (GNOME Files, Dolphin...) opens
 # folders until Arke does.
 onboarding.takeover_off_linux:
@@ -1616,6 +1704,7 @@ onboarding.takeover_off_linux:
   uk: Залишити поточний файловий менеджер
   sk: Ponechať súčasného správcu súborov
   cs: Ponechat stávající správce souborů
+  tr: Geçerli dosya yöneticisi kalsın
 onboarding.takeover_off_desc:
   en: "Arke opens only when you start it"
   zh-TW: "只有自己啟動時才開 Arke"
@@ -1634,6 +1723,7 @@ onboarding.takeover_off_desc:
   uk: Arke відкривається, лише коли ви його запустите
   sk: Arke sa otvorí iba po jeho spustení
   cs: Arke se otevře, pouze když ho spustíte
+  tr: Arke yalnızca siz başlatınca açılır
 onboarding.takeover_folders_desc:
   en: "Folders from other apps open in Arke"
   zh-TW: "其他程式打開的資料夾改由 Arke 開啟"
@@ -1652,6 +1742,7 @@ onboarding.takeover_folders_desc:
   uk: Папки з інших застосунків відкриваються в Arke
   sk: Priečinky z iných aplikácií sa otvoria v Arke
   cs: Složky z jiných aplikací se otevřou v Arke
+  tr: "Diğer uygulamalardan açılan klasörler Arke'de açılır"
 onboarding.takeover_all:
   en: "Also Win+E"
   zh-TW: "連 Win+E 也是"
@@ -1670,6 +1761,7 @@ onboarding.takeover_all:
   uk: Також Win+E
   sk: Aj Win+E
   cs: Také Win+E
+  tr: Win+E de
 onboarding.takeover_all_desc:
   en: "Win+E and the File Explorer icon open Arke too"
   zh-TW: "Win+E 和工作列的檔案總管也開 Arke"
@@ -1688,6 +1780,7 @@ onboarding.takeover_all_desc:
   uk: Win+E і значок Провідника теж відкривають Arke
   sk: Win+E a ikona Prieskumníka otvoria tiež Arke
   cs: Win+E a ikona Průzkumníku souborů otevřou také Arke
+  tr: "Win+E ve Dosya Gezgini simgesi de Arke'yi açar"
 
 
 onboarding.background_needed:
@@ -1708,6 +1801,7 @@ onboarding.background_needed:
   uk: Потрібно для відкриття папок в Arke
   sk: Potrebné na otváranie priečinkov v Arke
   cs: Potřebné pro otevírání složek v Arke
+  tr: "Klasörleri Arke'de açmak için gerekli"
 
 
 
@@ -1735,6 +1829,7 @@ onboarding.whats_new_title:
   uk: "Нове: вітальна сторінка"
   sk: "Novinka: uvítacia stránka"
   cs: "Novinka: uvítací stránka"
+  tr: "Yeni: hoş geldiniz sayfası"
 onboarding.whats_new_body:
   en: "Tell Arke which file manager you used before, pick a look and where the tabs go, and choose whether Arke opens your folders."
   zh-TW: "告訴 Arke 你之前用的檔案管理工具、選擇外觀與分頁位置，並決定是否用 Arke 開啟資料夾。"
@@ -1753,6 +1848,7 @@ onboarding.whats_new_body:
   uk: Скажіть Arke, яким файловим менеджером ви користувалися, виберіть вигляд і розташування вкладок та вирішіть, чи відкриватиме Arke ваші папки.
   sk: Povedzte Arke, aký správca súborov ste používali predtým, vyberte vzhľad a umiestnenie kariet a rozhodnite, či má Arke otvárať vaše priečinky.
   cs: Řekněte Arke, jaký správce souborů jste dříve používali, vyberte vzhled a umístění karet a rozhodněte, zda má Arke otevírat vaše složky.
+  tr: "Daha önce hangi dosya yöneticisini kullandığınızı Arke'ye söyleyin, görünümü ve sekmelerin yerini seçin, klasörlerinizi Arke'nin açıp açmayacağına karar verin."
 onboarding.whats_new_open:
   en: "Open the welcome page"
   zh-TW: "開啟歡迎頁"
@@ -1771,6 +1867,7 @@ onboarding.whats_new_open:
   uk: Відкрити вітальну сторінку
   sk: Otvoriť uvítaciu stránku
   cs: Otevřít uvítací stránku
+  tr: Hoş geldiniz sayfasını aç
 onboarding.settings_title:
   en: "Welcome page"
   zh-TW: "歡迎頁"
@@ -1789,6 +1886,7 @@ onboarding.settings_title:
   uk: Вітальна сторінка
   sk: Uvítacia stránka
   cs: Uvítací stránka
+  tr: Hoş geldiniz sayfası
 onboarding.settings_desc:
   en: "Where you're coming from, the look, and how Arke opens folders"
   zh-TW: "之前用的工具、外觀，以及 Arke 如何開啟資料夾"
@@ -1807,6 +1905,7 @@ onboarding.settings_desc:
   uk: Звідки ви прийшли, вигляд і спосіб відкриття папок в Arke
   sk: Odkiaľ prichádzate, vzhľad a spôsob, akým Arke otvára priečinky
   cs: Odkud přicházíte, vzhled a způsob, jakým Arke otevírá složky
+  tr: "Nereden geldiğiniz, görünüm ve Arke'nin klasörleri nasıl açacağı"
 onboarding.settings_open:
   en: "Reopen"
   zh-TW: "重新開啟"
@@ -1825,6 +1924,7 @@ onboarding.settings_open:
   uk: Відкрити знову
   sk: Otvoriť znova
   cs: Otevřít znovu
+  tr: Yeniden aç
 # ─── Welcome page (first run's first tab; `onboarding.*` above are its sections)
 welcome.lead:
   en: "Pick the way you like to work; the picture follows."
@@ -1844,6 +1944,7 @@ welcome.lead:
   uk: "Виберіть звичний спосіб роботи, і зразок одразу його покаже."
   sk: "Vyberte si spôsob práce, ukážka sa mu prispôsobí."
   cs: "Vyberte si způsob práce, ukázka se mu přizpůsobí."
+  tr: Çalışmak istediğiniz biçimi seçin; resim ona göre değişir.
 welcome.start:
   en: "Get started"
   zh-TW: "開始使用"
@@ -1862,6 +1963,7 @@ welcome.start:
   uk: Почати
   sk: Začať
   cs: Začít
+  tr: Başlayın
 welcome.step_habits:
   en: "Habits"
   zh-TW: "習慣"
@@ -1880,6 +1982,7 @@ welcome.step_habits:
   uk: "Звички"
   sk: "Zvyky"
   cs: "Zvyky"
+  tr: Alışkanlıklar
 welcome.step_know:
   en: "Get to know Arke"
   zh-TW: "認識 Arke"
@@ -1898,6 +2001,7 @@ welcome.step_know:
   uk: "Знайомство з Arke"
   sk: "Spoznajte Arke"
   cs: "Poznejte Arke"
+  tr: "Arke'yi tanıyın"
 welcome.next:
   en: "Next"
   zh-TW: "下一步"
@@ -1916,6 +2020,7 @@ welcome.next:
   uk: "Далі"
   sk: "Ďalej"
   cs: "Další"
+  tr: İleri
 welcome.back:
   en: "Back"
   zh-TW: "上一步"
@@ -1934,6 +2039,7 @@ welcome.back:
   uk: "Назад"
   sk: "Späť"
   cs: "Zpět"
+  tr: Geri
 welcome.skip:
   en: "Start right away"
   zh-TW: "直接開始使用"
@@ -1952,6 +2058,7 @@ welcome.skip:
   uk: "Почати одразу"
   sk: "Začať hneď"
   cs: "Začít hned"
+  tr: Hemen başla
 welcome.source_arke_desc:
   en: "Tabs in the sidebar, dates like “Today” and “Yesterday”"
   zh-TW: "分頁在側邊欄，日期寫「今天」「昨天」"
@@ -1970,6 +2077,7 @@ welcome.source_arke_desc:
   uk: "Вкладки на бічній панелі, дати як «Сьогодні» і «Учора»"
   sk: "Karty v bočnom paneli, dátumy ako „Dnes“ a „Včera“"
   cs: "Karty v bočním panelu, data jako „Dnes“ a „Včera“"
+  tr: Kenar çubuğunda sekmeler, “Bugün” ve “Dün” gibi tarihler
 welcome.source_explorer_desc:
   en: "Tabs on top, dates in full"
   zh-TW: "分頁在上方，日期寫完整"
@@ -1988,6 +2096,7 @@ welcome.source_explorer_desc:
   uk: "Вкладки вгорі, дати повністю"
   sk: "Karty hore, úplné dátumy"
   cs: "Karty nahoře, úplná data"
+  tr: Sekmeler üstte, tarihler tam
 welcome.source_commander_desc:
   en: "Columns for the extension and the attributes, and dragging copies"
   zh-TW: "副檔名、屬性各自一欄，拖曳預設是複製"
@@ -2006,6 +2115,7 @@ welcome.source_commander_desc:
   uk: "Окремі стовпці для розширення й атрибутів, перетягування копіює"
   sk: "Samostatné stĺpce pre príponu a atribúty, ťahanie kopíruje"
   cs: "Samostatné sloupce pro příponu a atributy, přetažení kopíruje"
+  tr: Uzantı ve öznitelikler için sütunlar; sürükleme kopyalar
 welcome.source_opus_desc:
   en: "Tabs on top, folders always first"
   zh-TW: "分頁在上方，資料夾永遠排最前面"
@@ -2024,6 +2134,7 @@ welcome.source_opus_desc:
   uk: "Вкладки вгорі, папки завжди перші"
   sk: "Karty hore, priečinky vždy prvé"
   cs: "Karty nahoře, složky vždy první"
+  tr: Sekmeler üstte, klasörler her zaman önce
 welcome.source_finder_desc:
   en: "Large icons, folders mixed with files"
   zh-TW: "大圖示，資料夾和檔案混著排"
@@ -2042,6 +2153,7 @@ welcome.source_finder_desc:
   uk: "Великі піктограми, папки впереміш із файлами"
   sk: "Veľké ikony, priečinky medzi súbormi"
   cs: "Velké ikony, složky mezi soubory"
+  tr: Büyük simgeler, klasörler dosyalarla karışık
 welcome.source_now:
   en: "Keep my settings"
   zh-TW: "維持現在的設定"
@@ -2060,6 +2172,7 @@ welcome.source_now:
   uk: "Залишити мої налаштування"
   sk: "Ponechať moje nastavenia"
   cs: "Ponechat moje nastavení"
+  tr: Ayarlarım kalsın
 welcome.connect_lead:
   en: "You can change it later in Settings; turning it off puts everything back."
   zh-TW: "之後能在設定裡改，關掉就恢復原狀。"
@@ -2078,6 +2191,7 @@ welcome.connect_lead:
   uk: "Це можна змінити пізніше в налаштуваннях; після вимкнення все стане як було."
   sk: "Neskôr to môžete zmeniť v Nastaveniach; po vypnutí sa všetko vráti do pôvodného stavu."
   cs: "Později to můžete změnit v Nastavení; po vypnutí se vše vrátí do původního stavu."
+  tr: "Daha sonra Ayarlar'dan değiştirebilirsiniz; kapatınca her şey eski haline döner."
 welcome.know_lead:
   en: "The things you'll use most. This page can be opened again any time."
   zh-TW: "先看幾樣最常用的，這一頁之後隨時能再打開。"
@@ -2096,6 +2210,7 @@ welcome.know_lead:
   uk: "Те, що знадобиться найчастіше. Цю сторінку можна відкрити знову будь-коли."
   sk: "To, čo využijete najčastejšie. Túto stránku môžete kedykoľvek znova otvoriť."
   cs: "To, co využijete nejčastěji. Tuto stránku můžete kdykoli znovu otevřít."
+  tr: En çok kullanacağınız özellikler. Bu sayfa istediğiniz zaman yeniden açılabilir.
 welcome.background_faster:
   en: "Opens faster next time"
   zh-TW: "下次打開更快"
@@ -2114,6 +2229,7 @@ welcome.background_faster:
   uk: "Наступного разу відкриється швидше"
   sk: "Nabudúce sa otvorí rýchlejšie"
   cs: "Příště se otevře rychleji"
+  tr: Bir dahaki sefere daha hızlı açılır
 welcome.demo_explorer:
   en: "File Explorer"
   zh-TW: "檔案總管"
@@ -2132,6 +2248,7 @@ welcome.demo_explorer:
   uk: "Провідник"
   sk: "Prieskumník"
   cs: "Průzkumník souborů"
+  tr: Dosya Gezgini
 welcome.demo_browser:
   en: "Browser"
   zh-TW: "瀏覽器"
@@ -2150,6 +2267,7 @@ welcome.demo_browser:
   uk: "Браузер"
   sk: "Prehliadač"
   cs: "Prohlížeč"
+  tr: Tarayıcı
 welcome.demo_downloaded:
   en: "Download complete"
   zh-TW: "下載完成"
@@ -2168,6 +2286,7 @@ welcome.demo_downloaded:
   uk: "Завантаження завершено"
   sk: "Sťahovanie dokončené"
   cs: "Stahování dokončeno"
+  tr: İndirme tamamlandı
 welcome.demo_show:
   en: "Show in folder"
   zh-TW: "在資料夾中顯示"
@@ -2186,6 +2305,7 @@ welcome.demo_show:
   uk: "Показати в папці"
   sk: "Zobraziť v priečinku"
   cs: "Zobrazit ve složce"
+  tr: Klasörde göster
 welcome.know_search:
   en: "Search the whole computer"
   zh-TW: "搜尋整台電腦"
@@ -2204,6 +2324,7 @@ welcome.know_search:
   uk: "Пошук на всьому комп’ютері"
   sk: "Hľadanie v celom počítači"
   cs: "Hledání v celém počítači"
+  tr: Tüm bilgisayarda arayın
 welcome.know_search_text:
   en: "Press %{keys} and type a few letters. No need to know which folder it's in."
   zh-TW: "按 %{keys} 打幾個字，不用先找到它在哪個資料夾。"
@@ -2222,6 +2343,7 @@ welcome.know_search_text:
   uk: "Натисніть %{keys} і введіть кілька літер. Не потрібно знати, у якій папці файл."
   sk: "Stlačte %{keys} a napíšte pár písmen. Nemusíte vedieť, v ktorom priečinku to je."
   cs: "Stiskněte %{keys} a napište pár písmen. Nemusíte vědět, ve které složce to je."
+  tr: "%{keys} tuşlarına basıp birkaç harf yazın. Hangi klasörde olduğunu bilmeniz gerekmez."
 welcome.know_split:
   en: "Two folders side by side"
   zh-TW: "兩個資料夾並排"
@@ -2240,6 +2362,7 @@ welcome.know_split:
   uk: "Дві папки поруч"
   sk: "Dva priečinky vedľa seba"
   cs: "Dvě složky vedle sebe"
+  tr: İki klasör yan yana
 welcome.know_split_text:
   en: "Drag a tab to the right half to compare folders, and drag files straight across."
   zh-TW: "把分頁拖到右半邊，就能對照著看、直接拖過去。"
@@ -2258,6 +2381,7 @@ welcome.know_split_text:
   uk: "Перетягніть вкладку в праву половину, щоб порівнювати папки й перетягувати файли між ними."
   sk: "Potiahnite kartu do pravej polovice, porovnávajte a presúvajte súbory priamo medzi priečinkami."
   cs: "Přetáhněte kartu do pravé poloviny, porovnávejte a přesouvejte soubory přímo mezi složkami."
+  tr: Klasörleri karşılaştırmak için bir sekmeyi sağ yarıya sürükleyin; dosyaları doğrudan karşıya sürükleyin.
 welcome.know_tags_text:
   en: "Drag a tag from the lower right onto a file. It stays when the file is moved or renamed."
   zh-TW: "從右下角把標籤拖到檔案上，搬家或改名都還在。"
@@ -2276,6 +2400,7 @@ welcome.know_tags_text:
   uk: "Перетягніть мітку з правого нижнього кута на файл. Вона лишається після переміщення й перейменування."
   sk: "Potiahnite štítok z pravého dolného rohu na súbor. Zostane aj po presunutí či premenovaní."
   cs: "Přetáhněte štítek z pravého dolního rohu na soubor. Zůstane i po přesunutí či přejmenování."
+  tr: Sağ alttan bir etiketi dosyanın üzerine sürükleyin. Dosya taşınsa veya adı değişse de etiket kalır.
 welcome.know_workspaces_text:
   en: "A set of tabs kept as one icon. Click to switch to another set."
   zh-TW: "一組分頁存成一個圖示，點一下就換一組。"
@@ -2294,6 +2419,7 @@ welcome.know_workspaces_text:
   uk: "Набір вкладок під однією піктограмою. Клацання перемикає на інший набір."
   sk: "Skupina kariet pod jednou ikonou. Kliknutím prepnete na inú skupinu."
   cs: "Skupina karet pod jednou ikonou. Kliknutím přepnete na jinou skupinu."
+  tr: Tek simge olarak saklanan bir sekme kümesi. Başka bir kümeye geçmek için tıklayın.
 welcome.know_shelf_text:
   en: "Collect files from different folders, then drop them all where they belong."
   zh-TW: "從不同資料夾收集檔案，到了目的地一次放下。"
@@ -2312,6 +2438,7 @@ welcome.know_shelf_text:
   uk: "Зберіть файли з різних папок і покладіть їх усі разом у потрібне місце."
   sk: "Zozbierajte súbory z rôznych priečinkov a v cieli ich pustite naraz."
   cs: "Posbírejte soubory z různých složek a v cíli je pusťte najednou."
+  tr: Farklı klasörlerden dosya toplayın, sonra hepsini ait oldukları yere bırakın.
 welcome.know_menu:
   en: "Your own right-click menu"
   zh-TW: "自己的右鍵選單"
@@ -2330,6 +2457,7 @@ welcome.know_menu:
   uk: "Власне контекстне меню"
   sk: "Vlastná kontextová ponuka"
   cs: "Vlastní místní nabídka"
+  tr: Kendi sağ tık menünüz
 welcome.know_menu_text:
   en: "Add your own programs and scripts, and put everything in the order you like."
   zh-TW: "加上自己的程式或指令碼，順序也能自己排。"
@@ -2348,6 +2476,7 @@ welcome.know_menu_text:
   uk: "Додайте власні програми та сценарії й розташуйте все в зручному порядку."
   sk: "Pridajte vlastné programy a skripty a všetko si zoraďte podľa seba."
   cs: "Přidejte vlastní programy a skripty a vše si seřaďte podle sebe."
+  tr: Kendi programlarınızı ve betiklerinizi ekleyin, her şeyi istediğiniz sıraya koyun.
 
 
 welcome.sum_look:
@@ -2368,6 +2497,7 @@ welcome.sum_look:
   uk: Вигляд
   sk: Vzhľad
   cs: Vzhled
+  tr: Görünüm
 welcome.sum_connect:
   en: "Opening folders"
   zh-TW: "開啟資料夾"
@@ -2386,6 +2516,7 @@ welcome.sum_connect:
   uk: Відкриття папок
   sk: Otváranie priečinkov
   cs: Otevírání složek
+  tr: Klasörleri açma
 
 welcome.source_arke:
   en: "Arke's own way"
@@ -2405,6 +2536,7 @@ welcome.source_arke:
   uk: "Як задумано в Arke"
   sk: "Pôvodný štýl Arke"
   cs: "Původní styl Arke"
+  tr: Arke tarzı
 welcome.source_keep:
   en: "Arke's settings stay as they are."
   zh-TW: "Arke 的設定維持不變。"
@@ -2423,6 +2555,7 @@ welcome.source_keep:
   uk: Налаштування Arke лишаються без змін.
   sk: Nastavenia Arke zostanú nezmenené.
   cs: Nastavení Arke zůstanou beze změny.
+  tr: "Arke'nin ayarları olduğu gibi kalır."
 
 
 
@@ -2456,3 +2589,4 @@ welcome.tip:
   uk: Вітальну сторінку можна відкрити знову в розділі Налаштування › Про програму й оновлення.
   sk: Uvítaciu stránku môžete znova otvoriť v časti Nastavenia › Informácie a aktualizácie.
   cs: Uvítací stránku můžete znovu otevřít v části Nastavení › O aplikaci a aktualizace.
+  tr: Hoş geldiniz sayfasını Ayarlar › Hakkında ve güncelleştirmeler bölümünden yeniden açabilirsiniz.

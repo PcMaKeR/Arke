@@ -150,7 +150,8 @@ pub(crate) fn icon_file(
 ) -> Option<PathBuf> {
     // An absolute file replaces the folder.
     let file = dir.join(expand(spec_file).trim());
-    let with_folder = file.components().next() == dir.components().next();
+    let place = |path: &Path| Some(path.components().next()?.as_os_str().to_ascii_lowercase());
+    let with_folder = place(&file) == place(dir);
     (with_folder || is_local(&file)).then_some(file)
 }
 
@@ -492,7 +493,7 @@ mod tests {
             assert!(found(dir, "a.ico"), "{dir}");
             assert!(found(dir, r"C:\icons\a.ico"), "{dir}");
         }
-        assert!(found(r"\\nas\media\Art", r"\\nas\media\icons\a.ico"));
+        assert!(found(r"\\nas\media\Art", r"\\NAS\Media\icons\a.ico"));
     }
 
     /// The icons Windows gives its own folders (a resource id in a library of its own) are told

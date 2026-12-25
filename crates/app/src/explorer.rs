@@ -552,11 +552,11 @@ pub(crate) enum AppEvent {
         path: PathBuf,
         folder: Option<PathBuf>,
     },
-    /// Where the folder shortcut just opened leads; `token` is the pane's `retry_token` when it was
-    /// looked up. `from` is the folder shortcut itself.
+    /// Where the folder shortcut just opened leads, `None` when that is no path; `token` is the
+    /// pane's `retry_token` when it was looked up. `from` is the folder shortcut itself.
     ShortcutTarget {
         from: PathBuf,
-        target: PathBuf,
+        target: Option<PathBuf>,
         token: u64,
     },
     /// Go to the item's folder and select it ("Open file location" on a shortcut).
@@ -1345,7 +1345,8 @@ pub(crate) struct Explorer {
     retry_token: u64,
     /// Folders this pane reached through a folder shortcut. They are listed as they are, even when
     /// they look like a folder shortcut themselves: a share whose root holds a `desktop.ini` and
-    /// `target.lnk` pointing back at it was opened over and over (#1007).
+    /// `target.lnk` pointing back at it was opened over and over (#1007). Also the folder
+    /// shortcuts that led to no folder.
     shortcut_targets: Vec<PathBuf>,
     /// The folder shortcuts this pane went through and where they led (shortcut, target), so a
     /// folder asked for by the shortcut again finds the tab showing its target.

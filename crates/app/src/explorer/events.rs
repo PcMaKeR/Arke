@@ -19,7 +19,7 @@ use gpui::{Context, ScrollStrategy};
 
 use super::{
     AppEvent, DeltaMerge, ErrorAction, Explorer, ExplorerEvent, FailedNav, PendingNav, StartClock,
-    cloud, short_path, spawn_thread,
+    cloud, same_folder, short_path, spawn_thread,
 };
 use crate::shell::{Place, PlaceKind};
 
@@ -163,12 +163,7 @@ impl Explorer {
             } => {
                 // Not when another folder was opened while a slow server answered.
                 if self.retry_token == token {
-                    if !self.shortcut_targets.contains(&target) {
-                        self.shortcut_targets.push(target.clone());
-                    }
-                    self.shortcut_origins.retain(|(f, _)| *f != from);
-                    self.shortcut_origins.push((from, target.clone()));
-                    self.navigate(target, NavKind::New, cx);
+                    self.follow_folder_shortcut(from, target, cx);
                 }
             }
             AppEvent::RevealPath(path) => match arke_core::path::folder_and_name(&path) {
@@ -376,6 +371,13 @@ impl Explorer {
             IoEvent::Delta { generation, delta } if generation == current => {
                 self.folder_contents_changed(cx);
                 self.apply_folder_delta(generation, delta, cx);
+            }
+            // A folder shortcut is followed to a folder only: what else it names isn't opened.
+            IoEvent::IsFile { generation, .. } | IoEvent::InArchive { generation, .. }
+                if generation == current
+                    && let Some(shortcut) = self.followed_shortcut() =>
+            {
+                self.list_folder_shortcut(shortcut, cx);
             }
             IoEvent::IsFile { generation, path } if generation == current => {
                 self.arrived_at_file(path, cx);
@@ -888,8 +890,8 @@ impl Explorer {
     }
 
     /// The folder navigated to is a Windows folder shortcut (`desktop.ini` + `target.lnk`):
-    /// resolve `target.lnk` in the background and open its target, or hand non-filesystem targets
-    /// (e.g. `ftp://`, `http://`) to the shell.
+    /// resolve `target.lnk` in the background and go to its target
+    /// ([`Self::follow_folder_shortcut`]).
     fn arrived_at_folder_shortcut(&mut self, path: PathBuf, cx: &mut Context<Self>) {
         self.refresh_failed();
         let pending = self.pending.take();
@@ -907,17 +909,59 @@ impl Explorer {
         let tx = self.events_tx.clone();
         let token = self.retry_token;
         spawn_thread("folder-shortcut", move || {
-            if let Some((target, _)) = shell.shortcut_target(&lnk) {
-                let _ = tx.send(AppEvent::ShortcutTarget {
-                    from: path,
-                    target,
-                    token,
-                });
-            } else if let Err(error) = shell.open(&lnk, None) {
-                let _ = tx.send(AppEvent::OpenFailed { path: lnk, error });
-            }
+            let _ = tx.send(AppEvent::ShortcutTarget {
+                from: path,
+                target: shell.shortcut_target(&lnk).map(|(target, _)| target),
+                token,
+            });
         });
         cx.notify();
+    }
+
+    /// Goes where the folder shortcut `shortcut` leads. Whether `target` is a folder only its
+    /// listing tells ([`Self::followed_shortcut`]): `target.lnk` says so itself, and anyone can
+    /// have made it.
+    fn follow_folder_shortcut(
+        &mut self,
+        shortcut: PathBuf,
+        target: Option<PathBuf>,
+        cx: &mut Context<Self>,
+    ) {
+        // Navigating to these isn't listing them here: the shell runs a saved search, and another
+        // folder than a pinned tab's goes to a tab that wouldn't know a shortcut led there.
+        let target = target
+            .map(arke_core::site::canonical)
+            .filter(|t| !arke_core::path::is_saved_search(t) && !self.locked_elsewhere(t));
+        let Some(target) = target else {
+            self.list_folder_shortcut(shortcut, cx);
+            return;
+        };
+        if !self.shortcut_targets.contains(&target) {
+            self.shortcut_targets.push(target.clone());
+        }
+        self.shortcut_origins.retain(|(from, _)| *from != shortcut);
+        self.shortcut_origins.push((shortcut, target.clone()));
+        self.navigate(target, NavKind::New, cx);
+    }
+
+    /// The folder shortcut that led to the location being opened (or shown), if one did.
+    fn followed_shortcut(&self) -> Option<PathBuf> {
+        let here = self.kept_path()?;
+        self.shortcut_origins
+            .iter()
+            .find(|(_, target)| same_folder(target, here))
+            .map(|(shortcut, _)| shortcut.clone())
+    }
+
+    /// The folder shortcut `shortcut` leads to no folder: it is listed itself, like any other.
+    /// Opening a folder never runs the program or document its `target.lnk` names.
+    fn list_folder_shortcut(&mut self, shortcut: PathBuf, cx: &mut Context<Self>) {
+        if let Some(pending) = self.pending.take() {
+            self.folder_view_on_fail(pending.folder_view, cx);
+        }
+        self.shortcut_origins.retain(|(from, _)| *from != shortcut);
+        self.shortcut_targets.push(shortcut.clone());
+        self.retry(shortcut, cx);
     }
 
     pub(super) fn after_content_change(&mut self, cx: &mut Context<Self>) {

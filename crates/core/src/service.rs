@@ -110,7 +110,8 @@ pub enum IoEvent {
         place: PathBuf,
     },
     /// The folder is a Windows folder shortcut (`desktop.ini` + `target.lnk`). The UI resolves
-    /// `target.lnk` and navigates to (or shells) its target instead.
+    /// `target.lnk` and navigates to its target instead, or lists this folder with
+    /// [`ListOptions::follow_shortcut`] off when the target is no folder.
     FolderShortcut {
         /// Request this answers.
         generation: Gen,

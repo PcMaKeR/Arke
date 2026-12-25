@@ -475,7 +475,7 @@ impl Explorer {
     }
 
     /// Opens again (refreshes if it's the same location, without adding a history entry).
-    fn retry(&mut self, path: PathBuf, cx: &mut Context<Self>) {
+    pub(super) fn retry(&mut self, path: PathBuf, cx: &mut Context<Self>) {
         self.error = None;
         self.error_action = None;
         let kind = if self.current_path() == Some(path.as_path()) {

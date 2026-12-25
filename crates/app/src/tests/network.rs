@@ -115,6 +115,42 @@ fn a_folder_shortcut_to_itself_is_listed(cx: &mut TestAppContext) {
     });
 }
 
+/// Opening a folder runs nothing: a folder shortcut made to a program (its `target.lnk` calls it a
+/// folder), into an archive, to a saved search or to no path at all is listed like any folder.
+#[gpui::test]
+#[cfg_attr(not(windows), ignore = "written with Windows paths")]
+fn a_folder_shortcut_is_followed_to_a_folder_only(cx: &mut TestAppContext) {
+    let fs = FakeFs::new();
+    let shell = Arc::new(FakeShell::default());
+    fs.insert_dir(r"C:\o", vec![file("pack.zip", 1), file("run.exe", 1)]);
+    let links = [
+        (r"C:\program", Some(r"C:\o\run.exe")),
+        (r"C:\packed", Some(r"C:\o\pack.zip\run.exe")),
+        (r"C:\search", Some(r"C:\o\find.search-ms")),
+        (r"C:\nowhere", None),
+    ];
+    for (link, target) in links {
+        fs.insert_dir(link, vec![file("desktop.ini", 64), file("target.lnk", 128)]);
+        fs.set_content(
+            format!(r"{link}\desktop.ini"),
+            b"[.ShellClassInfo]\r\nCLSID2={0AFACED1-E828-11D1-9187-B532F1E9575D}\r\nFlags=2\r\n"
+                .to_vec(),
+        );
+        if let Some(target) = target {
+            let lnk = PathBuf::from(format!(r"{link}\target.lnk"));
+            shell.shortcuts.lock().push((lnk, target.into(), true));
+        }
+    }
+    let (ws, cx) = setup_workspace_with(cx, fs, Arc::clone(&shell), r"C:\o");
+    let view = ws.update(cx, |ws, _| ws.active_view().clone());
+    wait_until(cx, &view, "load", loaded(r"C:\o"));
+    for (link, _) in links {
+        view.update(cx, |v, cx| v.navigate(link.into(), NavKind::New, cx));
+        wait_until(cx, &view, link, loaded(link));
+    }
+    assert_eq!(*shell.opened.lock(), Vec::<PathBuf>::new());
+}
+
 /// Map network drive: Arke's dialog collects folder, letter and credentials and connects in the
 /// background. Failures show in the dialog for editing; it closes only on success. The password
 /// never appears in debug output.

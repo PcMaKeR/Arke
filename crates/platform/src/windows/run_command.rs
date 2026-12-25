@@ -18,7 +18,7 @@
 //! A command line longer than what takes it can read isn't started: `cmd` would only flash up and
 //! close.
 //!
-//! A command typed in the path bar is looked up the same way ([`typed`]).
+//! A command typed in the path bar isn't taken from the folder shown either ([`typed`]).
 
 use std::ffi::{OsStr, OsString};
 use std::path::{Path, PathBuf};
@@ -78,16 +78,17 @@ pub fn system_dir() -> PathBuf {
         .join("System32")
 }
 
-/// What `program`, typed in the folder `dir`, stands for. A name alone (`cmd`) is a program on
-/// `PATH` or in "App Paths", whatever `dir` holds: whoever made the folder may have put a `cmd.exe`
-/// in it. Only a name neither has can be something in `dir`: a folder (a hidden one, say), or a
-/// file by its whole name (`report.pdf`). `None` when it is none of these; a path is taken as it
-/// is. Background thread.
+/// What `program`, typed in the folder `dir`, stands for. A name alone (`cmd`) is a program in
+/// "App Paths" or on `PATH`, whatever `dir` holds: whoever made the folder may have put a `cmd.exe`
+/// in it. Windows has them in that order too, so `code` is the editor, not the script on `PATH`.
+/// Only a name neither has can be something in `dir`: a folder (a hidden one, say), or a file by
+/// its whole name (`report.pdf`). `None` when it is none of these; a path is taken as it is.
+/// Background thread.
 pub fn typed(program: &Path, dir: &Path) -> Option<PathBuf> {
     if !is_name(program) {
         return Some(program.to_owned());
     }
-    find(program).or_else(|| in_app_paths(program)).or_else(|| {
+    in_app_paths(program).or_else(|| find(program)).or_else(|| {
         let here = dir.join(program);
         if here.is_dir() {
             // With a separator at its end, `docs` can't be taken for a `docs.exe` beside it.
@@ -113,7 +114,8 @@ fn in_app_paths(program: &Path) -> Option<PathBuf> {
         .into_iter()
         .filter_map(|root| super::read_reg_string(root, &key, ""))
         .map(|file| PathBuf::from(super::shell_new::expand(file.trim().trim_matches('"'))))
-        .find(|file| file.is_absolute())
+        // An entry can outlive its program.
+        .find(|file| file.is_absolute() && file.is_file())
 }
 
 /// Whether `program` is a name alone, to be looked up.
@@ -322,6 +324,8 @@ mod tests {
             assert!(found.is_absolute(), "{}", found.display());
             assert!(!found.starts_with(folder.path()), "{}", found.display());
         }
+        // "App Paths" comes first: this is the name as it is spelled there.
+        assert!(typed("powershell").unwrap().ends_with("PowerShell.exe"));
         assert_eq!(typed("arke-none"), None);
         let report = folder.path().join("arke-report.pdf");
         assert_eq!(typed("arke-report.pdf"), Some(report));

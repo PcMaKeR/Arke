@@ -2187,7 +2187,8 @@ pub(crate) trait Shell: Send + Sync + 'static {
         Err(ShellError::Unsupported)
     }
     /// Runs a command line in `dir` (typing `cmd`, `powershell`, `bash`, `wt`, `code .` in the path bar, like Explorer's
-    /// address bar). The first word is the program (resolved via PATH and App Paths), the rest are arguments. Background thread.
+    /// address bar). The first word is the program (resolved via PATH and App Paths before a file in `dir`), the rest are
+    /// arguments. Background thread.
     fn run_in(&self, command_line: &str, dir: &Path) -> Result<(), ShellError> {
         let _ = (command_line, dir);
         Err(ShellError::Unsupported)

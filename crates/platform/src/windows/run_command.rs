@@ -17,6 +17,8 @@
 //!
 //! A command line longer than what takes it can read isn't started: `cmd` would only flash up and
 //! close.
+//!
+//! A command typed in the path bar is looked up the same way ([`typed`]).
 
 use std::ffi::{OsStr, OsString};
 use std::path::{Path, PathBuf};
@@ -59,12 +61,8 @@ impl Start {
 /// thread.
 pub fn run(program: &Path, args: &OsStr, dir: &Path) -> Result<(), PlatformError> {
     debug_assert!(!arke_core::fs::is_ui_thread());
-    let path = std::env::var_os("PATH").unwrap_or_default();
-    let endings = std::env::var("PATHEXT").unwrap_or_else(|_| ENDINGS.to_owned());
-    let found = on_path(program, &path, &endings);
-    let system =
-        std::env::var_os("SystemRoot").map_or_else(|| PathBuf::from(r"C:\Windows"), PathBuf::from);
-    let start = start(program, found, args, &system.join("System32"));
+    let found = find(program);
+    let start = start(program, found, args, &system_dir());
     if !start.fits() {
         return Err(std::io::Error::from(std::io::ErrorKind::ArgumentListTooLong).into());
     }
@@ -72,10 +70,63 @@ pub fn run(program: &Path, args: &OsStr, dir: &Path) -> Result<(), PlatformError
     super::program_drop::start(&start.file, &start.args, dir, true)
 }
 
+/// `System32`, where Windows' own shells are and only Windows puts files: the folder to start in
+/// what must not find a program in the folder shown.
+pub fn system_dir() -> PathBuf {
+    std::env::var_os("SystemRoot")
+        .map_or_else(|| PathBuf::from(r"C:\Windows"), PathBuf::from)
+        .join("System32")
+}
+
+/// What `program`, typed in the folder `dir`, stands for. A name alone (`cmd`) is a program on
+/// `PATH` or in "App Paths", whatever `dir` holds: whoever made the folder may have put a `cmd.exe`
+/// in it. Only a name neither has can be something in `dir`: a folder (a hidden one, say), or a
+/// file by its whole name (`report.pdf`). `None` when it is none of these; a path is taken as it
+/// is. Background thread.
+pub fn typed(program: &Path, dir: &Path) -> Option<PathBuf> {
+    if !is_name(program) {
+        return Some(program.to_owned());
+    }
+    find(program).or_else(|| in_app_paths(program)).or_else(|| {
+        let here = dir.join(program);
+        if here.is_dir() {
+            // With a separator at its end, `docs` can't be taken for a `docs.exe` beside it.
+            return Some(here.join(""));
+        }
+        (program.extension().is_some() && here.is_file()).then_some(here)
+    })
+}
+
+/// The program "App Paths" has for the name `program` (`excel`).
+fn in_app_paths(program: &Path) -> Option<PathBuf> {
+    use windows::Win32::System::Registry::{HKEY_CURRENT_USER, HKEY_LOCAL_MACHINE};
+    let ending = if program.extension().is_some() {
+        ""
+    } else {
+        ".exe"
+    };
+    let key = format!(
+        r"Software\Microsoft\Windows\CurrentVersion\App Paths\{}{ending}",
+        program.display()
+    );
+    [HKEY_CURRENT_USER, HKEY_LOCAL_MACHINE]
+        .into_iter()
+        .filter_map(|root| super::read_reg_string(root, &key, ""))
+        .map(|file| PathBuf::from(super::shell_new::expand(file.trim().trim_matches('"'))))
+        .find(|file| file.is_absolute())
+}
+
 /// Whether `program` is a name alone, to be looked up.
 fn is_name(program: &Path) -> bool {
     let mut parts = program.components();
     matches!(parts.next(), Some(std::path::Component::Normal(_))) && parts.next().is_none()
+}
+
+/// The file `program`, a name alone, is on `PATH`.
+fn find(program: &Path) -> Option<PathBuf> {
+    let path = std::env::var_os("PATH").unwrap_or_default();
+    let endings = std::env::var("PATHEXT").unwrap_or_else(|_| ENDINGS.to_owned());
+    on_path(program, &path, &endings)
 }
 
 /// The file `program`, a name alone, is on `path`; `None` when it has a folder or isn't there.
@@ -252,5 +303,32 @@ mod tests {
         assert_eq!(find("other"), None);
         assert_eq!(find(r"C:\x\tool"), None);
         std::fs::remove_dir_all(&folder).unwrap();
+    }
+
+    /// A program typed in a folder is the one installed, not a file there with its name; a file
+    /// there opens by its whole name, and a folder there still opens.
+    #[test]
+    fn a_typed_program_is_not_a_file_here_with_its_name() {
+        let folder = tempfile::tempdir().unwrap();
+        for name in ["cmd", "iexplore", "arke-none", "arke-docs"] {
+            std::fs::write(folder.path().join(name).with_extension("exe"), "").unwrap();
+        }
+        std::fs::write(folder.path().join("arke-report.pdf"), "").unwrap();
+        std::fs::create_dir(folder.path().join("arke-docs")).unwrap();
+        let typed = |name: &str| typed(Path::new(name), folder.path());
+        // Windows' own: the first is on `PATH`, the second only in "App Paths".
+        for name in ["cmd", "cmd.exe", "iexplore", "iexplore.exe"] {
+            let found = typed(name).expect(name);
+            assert!(found.is_absolute(), "{}", found.display());
+            assert!(!found.starts_with(folder.path()), "{}", found.display());
+        }
+        assert_eq!(typed("arke-none"), None);
+        let report = folder.path().join("arke-report.pdf");
+        assert_eq!(typed("arke-report.pdf"), Some(report));
+        let docs = typed("arke-docs").unwrap();
+        assert_eq!(docs, folder.path().join("arke-docs"));
+        assert!(arke_core::path::ends_with_separator(&docs));
+        let path = Path::new(r"C:\a b\x.exe");
+        assert_eq!(typed(r"C:\a b\x.exe").as_deref(), Some(path));
     }
 }

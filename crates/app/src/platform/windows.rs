@@ -2640,29 +2640,39 @@ impl Shell for WinShell {
     }
 
     fn run_in(&self, command_line: &str, dir: &Path) -> Result<(), ShellError> {
+        use std::os::windows::process::CommandExt as _;
         debug_assert!(
             !arke_core::fs::is_ui_thread(),
             "run_in must not run on the UI thread"
         );
         let (program, args) = split_command(command_line);
+        // Windows Terminal is only told the folder, not started in it: Windows would look there
+        // first for the shell it opens, and a `cmd.exe` there may be anyone's.
+        let system = run_command::system_dir();
         // Start PowerShell and cmd through Windows Terminal: launched by a signed host, they avoid
         // antivirus rules that block unknown programs from starting a shell. Else run directly.
         if let Some(wt_args) = through_terminal(program, args, dir)
-            && shell_execute("wt.exe", &wt_args, dir).is_ok()
+            && std::process::Command::new("wt.exe")
+                .raw_arg(&wt_args)
+                .current_dir(&system)
+                .spawn()
+                .is_ok()
         {
             return Ok(());
         }
         // Windows Terminal ignores the launch directory; pass it with -d.
-        let args = if program.eq_ignore_ascii_case("wt") || program.eq_ignore_ascii_case("wt.exe") {
-            if args.is_empty() {
-                "-d .".to_string()
-            } else {
-                args.to_string()
-            }
+        let wt = program.eq_ignore_ascii_case("wt") || program.eq_ignore_ascii_case("wt.exe");
+        let (args, start_in) = if wt && args.is_empty() {
+            (terminal_folder(dir), system.as_path())
         } else {
-            args.to_string()
+            (args.to_string(), dir)
         };
-        shell_execute(program, &args, dir)
+        let program = Path::new(program);
+        match run_command::typed(program, dir) {
+            Some(file) => shell_execute(&file, &args, start_in),
+            // Windows says what is wrong with it. It looks in the folder given first: not this one.
+            None => shell_execute(program, &args, &system),
+        }
     }
 
     fn run_program(&self, program: &Path, args: &std::ffi::OsStr) -> Result<(), ShellError> {
@@ -4085,9 +4095,10 @@ fn set_default_app_dialog(
     }
 }
 
-/// Starts `program` in `dir` via ShellExecuteEx, which resolves PATH and app execution aliases.
-fn shell_execute(program: &str, args: &str, dir: &Path) -> Result<(), ShellError> {
-    let file = wide(program);
+/// Starts `program` in `dir` via ShellExecuteEx, which looks for a name alone in `dir` first
+/// ([`run_command::typed`] finds the file).
+fn shell_execute(program: &Path, args: &str, dir: &Path) -> Result<(), ShellError> {
+    let file = wide(program.as_os_str());
     let params = wide(args);
     let directory = wide(dir.as_os_str());
     let mut info = SHELLEXECUTEINFOW {

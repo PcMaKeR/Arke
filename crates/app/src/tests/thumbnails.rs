@@ -1228,6 +1228,7 @@ fn customized_folders_show_their_own_icon(cx: &mut TestAppContext) {
         b"[.ShellClassInfo]\r\nIconFile=\"D:\\icons\\team.ico\"\r\nIconIndex=2\r\n".to_vec(),
     );
     let shell = Arc::new(FakeShell::default());
+    shell.local_disks.lock().push(PathBuf::from(r"D:\"));
     let (view, cx) = setup(cx, Arc::clone(&fs), Arc::clone(&shell), r"C:\art274");
     wait_until(cx, &view, "load", loaded(r"C:\art274"));
 
@@ -1449,6 +1450,7 @@ fn internet_shortcuts_show_the_icon_they_name(cx: &mut TestAppContext) {
         b"[InternetShortcut]\r\nURL=https://a.example/\r\n".to_vec(),
     );
     let shell = Arc::new(FakeShell::default());
+    shell.local_disks.lock().push(PathBuf::from(r"D:\"));
     let (view, cx) = setup(cx, fs, Arc::clone(&shell), r"C:\url1286");
     wait_until(cx, &view, "load", loaded(r"C:\url1286"));
 
@@ -1481,6 +1483,55 @@ fn internet_shortcuts_show_the_icon_they_name(cx: &mut TestAppContext) {
             .all(|(f, ..)| wanted.iter().any(|(file, _)| f == file)),
         "a shortcut without an icon asks for none: {:?}",
         shell.resource_icons.lock()
+    );
+}
+
+/// A folder or an Internet shortcut can name an icon on another computer. It isn't asked for:
+/// listing a folder someone sent would reach that computer and offer it the user's sign-in.
+#[gpui::test]
+#[cfg_attr(not(windows), ignore = "UNC paths")]
+fn an_icon_on_another_computer_is_not_asked_for(cx: &mut TestAppContext) {
+    let fs = FakeFs::new();
+    let folder = |name: &str| Entry::new(name, EntryKind::Dir, 0, None, 0x11);
+    fs.insert_dir(
+        r"C:\sent",
+        vec![
+            folder("a"),
+            folder("b"),
+            folder("c"),
+            file("d.url", 100),
+            file("e.url", 100),
+        ],
+    );
+    for (name, icon) in [
+        ("a", r"\\far\x\a.ico"),
+        ("b", r"@\\far\x\b.dll"),
+        ("c", "near.ico"),
+    ] {
+        fs.set_content(
+            format!(r"C:\sent\{name}\desktop.ini"),
+            format!("[.ShellClassInfo]\r\nIconResource={icon},0\r\n").into_bytes(),
+        );
+    }
+    for (name, icon) in [("d", r"\\far\x\d.ico"), ("e", "near.ico")] {
+        fs.set_content(
+            format!(r"C:\sent\{name}.url"),
+            format!("[InternetShortcut]\r\nIconFile={icon}\r\n").into_bytes(),
+        );
+    }
+    let shell = Arc::new(FakeShell::default());
+    let (view, cx) = setup(cx, fs, Arc::clone(&shell), r"C:\sent");
+    wait_until(cx, &view, "load", loaded(r"C:\sent"));
+
+    // One thread reads the icons, from the top of the list: the last one asked for is the end.
+    let last = Path::new(r"C:\sent\near.ico");
+    draw_until(cx, "the last shortcut's icon", |_| {
+        shell.resource_icons.lock().iter().any(|(f, ..)| f == last)
+    });
+    let asked = shell.resource_icons.lock().clone();
+    assert!(
+        asked.iter().all(|(file, ..)| file.starts_with(r"C:\sent")),
+        "{asked:?}"
     );
 }
 

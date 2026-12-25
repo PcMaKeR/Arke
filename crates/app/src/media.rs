@@ -1093,7 +1093,10 @@ fn folder_look(
             .and_then(|name| crate::localized::known_by_name(&name, expand, &windows))
             .map(FolderLook::Known);
     };
-    let file = crate::localized::icon_file(dir, &spec.file, expand);
+    let icon_file = |named: &str| {
+        crate::localized::icon_file(dir, named, expand, |file| shell.is_local_disk(file))
+    };
+    let file = icon_file(&spec.file)?;
     if crate::localized::is_windows_default(&file, spec.index, &windows) {
         let known = crate::localized::known_by_icon(&file, spec.index);
         // With the system's icons, one Arke has none for (Contacts, Saved Games) is read too.
@@ -1106,11 +1109,7 @@ fn folder_look(
         .or_else(|| {
             // Some tools write the file as `@name.ico`.
             let bare = spec.file.strip_prefix('@')?;
-            shell.icon_resource(
-                &crate::localized::icon_file(dir, bare, expand),
-                spec.index,
-                px,
-            )
+            shell.icon_resource(&icon_file(bare)?, spec.index, px)
         })
         .map(FolderLook::Icon)
 }
@@ -1137,7 +1136,12 @@ fn url_look(
     let bytes = fs.read(path, MAX_URL_FILE).ok()?;
     let spec = arke_core::url_shortcut::icon_of(&bytes, &|b| shell.decode_ansi(b))?;
     let dir = path.parent()?;
-    let file = crate::localized::icon_file(dir, &spec.file, |text| shell.expand_env(text));
+    let file = crate::localized::icon_file(
+        dir,
+        &spec.file,
+        |text| shell.expand_env(text),
+        |file| shell.is_local_disk(file),
+    )?;
     let icon = shell.icon_resource(&file, spec.index, px);
     if icon.is_none() && URL_ICONS_LOGGED.first("unusable") {
         log::info!(

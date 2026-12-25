@@ -139,15 +139,19 @@ pub(crate) fn known_by_name(
 }
 
 /// The icon file of `spec_file` for the folder `dir`: environment variables expanded by `expand`
-/// (`%SystemRoot%`), and a relative name taken from the folder, as Windows does.
-pub(crate) fn icon_file(dir: &Path, spec_file: &str, expand: impl Fn(&str) -> String) -> PathBuf {
-    let expanded = expand(spec_file);
-    let file = Path::new(expanded.trim());
-    if file.is_absolute() {
-        file.to_path_buf()
-    } else {
-        dir.join(file)
-    }
+/// (`%SystemRoot%`), and a relative name taken from the folder, as Windows does. `None` unless it
+/// is on a local disk (`is_local`) or on the folder's own drive or share: what names it may be a
+/// file someone sent, and listing a folder must not reach a computer of their choice.
+pub(crate) fn icon_file(
+    dir: &Path,
+    spec_file: &str,
+    expand: impl Fn(&str) -> String,
+    is_local: impl Fn(&Path) -> bool,
+) -> Option<PathBuf> {
+    // An absolute file replaces the folder.
+    let file = dir.join(expand(spec_file).trim());
+    let with_folder = file.components().next() == dir.components().next();
+    (with_folder || is_local(&file)).then_some(file)
 }
 
 /// Whether `file` and `index` are an icon Windows itself gives the folders it makes (Documents,
@@ -448,22 +452,47 @@ mod tests {
     fn icon_files_are_found_where_windows_looks() {
         let dir = Path::new(r"D:\Art\Covers");
         let expand = |s: &str| s.replace("%SystemRoot%", r"C:\Windows");
+        let found = |file: &str| icon_file(dir, file, expand, |_| true).unwrap();
         assert_eq!(
-            icon_file(dir, "cover.ico", expand),
+            found("cover.ico"),
             PathBuf::from(r"D:\Art\Covers\cover.ico")
         );
         assert_eq!(
-            icon_file(dir, r"..\shared\a.ico", expand),
+            found(r"..\shared\a.ico"),
             PathBuf::from(r"D:\Art\Covers\..\shared\a.ico")
         );
         assert_eq!(
-            icon_file(dir, r"%SystemRoot%\system32\shell32.dll", expand),
+            found(r"%SystemRoot%\system32\shell32.dll"),
             PathBuf::from(r"C:\Windows\system32\shell32.dll")
         );
-        assert_eq!(
-            icon_file(dir, r"E:\icons\b.ico", expand),
-            PathBuf::from(r"E:\icons\b.ico")
-        );
+        assert_eq!(found(r"E:\icons\b.ico"), PathBuf::from(r"E:\icons\b.ico"));
+    }
+
+    /// An icon file on another computer is none, however it is written; a folder on a share or a
+    /// mapped drive keeps the icons that are there with it.
+    #[cfg(windows)]
+    #[test]
+    fn icon_files_elsewhere_on_the_network_are_left_alone() {
+        let expand = |s: &str| s.replace("%FAR%", r"\\far\x");
+        let is_local = |file: &Path| file.starts_with(r"C:\") || file.starts_with(r"D:\");
+        let found =
+            |dir: &str, file: &str| icon_file(Path::new(dir), file, expand, is_local).is_some();
+        for dir in [r"D:\Art", r"\\nas\media\Art", r"Z:\Art"] {
+            for file in [
+                r"\\far\x\a.ico",
+                "//far/x/a.ico",
+                r"%FAR%\a.ico",
+                r"\\?\UNC\far\x\a.ico",
+                r"\\.\UNC\far\x\a.ico",
+                r"\\?\GLOBALROOT\Device\Mup\far\x\a.ico",
+                r"Y:\a.ico",
+            ] {
+                assert!(!found(dir, file), "{file} for {dir}");
+            }
+            assert!(found(dir, "a.ico"), "{dir}");
+            assert!(found(dir, r"C:\icons\a.ico"), "{dir}");
+        }
+        assert!(found(r"\\nas\media\Art", r"\\nas\media\icons\a.ico"));
     }
 
     /// The icons Windows gives its own folders (a resource id in a library of its own) are told

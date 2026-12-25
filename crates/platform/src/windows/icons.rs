@@ -596,8 +596,16 @@ mod tests {
     fn local_disk_detection() {
         let system = std::env::var("SystemDrive").unwrap_or_else(|_| "C:".into());
         assert!(is_local_disk(Path::new(&format!(r"{system}\Windows"))));
-        assert!(!is_local_disk(Path::new(r"\\server\share\a.png")));
-        assert!(!is_local_disk(Path::new(r"relative\a.png")));
+        for other in [
+            r"\\server\share\a.png",
+            "//server/share/a.png",
+            r"\\?\UNC\server\share\a.png",
+            r"\\.\UNC\server\share\a.png",
+            r"\\?\GLOBALROOT\Device\Mup\server\share\a.png",
+            r"relative\a.png",
+        ] {
+            assert!(!is_local_disk(Path::new(other)), "{other}");
+        }
         assert!(is_fixed_disk(Path::new(&format!(r"{system}\Windows"))));
         assert!(!is_fixed_disk(Path::new(r"\\server\share\a.png")));
     }

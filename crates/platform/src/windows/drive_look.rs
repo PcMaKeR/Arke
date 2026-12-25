@@ -19,7 +19,7 @@ use crate::disc::DiscMedia;
 use crate::drive_look::{DriveKind, DriveLook};
 use crate::windows::eject::{bus_type, is_external_bus, letter, open};
 use crate::windows::fileops::Com;
-use crate::windows::icons::split_icon_reference;
+use crate::windows::icons::{is_local_disk, split_icon_reference};
 use crate::windows::{optical, read_reg_string, shell_new};
 
 const DRIVE_REMOVABLE: u32 = 2;
@@ -78,7 +78,9 @@ pub fn own_icon(root: &Path, read_drive: bool) -> Option<(PathBuf, i32)> {
         return None;
     }
     let (file, index) = shell_icon_location(c)?;
-    (!is_windows_own(&file)).then_some((file, index))
+    // Never on another computer: whoever wrote the `autorun.inf` chose the file.
+    let near = file.starts_with(root) || is_local_disk(&file);
+    (near && !is_windows_own(&file)).then_some((file, index))
 }
 
 /// Where the shell takes the icon of drive `c` from.

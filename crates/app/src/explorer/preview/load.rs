@@ -235,8 +235,8 @@ pub(super) const SVG_PROBE_SIDE: u32 = 512;
 pub(super) const SVG_MAX_TAGS: usize = 150_000;
 
 /// Whether an SVG is fine to hand to the renderer: not absurdly complex, and with no `<image>` or
-/// `<feImage>` pointing anywhere but inside the file (`data:` or `#id`). The renderer would read
-/// any other `href` as a local file path, so a downloaded SVG could show another file's picture.
+/// `<feImage>` pointing anywhere but inside the file (`data:` or `#id`). The renderer leaves such a
+/// picture out (`gpui::SvgRenderer`), so the drawing would lack a part of it.
 pub(super) fn svg_is_self_contained(bytes: &[u8]) -> bool {
     let mut tags = 0;
     let mut at = 0;

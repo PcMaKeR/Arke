@@ -469,7 +469,15 @@ pub fn render(path: &Path, px: u32) -> Option<Thumbnail> {
 fn render_svg(bytes: &[u8], px: u32) -> Option<Thumbnail> {
     use resvg::{tiny_skia, usvg};
     let px = px.clamp(1, MAX_SIDE);
-    let tree = usvg::Tree::from_data(bytes, &usvg::Options::default()).ok()?;
+    let options = usvg::Options {
+        // Only the pictures the icon carries itself: usvg would also open any path it names.
+        image_href_resolver: usvg::ImageHrefResolver {
+            resolve_string: Box::new(|_, _| None),
+            ..Default::default()
+        },
+        ..Default::default()
+    };
+    let tree = usvg::Tree::from_data(bytes, &options).ok()?;
     let size = tree.size();
     let (width, height) = (size.width(), size.height());
     if !(width > 0. && height > 0.) {

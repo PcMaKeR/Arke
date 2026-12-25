@@ -3199,7 +3199,9 @@ mod network_lane_tests {
 #[cfg(test)]
 mod svg_thumbnail_tests {
     use super::render_svg_thumbnail;
+    use base64::Engine as _;
     use gpui::SvgRenderer;
+    use std::io::Write as _;
     use std::sync::Arc;
 
     fn render(svg: &str, px: u32) -> Option<arke_core::thumbs::Thumbnail> {
@@ -3227,6 +3229,46 @@ mod svg_thumbnail_tests {
     #[test]
     fn something_that_is_not_an_svg_gives_none() {
         assert!(render("not an svg", 96).is_none());
+    }
+
+    const SQUARE: &str = r#"<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><rect width="8" height="8"/></svg>"#;
+
+    /// Whether an SVG with nothing but the picture at `href` draws anything.
+    fn draws(href: &str) -> bool {
+        let svg = format!(
+            r#"<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"><image width="8" height="8" href="{href}"/></svg>"#
+        );
+        let t = render(&svg, 8).expect("a thumbnail");
+        t.rgba.iter().any(|&b| b != 0)
+    }
+
+    /// The address of an SVG picture carried in the file itself.
+    fn carried(bytes: &[u8]) -> String {
+        let data = base64::engine::general_purpose::STANDARD.encode(bytes);
+        format!("data:image/svg+xml;base64,{data}")
+    }
+
+    /// Listing a folder must not read what an SVG in it names, maybe on another computer
+    /// (`\\host\share\a.png`): only the pictures it carries itself are drawn.
+    #[test]
+    fn a_picture_an_svg_only_names_is_not_loaded() {
+        let tmp_dir = tempfile::tempdir().unwrap();
+        let other = tmp_dir.path().join("other.svg");
+        std::fs::write(&other, SQUARE).unwrap();
+        assert!(draws(&carried(SQUARE.as_bytes())));
+        assert!(!draws(&other.to_string_lossy()));
+    }
+
+    /// A small compressed file can hold more than the memory does: none is unpacked, on its own
+    /// or as a picture in another.
+    #[test]
+    fn a_compressed_svg_is_not_unpacked() {
+        let mut packed = flate2::write::GzEncoder::new(Vec::new(), flate2::Compression::fast());
+        packed.write_all(SQUARE.as_bytes()).unwrap();
+        let packed = packed.finish().unwrap();
+        let renderer = SvgRenderer::new(Arc::new(()));
+        assert!(render_svg_thumbnail(&renderer, &packed, 8).is_none());
+        assert!(!draws(&carried(&packed)));
     }
 }
 

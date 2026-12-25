@@ -1,0 +1,54 @@
+Arke: SvgRenderer draws only the images an SVG carries itself: usvg opened any path one named, so listing or previewing a downloaded SVG could read other files or reach another computer. Gzip-compressed data, which usvg unpacks without a limit, is an error.
+
+diff --git a/src/svg_renderer.rs b/src/svg_renderer.rs
+index 1774a131193197072628326ea01cb86a299c836b..ff7a3db7dc5bd1bde266bd49d35af4e68a529cf9 100644
+--- a/src/svg_renderer.rs
++++ b/src/svg_renderer.rs
+@@ -201,6 +201,7 @@ impl SvgRenderer {
+             },
+         );
+         let options = usvg::Options {
++            image_href_resolver: embedded_images_only(),
+             font_resolver: usvg::FontResolver {
+                 select_font: font_resolver,
+                 select_fallback: fallback_selection,
+@@ -213,9 +214,11 @@ impl SvgRenderer {
+         }
+     }
+ 
+-    /// Parses SVG data into a [`ParsedSvg`] that can be rasterized at any scale.
++    /// Parses SVG data into a [`ParsedSvg`] that can be rasterized at any scale. Gzip-compressed
++    /// data is an error: usvg would unpack all of it, however much a small file holds.
+     pub fn parse_svg(&self, bytes: &[u8]) -> Result<ParsedSvg, usvg::Error> {
+-        usvg::Tree::from_data(bytes, &self.usvg_options).map(ParsedSvg)
++        let text = std::str::from_utf8(bytes).map_err(|_| usvg::Error::NotAnUtf8Str)?;
++        usvg::Tree::from_str(text, &self.usvg_options).map(ParsedSvg)
+     }
+ 
+     /// Returns the advance of `text` drawn by this renderer as a single line of SVG `<text>`.
+@@ -336,8 +339,23 @@ impl SvgRenderer {
+     }
+ 
+     fn render_pixmap(&self, bytes: &[u8], size: SvgSize) -> Result<Pixmap, usvg::Error> {
+-        let tree = usvg::Tree::from_data(bytes, &self.usvg_options)?;
+-        rasterize_tree(&tree, size)
++        rasterize_tree(&self.parse_svg(bytes)?.0, size)
++    }
++}
++
++/// Loads only the images an SVG carries itself, in `data:` URLs. usvg also opens any path an SVG
++/// names, so showing one could read other files or reach another computer (`\\host\share\a.png`).
++fn embedded_images_only() -> usvg::ImageHrefResolver<'static> {
++    let embedded = usvg::ImageHrefResolver::default_data_resolver();
++    usvg::ImageHrefResolver {
++        resolve_data: Box::new(move |mime, data, options| {
++            // Gzip, for an SVG in the SVG: not unpacked either, see `SvgRenderer::parse_svg`.
++            if data.starts_with(&[0x1f, 0x8b]) {
++                return None;
++            }
++            embedded(mime, data, options)
++        }),
++        resolve_string: Box::new(|_, _| None),
+     }
+ }
+ 

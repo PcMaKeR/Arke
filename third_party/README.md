@@ -1042,6 +1042,12 @@ Zed's GPUI (Apache-2.0), unchanged except for:
   picture drawn), so a zoomed-in drawing is sharp by its visible part and not bound by the picture's
   size; `MAX_SVG_SIDE` is the 8192 the renderer already capped a picture at, now exported.
   `render_parsed` and the part share `image_of`.
+- `src/svg_renderer.rs` `embedded_images_only`, `SvgRenderer::parse_svg`: an SVG shows only the
+  images it carries itself (`data:` URLs). usvg opened any path one named, so a thumbnail or preview
+  of a downloaded SVG could read other files or reach another computer (`\\host\share\a.png`).
+  Gzip-compressed data is an error: usvg unpacks it whole, without a limit. Tests in
+  `crates/app/src/media.rs`: `a_picture_an_svg_only_names_is_not_loaded`,
+  `a_compressed_svg_is_not_unpacked`.
 - `src/text_system/line_layout.rs` `LineLayout::split_at` (and a test in `line.rs`): from
   zed-industries/zed#67281, with the right-to-left glyph runs in gpui-pre-windows. It assumed
   glyph byte indices ascend, but a right-to-left run is in visual order, so splitting such a

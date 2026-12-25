@@ -5,6 +5,8 @@
 //! Text the system converts: code page bytes to and from Unicode, and indirect strings
 //! (`@file.dll,-123`) read from a module's string table.
 
+use std::path::{Component, Path, Prefix};
+
 use windows::Win32::Globalization::{
     MULTI_BYTE_TO_WIDE_CHAR_FLAGS, MultiByteToWideChar, WideCharToMultiByte,
 };
@@ -55,8 +57,20 @@ pub fn encode(text: &str, page: u32) -> Option<Vec<u8>> {
     (!lossy.as_bool()).then_some(out)
 }
 
+/// Whether the file an indirect string names is on another computer or a device path, not on a
+/// drive: `@\\server\a.dll,-1`, `@{\\server\a.pri?…}`. A bare name (`@shell32.dll,-1`) and a package
+/// (`@{name?…}`) are not.
+fn is_off_drive(indirect: &str) -> bool {
+    let file = indirect.trim_start_matches(|c: char| c.is_whitespace() || "@{\"".contains(c));
+    matches!(
+        Path::new(file).components().next(),
+        Some(Component::Prefix(p)) if !matches!(p.kind(), Prefix::Disk(_) | Prefix::VerbatimDisk(_))
+    )
+}
+
 /// `@file.dll,-123` read from the file's string table (environment variables expanded); any
-/// other value is the name itself.
+/// other value is the name itself. Empty when it can't be read, and for a file on another computer:
+/// a folder's `desktop.ini` can name one, and listing the folder must not reach it.
 pub fn resolve_indirect(value: &str) -> String {
     use windows::Win32::System::Environment::ExpandEnvironmentStringsW;
     use windows::Win32::UI::Shell::SHLoadIndirectString;
@@ -73,6 +87,9 @@ pub fn resolve_indirect(value: &str) -> String {
     } else {
         expanded[..len.saturating_sub(1)].to_vec()
     };
+    if is_off_drive(&String::from_utf16_lossy(&expanded)) {
+        return String::new();
+    }
     let mut wide = expanded;
     wide.push(0);
     let mut out = vec![0u16; 512];
@@ -83,5 +100,36 @@ pub fn resolve_indirect(value: &str) -> String {
             String::from_utf16_lossy(&out[..end])
         }
         Err(_) => String::new(),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A name is never looked up on another computer, however the file is written; Windows' own
+    /// libraries, those on a drive and packages are.
+    #[test]
+    fn no_name_comes_from_another_computer() {
+        for value in [
+            r"@\\far\x\a.dll,-1",
+            r#"@ "\\far\x\a.dll",-1"#,
+            "@//far/x/a.dll,-1",
+            r"@\\?\UNC\far\x\a.dll,-1",
+            r"@\\.\UNC\far\x\a.dll,-1",
+            r"@{\\far\x\a.pri?ms-resource://a/b}",
+        ] {
+            assert!(is_off_drive(value), "{value}");
+            assert_eq!(resolve_indirect(value), "", "{value}");
+        }
+        for value in [
+            "@shell32.dll,-21770",
+            r"@C:\Windows\System32\shell32.dll,-21770",
+            r"@\\?\C:\Windows\System32\shell32.dll,-21770",
+            "@{Microsoft.Windows.Photos_8wekyb3d8bbwe?ms-resource://Microsoft.Windows.Photos/a}",
+        ] {
+            assert!(!is_off_drive(value), "{value}");
+        }
+        assert!(!resolve_indirect("@%SystemRoot%\\system32\\shell32.dll,-21770").is_empty());
     }
 }

@@ -898,12 +898,12 @@ impl Server {
         if shared.stop.load(Ordering::Relaxed) {
             return Err(E_ABORT.into());
         }
-        let saved = write_storage(path, &storage);
+        write_storage(path, &storage)?;
         if shared.stop.load(Ordering::Relaxed) {
-            // The worker stopped waiting (Cancel) and couldn't remove the file this held open.
+            // The worker stopped waiting (Cancel): nobody takes the file this made.
             let _ = std::fs::remove_file(path);
         }
-        saved
+        Ok(())
     }
 }
 

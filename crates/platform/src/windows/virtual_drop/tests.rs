@@ -170,6 +170,19 @@ pub(crate) fn cancel_call(id: u32) {
     });
 }
 
+/// Names another program takes the moment an item is about to be written under them.
+#[cfg(test)]
+static TAKEN_MEANWHILE: Mutex<Vec<PathBuf>> = Mutex::new(Vec::new());
+
+/// `path` was free and is about to be made: the other program is faster, for a name in
+/// [`TAKEN_MEANWHILE`].
+#[cfg(test)]
+pub(super) fn name_chosen(path: &Path) {
+    if TAKEN_MEANWHILE.lock().iter().any(|taken| taken == path) {
+        std::fs::write(path, b"theirs").unwrap();
+    }
+}
+
 /// The fake streams' bytes from the start, long enough to copy any read from in one go.
 fn patterned() -> &'static [u8] {
     static BYTES: std::sync::OnceLock<Vec<u8>> = std::sync::OnceLock::new();
@@ -1531,6 +1544,51 @@ fn storage_items_are_saved_as_compound_files() {
     let wide: Vec<u16> = arke_core::wide(saved);
     // SAFETY: a null-terminated path.
     assert!(unsafe { StgIsStorageFile(PCWSTR(wide.as_ptr())) }.is_ok());
+}
+
+/// Only a file made here goes when its item can't be written. One another program makes under that
+/// name first, as can happen in the user's own folder ([`VirtualDrop::extract_into`]), stays,
+/// however the item's contents come; a message whose storage breaks off isn't left half-written.
+#[test]
+fn only_a_file_made_here_is_removed() {
+    let _com = ComThread::init();
+    for body in [
+        Body::Memory(b"ours".to_vec()),
+        Body::Stream(4),
+        Body::Storage,
+    ] {
+        let source = FakeSource::new(vec![FakeItem {
+            name: "taken.msg".into(),
+            size: None,
+            written: None,
+            body,
+        }]);
+        let drop = VirtualDrop::take(&source.data()).unwrap();
+        let (dest, _guard) = scratch("taken");
+        let theirs = dest.join("taken.msg");
+        TAKEN_MEANWHILE.lock().push(theirs.clone());
+        let out = extract_on_worker(drop, &dest, &Arc::default());
+        assert!(out.failed.is_some() && out.top.is_empty(), "{:?}", out.top);
+        assert_eq!(std::fs::read(&theirs).unwrap(), b"theirs");
+    }
+
+    // A storage inside one that is closed can't be read any more.
+    let message = message_storage();
+    // SAFETY: plain call on a live storage with a static name.
+    let broken = unsafe {
+        message.CreateStorage(
+            windows::core::w!("inside"),
+            STGM_CREATE | STGM_READWRITE | STGM_SHARE_EXCLUSIVE,
+            0,
+            0,
+        )
+    }
+    .unwrap();
+    drop(message);
+    let (dest, _guard) = scratch("broken-storage");
+    let ours = dest.join("broken.msg");
+    assert!(super::write_storage(&ours, &broken).is_err());
+    assert!(!ours.exists());
 }
 
 /// A source that can finish later is read by the worker, and told when the drop is over.

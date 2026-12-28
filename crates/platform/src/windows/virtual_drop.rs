@@ -49,7 +49,7 @@ use windows::Win32::System::Com::StructuredStorage::{
 };
 use windows::Win32::System::Com::{
     COINIT_MULTITHREADED, CoDisableCallCancellation, CoInitializeEx, CoTaskMemFree, CoUninitialize,
-    DATADIR_GET, DVASPECT_CONTENT, FORMATETC, IDataObject, IStream, STGC_DEFAULT, STGM_CREATE,
+    DATADIR_GET, DVASPECT_CONTENT, FORMATETC, IDataObject, IStream, STGC_DEFAULT, STGM_FAILIFTHERE,
     STGM_READWRITE, STGM_SHARE_EXCLUSIVE, STGMEDIUM, STGMEDIUM_0, TYMED, TYMED_HGLOBAL,
     TYMED_ISTORAGE, TYMED_ISTREAM,
 };
@@ -1064,12 +1064,19 @@ impl<'a> Writer<'a> {
         let parent = self.dir(parent)?;
         // Two items of the same name (two attachments both called image001.png): numbered.
         let path = free_name(&parent.join(name));
+        #[cfg(test)]
+        tests::name_chosen(&path);
+        // Made with `?`: a file another program put there first ends the item, and isn't removed.
         let written = match opened {
             Opened::Bytes(bytes) => self
-                .write_bytes(&path, &bytes)
+                .write_bytes(std::fs::File::create_new(&path)?, &bytes)
                 .and_then(|()| all_there(bytes.len() as u64, item.size)),
-            Opened::Stream => self.copy_stream(link, &path, item.size),
-            Opened::Storage => self.save(link, &path),
+            Opened::Stream => self.copy_stream(link, std::fs::File::create_new(&path)?, item.size),
+            Opened::Storage => {
+                // The source's thread makes this one, and removes it if it can't be finished.
+                self.save(link, &path)?;
+                Ok(())
+            }
         };
         if let Err(stop) = written {
             let _ = std::fs::remove_file(&path);
@@ -1094,8 +1101,7 @@ impl<'a> Writer<'a> {
         }
     }
 
-    fn write_bytes(&self, path: &Path, bytes: &[u8]) -> Result<(), Stop> {
-        let mut file = std::fs::File::create_new(path)?;
+    fn write_bytes(&self, mut file: std::fs::File, bytes: &[u8]) -> Result<(), Stop> {
         for chunk in bytes.chunks(CHUNK) {
             self.check_cancel()?;
             file.write_all(chunk)?;
@@ -1105,14 +1111,18 @@ impl<'a> Writer<'a> {
         Ok(())
     }
 
-    /// Copies the open stream into a new file, one read ahead of the writing ([`reader::AHEAD`]),
-    /// in pieces sized by how fast the source answers ([`reader::ChunkSize`]).
+    /// Copies the open stream into the new `file`, one read ahead of the writing
+    /// ([`reader::AHEAD`]), in pieces sized by how fast the source answers ([`reader::ChunkSize`]).
     ///
     /// A read that gives nothing is the end. `S_FALSE` alone isn't: a remote control program's
     /// stream says it with every read, however much is left, and its files came out as long as
     /// the first one.
-    fn copy_stream(&self, link: &Link, path: &Path, size: Option<u64>) -> Result<(), Stop> {
-        let mut file = std::fs::File::create_new(path)?;
+    fn copy_stream(
+        &self,
+        link: &Link,
+        mut file: std::fs::File,
+        size: Option<u64>,
+    ) -> Result<(), Stop> {
         let mut chunk = self.chunk.get().next_item();
         let mut spare: Vec<Vec<u8>> = Vec::with_capacity(reader::AHEAD);
         let (mut asked, mut on_the_way) = (0u64, 0usize);
@@ -1377,7 +1387,8 @@ fn free_name(path: &Path) -> PathBuf {
         .unwrap_or_else(|| path.to_path_buf())
 }
 
-/// An Outlook message (`.msg`) and the like: a compound file copied from the source's storage.
+/// An Outlook message (`.msg`) and the like: a compound file copied from the source's storage. A
+/// new one: a file already there stays as it is, and one that can't be finished is removed.
 fn write_storage(path: &Path, source: &IStorage) -> windows::core::Result<()> {
     let wide = arke_core::wide(path);
     let mut created: *mut std::ffi::c_void = std::ptr::null_mut();
@@ -1385,7 +1396,7 @@ fn write_storage(path: &Path, source: &IStorage) -> windows::core::Result<()> {
     unsafe {
         StgCreateStorageEx(
             PCWSTR(wide.as_ptr()),
-            STGM_CREATE | STGM_READWRITE | STGM_SHARE_EXCLUSIVE,
+            STGM_FAILIFTHERE | STGM_READWRITE | STGM_SHARE_EXCLUSIVE,
             STGFMT_STORAGE,
             0,
             None,
@@ -1397,9 +1408,14 @@ fn write_storage(path: &Path, source: &IStorage) -> windows::core::Result<()> {
     // SAFETY: the call succeeded, so `created` is an IStorage reference this now owns.
     let target = unsafe { IStorage::from_raw(created) };
     // SAFETY: both storages are live.
-    unsafe { source.CopyTo(None, None, &target) }?;
-    // SAFETY: the target is live; the copy is committed before it is released.
-    unsafe { target.Commit(STGC_DEFAULT.0 as u32) }
+    let copied = unsafe { source.CopyTo(None, None, &target) }
+        // SAFETY: the target is live; the copy is committed before it is released.
+        .and_then(|()| unsafe { target.Commit(STGC_DEFAULT.0 as u32) });
+    drop(target);
+    if copied.is_err() {
+        let _ = std::fs::remove_file(path);
+    }
+    copied
 }
 
 /// The times the descriptor gave, where it gave them.

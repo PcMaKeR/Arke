@@ -2642,10 +2642,9 @@ impl Shell for WinShell {
         }
         // Windows Terminal ignores the launch directory; pass it with -d.
         let terminal = program.eq_ignore_ascii_case("wt") || program.eq_ignore_ascii_case("wt.exe");
-        let (args, start_in) = if terminal && args.is_empty() {
-            (terminal_folder(dir), system.as_path())
-        } else {
-            (args.to_string(), dir)
+        let (args, start_in) = match typed_terminal(args, dir) {
+            Some(args) if terminal => (args, system.as_path()),
+            _ => (args.to_string(), dir),
         };
         if terminal && start_terminal(&args, Some(start_in)).is_ok() {
             return Ok(());
@@ -4100,6 +4099,40 @@ fn through_terminal(program: &str, args: &str, dir: &Path) -> Option<String> {
     Some(out)
 }
 
+/// Windows Terminal's arguments for `wt` typed with `args` in `dir`: the folder, then the program
+/// they name (`wt cmd`), if any, so that it needn't start there. `None` for what `-d` can't go
+/// before, or what may name a place from `dir`: its own options and commands (`-d sub`, `nt`),
+/// several commands (`;`) and a program by its path.
+///
+/// shortcut: those still start in `dir`, where Windows Terminal before 1.18 looks first for the
+/// `cmd` of `wt nt cmd`; read its whole command line if such old ones have to be covered.
+fn typed_terminal(args: &str, dir: &Path) -> Option<String> {
+    // Its own commands, as of 1.25.
+    const COMMANDS: [&str; 14] = [
+        "new-tab",
+        "nt",
+        "split-pane",
+        "sp",
+        "focus-tab",
+        "ft",
+        "move-focus",
+        "mf",
+        "move-pane",
+        "mp",
+        "swap-pane",
+        "focus-pane",
+        "fp",
+        "x-save",
+    ];
+    let (first, _) = split_command(args);
+    let by_name = !first.starts_with(['-', '.'])
+        && !first.contains(['\\', '/', ':'])
+        && !COMMANDS.contains(&first)
+        && !args.contains(';');
+    let told = format!("{} {args}", terminal_folder(dir));
+    by_name.then(|| told.trim_end().to_string())
+}
+
 /// Starts Windows Terminal with `args`, in `dir` if given: by its execution alias
 /// ([`arke_platform::terminal::alias`]), else as `PATH` has `wt.exe`, else by its app ID, as the
 /// alias can be off in Settings with the app still there (#1094). The error when none did.
@@ -4162,7 +4195,7 @@ fn split_command(line: &str) -> (&str, &str) {
 
 #[cfg(test)]
 mod command_tests {
-    use super::{split_command, through_terminal};
+    use super::{split_command, through_terminal, typed_terminal};
 
     /// PowerShell and cmd go through Windows Terminal with the current folder; others don't.
     #[test]
@@ -4187,6 +4220,34 @@ mod command_tests {
         );
         assert_eq!(through_terminal("code", ".", dir), None);
         assert_eq!(through_terminal("bash", "", dir), None);
+    }
+
+    /// `wt` with a program is told the folder like `wt` alone, so that it needn't start there; its
+    /// own options and commands, and a path, stay as typed.
+    #[test]
+    fn a_typed_terminal_is_told_the_folder_for_its_program() {
+        let dir = std::path::Path::new(r"C:\work;dir");
+        assert_eq!(
+            typed_terminal("", dir).as_deref(),
+            Some(r#"-d "C:\work\;dir""#)
+        );
+        for args in ["cmd", "CMD.exe /k dir", r#""cmd" /k"#, "wsl -d Ubuntu"] {
+            let told = format!(r#"-d "C:\work\;dir" {args}"#);
+            assert_eq!(typed_terminal(args, dir), Some(told));
+        }
+        for args in [
+            "-d . cmd",
+            "--maximized",
+            "/?",
+            "nt cmd",
+            "split-pane -d sub",
+            "cmd ; sp -d sub",
+            "nt;sp",
+            r".\tool.exe",
+            r#""C:\My Tools\x.exe" -a"#,
+        ] {
+            assert_eq!(typed_terminal(args, dir), None, "{args}");
+        }
     }
 
     #[test]

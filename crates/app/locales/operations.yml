@@ -2994,7 +2994,7 @@ op.undo:
   uk: Скасувати
   sk: Vrátiť späť
   cs: Zpět
-  tr: Geri al
+  tr: Geri alma
 toast.compressing:
   en: "Compressing %{name}"
   zh-TW: "正在壓縮 %{name}"
@@ -3279,7 +3279,7 @@ op.new_folder:
   uk: Нова папка
   sk: Nový priečinok
   cs: Nová složka
-  tr: Yeni klasör
+  tr: Klasör oluşturma
 op.new_file:
   en: New file
   zh-TW: 新增檔案
@@ -3298,7 +3298,7 @@ op.new_file:
   uk: Новий файл
   sk: Nový súbor
   cs: Nový soubor
-  tr: Yeni dosya
+  tr: Dosya oluşturma
 op.paste:
   en: Paste
   zh-TW: 貼上
@@ -4520,6 +4520,7 @@ ops.subject_many:
   sk: "%{op} „%{name}“ a ďalšie (položky: %{count})"
   cs: "%{op} „%{name}“ a další (položky: %{count})"
   tr: "%{op}: “%{name}” ve diğerleri (%{count} öğe)"
+# The list never cuts what stands before the name (`title_line`): keep that short.
 ops.recycle_one:
   en: "Move “%{name}” to Recycle Bin"
   zh-TW: "將「%{name}」移到資源回收筒"
@@ -4538,7 +4539,7 @@ ops.recycle_one:
   uk: Перемістити «%{name}» до кошика
   sk: Presunúť „%{name}“ do Koša
   cs: Přesunout „%{name}“ do Koše
-  tr: "“%{name}” Geri Dönüşüm Kutusu'na taşınıyor"
+  tr: "“%{name}” öğesini Geri Dönüşüm Kutusu'na taşıma"
 ops.recycle_many:
   en: "Move “%{name}” and others to Recycle Bin (%{count} items)"
   zh-TW: "將「%{name}」等 %{count} 項移到資源回收筒"
@@ -4557,7 +4558,7 @@ ops.recycle_many:
   uk: "Перемістити «%{name}» та інші до кошика (елементів: %{count})"
   sk: "Presunúť „%{name}“ a ďalšie do Koša (položky: %{count})"
   cs: "Přesunout „%{name}“ a další do Koše (položky: %{count})"
-  tr: "“%{name}” ve diğerleri Geri Dönüşüm Kutusu'na taşınıyor (%{count} öğe)"
+  tr: "“%{name}” ve diğerlerini Geri Dönüşüm Kutusu'na taşıma (%{count} öğe)"
 ops.state_percent:
   en: "%{percent}% done"
   zh-TW: 已完成 %{percent}%
@@ -4576,7 +4577,7 @@ ops.state_percent:
   uk: "Виконано: %{percent}%"
   sk: "Dokončené: %{percent}%"
   cs: "Dokončeno: %{percent} %"
-  tr: "%{percent}% tamamlandı"
+  tr: "%%{percent} tamamlandı"
 ops.state_received:
   en: "%{size} received"
   zh-TW: 已收到 %{size}
@@ -5185,7 +5186,7 @@ ops.state_verifying_percent:
   uk: Перевірка, виконано %{percent}%
   sk: "Overuje sa, dokončené: %{percent}%"
   cs: "Ověřování, dokončeno: %{percent} %"
-  tr: Doğrulanıyor, %{percent}% tamamlandı
+  tr: Doğrulanıyor, %%{percent} tamamlandı
 ops.queue_pause:
   en: "Pause queue"
   zh-TW: "暫停佇列"
@@ -5375,7 +5376,7 @@ verify.reason_missing:
   uk: "%{name} (відсутній)"
   sk: "%{name} (chýba)"
   cs: "%{name} (chybí)"
-  tr: "%{name} (eksik)"
+  tr: "%{name} (bulunamadı)"
 verify.reason_size:
   en: "%{name} (different size)"
   zh-TW: "%{name}（大小不同）"
@@ -6080,7 +6081,7 @@ shelf.missing_short:
   uk: Не знайдено
   sk: Chýba
   cs: Chybí
-  tr: Eksik
+  tr: Bulunamadı
 shelf.added_one:
   en: "Added 1 item to the shelf"
   zh-TW: "已將 %{count} 個項目加到暫存架"

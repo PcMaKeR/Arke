@@ -1125,7 +1125,7 @@ settings.background_hint:
   uk: Також можна клацнути зображення правою кнопкою › Зробити фоном Arke
   sk: Môžete tiež kliknúť pravým tlačidlom na obrázok › Nastaviť ako pozadie Arke
   cs: Můžete také kliknout pravým tlačítkem na obrázek › Nastavit jako pozadí Arke
-  tr: Bir resme sağ tıklayıp › Arke arka planı olarak ayarla seçeneğini de kullanabilirsiniz
+  tr: Bir resme sağ tıklayıp “Arke arka planı olarak ayarla” seçeneğini de kullanabilirsiniz
 settings.checkboxes:
   en: Item check boxes
   zh-TW: 顯示核取方塊
@@ -2018,7 +2018,7 @@ report.title:
   uk: Повідомити про проблему або запропонувати ідею
   sk: Nahlásiť problém alebo navrhnúť nápad
   cs: Nahlásit problém nebo navrhnout nápad
-  tr: Sorun bildirin veya fikir önerin
+  tr: Sorun bildir veya fikir öner
 report.desc:
   en: "A problem report includes the version and recent log"
   zh-TW: "回報問題時附上版本與最近的記錄"
@@ -2607,7 +2607,7 @@ backup.import_desc:
   uk: Виберіть файл .json або вставте шлях і натисніть Enter. Також можна клацнути файл правою кнопкою › Імпортувати як налаштування Arke
   sk: Vyhľadajte súbor .json alebo prilepte jeho cestu a stlačte Enter. Môžete tiež kliknúť pravým tlačidlom na súbor › Importovať ako nastavenia Arke
   cs: Vyhledejte soubor .json nebo vložte jeho cestu a stiskněte Enter. Můžete také kliknout na soubor pravým tlačítkem › Importovat jako nastavení Arke
-  tr: "Bir .json dosyasına gözatın veya yolunu yapıştırıp Enter'a basın. Dosyaya sağ tıklayıp › Arke ayarı olarak içeri aktar seçeneğini de kullanabilirsiniz"
+  tr: "Bir .json dosyası seçin veya yolunu yapıştırıp Enter'a basın. Dosyaya sağ tıklayıp “Arke ayarı olarak içeri aktar” seçeneğini de kullanabilirsiniz"
 backup.pick_title:
   en: Choose an Arke settings file
   zh-TW: 選擇 Arke 設定檔
@@ -3424,7 +3424,7 @@ settings.sidebar_peek:
   uk: Розгортати згорнуту бічну панель, коли на ній зупиняється вказівник
   sk: Otvoriť zbalený bočný panel, keď na ňom ukazovateľ spočinie
   cs: Otevřít sbalený boční panel, když na něm spočine ukazatel
-  tr: İşaretçi üzerinde bekleyince daraltılmış kenar çubuğunu aç
+  tr: Daraltılmış kenar çubuğunu işaretçi üzerinde bekleyince aç
 settings.sidebar_peek_column:
   en: Anywhere on it
   zh-TW: 停在側邊欄上
@@ -3443,7 +3443,7 @@ settings.sidebar_peek_column:
   uk: Будь-де на панелі
   sk: Kdekoľvek na ňom
   cs: Kdekoli na něm
-  tr: Üzerinde herhangi bir yerde
+  tr: Kenar çubuğunun herhangi bir yerinde
 settings.sidebar_peek_edge:
   en: Only at the window's left edge
   zh-TW: 只在視窗最左緣
@@ -3633,7 +3633,7 @@ settings.point_to_select:
   uk: Вибирати елемент, коли на ньому зупиняється вказівник
   sk: Vybrať položku, keď na nej ukazovateľ spočinie
   cs: Vybrat položku, když na ní spočine ukazatel
-  tr: İşaretçi üzerinde bekleyince öğeyi seç
+  tr: Öğeyi işaretçi üzerinde bekleyince seç
 settings.preview:
   en: Preview pane
   zh-TW: 預覽窗格
@@ -4317,7 +4317,7 @@ settings.search_history:
   uk: Спершу показувати те, що ви відкриваєте
   sk: Uprednostniť to, čo otvárate
   cs: Dávat na začátek to, co otevíráte
-  tr: İlk açtıklarınızı öne al
+  tr: Sık açtıklarınızı öne al
 settings.search_history_desc:
   en: "Files you open often come first; the history stays on this PC"
   zh-TW: "常開的檔案排前面；記錄只存在這台電腦"
@@ -4659,7 +4659,7 @@ settings.columns_desc:
   uk: Ім’я показується завжди. Перетягніть заголовки, щоб змінити порядок
   sk: Názov je vždy zobrazený. Presúvaním hlavičiek zmeníte poradie
   cs: Název je vždy zobrazen. Přetažením záhlaví změníte pořadí
-  tr: Ad her zaman gösterilir. Sıralamak için başlıkları sürükleyin
+  tr: Ad her zaman gösterilir. Sütunların sırasını değiştirmek için başlıkları sürükleyin
 settings.dates:
   en: "Date format"
   zh-TW: "日期格式"
@@ -4927,7 +4927,7 @@ settings.menu_entry_comment:
   uk: Перегляд і керування файлами
   sk: Prehliadajte súbory a spravujte ich
   cs: Procházení a správa souborů
-  tr: Dosyalarınıza göz atın ve yönetin
+  tr: Dosyalarınıza göz atın ve onları yönetin
 settings.menu_entry_new_window:
   en: "New Window"
   zh-TW: "開新視窗"
@@ -5231,7 +5231,7 @@ settings.win_e_desc:
   uk: "Значок Провідника теж, якщо Windows на цьому ПК це дозволяє"
   sk: "Ikona Prieskumníka tiež, na počítačoch, kde to Windows povolí"
   cs: "Ikona Průzkumníku souborů také, na počítačích, kde to Windows povolí"
-  tr: "Windows'un izin verdiği bilgisayarlarda Dosya Gezgini simgesi de açar"
+  tr: "Windows'un izin verdiği bilgisayarlarda Dosya Gezgini simgesi de Arke'yi açar"
 settings.nav_scope:
   en: "Back and forward"
   zh-TW: "上一頁／下一頁"
@@ -5269,7 +5269,7 @@ settings.nav_scope_desc:
   uk: Коли вкладка повернулася якнайдалі, «Назад» повертає до вкладки, з якої ви прийшли
   sk: Keď sa karta vráti tak ďaleko, ako sa dá, tlačidlo Späť sa vráti na kartu, z ktorej ste prišli
   cs: Jakmile se karta vrátí co nejdále, Zpět se vrátí na kartu, ze které jste přišli
-  tr: Sekme gidebildiği kadar geri gidince, Geri geldiğiniz sekmeye döner
+  tr: Sekmede geri gidilecek yer kalmayınca Geri, sizi geldiğiniz sekmeye döndürür
 settings.nav_scope_across:
   en: "Across tabs, in the order you went"
   zh-TW: "跨分頁，依你走過的順序"
@@ -5840,7 +5840,7 @@ settings.star_on_github:
   uk: Поставити зірку Arke на GitHub
   sk: Ohodnotiť Arke hviezdičkou na GitHube
   cs: Dát Arke hvězdičku na GitHubu
-  tr: "Arke'ye GitHub'da yıldız verin"
+  tr: "GitHub'da Arke'ye yıldız ver"
 settings.settings_file:
   en: Settings file
   zh-TW: 設定檔

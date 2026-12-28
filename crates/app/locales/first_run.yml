@@ -517,7 +517,7 @@ update.found_downloading:
   uk: "Знайдено %{version}, фонове завантаження: %{percent}%"
   sk: Nájdená verzia %{version}, sťahuje sa na pozadí %{percent}%
   cs: Nalezena verze %{version}, stahování na pozadí %{percent} %
-  tr: "%{version} bulundu, arka planda indiriliyor %{percent}%"
+  tr: "%{version} bulundu, arka planda indiriliyor (%%{percent})"
 update.found_downloading_start:
   en: "Found %{version}, downloading in the background"
   zh-TW: 找到 %{version}，背景下載中
@@ -840,7 +840,7 @@ update.no_source:
   uk: Для цієї збірки не вказано джерело оновлень
   sk: Táto zostava nemá zdroj aktualizácií
   cs: Toto sestavení nemá zdroj aktualizací
-  tr: Bu derlemenin güncelleme kaynağı yok
+  tr: Bu derlemenin güncelleştirme kaynağı yok
 update.bad_hash:
   en: the download doesn't match its checksum
   zh-TW: "下載的檔案與檢查碼不符"
@@ -916,7 +916,7 @@ update.route_desc:
   uk: Лише для оновлень. Якщо порожньо, використовується прямий доступ до GitHub
   sk: Iba pre aktualizácie. Prázdne pole znamená priame pripojenie ku GitHubu
   cs: Pouze pro aktualizace. Prázdné pole znamená přímé připojení ke GitHubu
-  tr: Yalnızca güncellemeler için. Boşsa doğrudan GitHub kullanılır
+  tr: Yalnızca güncelleştirmeler için. Boşsa doğrudan GitHub kullanılır
 update.route_placeholder:
   en: "https://mirror/ or host:port"
   zh-TW: "https://鏡像/ 或 主機:埠"
@@ -1011,7 +1011,7 @@ update.route_used:
   uk: Останній запит оновлення пройшов через %{host}
   sk: Posledná žiadosť o aktualizáciu prešla cez %{host}
   cs: Poslední požadavek na aktualizaci prošel přes %{host}
-  tr: Son güncelleme isteği %{host} üzerinden gitti
+  tr: Son güncelleştirme isteği %{host} üzerinden gitti
 update.route_fell_back:
   en: "%{host} didn't work (%{error}), so GitHub was used directly"
   zh-TW: "%{host} 連不上（%{error}），已改直接連 GitHub"
@@ -1144,7 +1144,7 @@ whats_new.try:
   uk: "Спробувати"
   sk: "Vyskúšať"
   cs: "Vyzkoušet"
-  tr: Deneyin
+  tr: Dene
 whats_new.rest:
   en: "Everything else"
   zh-TW: "其他更新"
@@ -1239,7 +1239,7 @@ whats_new.auto_desc:
   uk: Після оновлення один раз відкриває вкладку, якщо в новій версії є помітні зміни; інші оновлення показують лише сповіщення
   sk: Po aktualizácii raz otvorí kartu, ak nová verzia obsahuje hlavné novinky; ostatné aktualizácie zobrazia iba oznámenie
   cs: Po aktualizaci jednou otevře kartu, pokud nová verze obsahuje hlavní novinky; jiné aktualizace zobrazí jen oznámení
-  tr: Güncellemeden sonra, yeni sürümde öne çıkanlar varsa bir kez sekme açar; diğer güncellemeler yalnızca bildirim gösterir
+  tr: Güncellemeden sonra, yeni sürümde öne çıkanlar varsa bir kez sekme açar; diğer güncelleştirmeler yalnızca bildirim gösterir
 whats_new.updated:
   en: "Arke is now %{version}"
   zh-TW: "Arke 已更新到 %{version}"
@@ -1524,7 +1524,7 @@ whats_new.notice_open:
   uk: Переглянути зміни
   sk: Pozrieť, čo sa zmenilo
   cs: Zobrazit změny
-  tr: Neler değişti, bakın
+  tr: Değişiklikleri gör
 
 onboarding.welcome:
   en: "Welcome to Arke"
@@ -1944,7 +1944,7 @@ welcome.start:
   uk: Почати
   sk: Začať
   cs: Začít
-  tr: Başlayın
+  tr: Başla
 welcome.step_habits:
   en: "Habits"
   zh-TW: "習慣"

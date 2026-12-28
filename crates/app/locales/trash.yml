@@ -480,7 +480,7 @@ ops.recycle_one_trash:
   uk: Перемістити «%{name}» до смітника
   sk: Presunúť „%{name}“ do Koša
   cs: Přesunout „%{name}“ do Koše
-  tr: "“%{name}” Çöp Kutusu'na taşınıyor"
+  tr: "“%{name}” öğesini Çöp Kutusu'na taşıma"
 ops.recycle_many_trash:
   en: "Move “%{name}” and others to Trash (%{count} items)"
   zh-TW: "將「%{name}」等 %{count} 項移到垃圾桶"
@@ -499,7 +499,7 @@ ops.recycle_many_trash:
   uk: "Перемістити «%{name}» та інші до смітника (елементів: %{count})"
   sk: "Presunúť „%{name}“ a ďalšie do Koša (položky: %{count})"
   cs: "Přesunout „%{name}“ a další do Koše (položky: %{count})"
-  tr: "“%{name}” ve diğerleri Çöp Kutusu'na taşınıyor (%{count} öğe)"
+  tr: "“%{name}” ve diğerlerini Çöp Kutusu'na taşıma (%{count} öğe)"
 settings.fast_recycle_trash:
   en: "Fast Trash"
   zh-TW: "快速丟垃圾桶"

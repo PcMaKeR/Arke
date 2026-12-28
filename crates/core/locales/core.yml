@@ -493,7 +493,7 @@ type.mp4:
   uk: Відео MP4
   sk: Video MP4
   cs: Video MP4
-  tr: MP4 Video
+  tr: MP4 Videosu
 type.mkv:
   en: MKV Video
   zh-TW: MKV 影片
@@ -512,7 +512,7 @@ type.mkv:
   uk: Відео MKV
   sk: Video MKV
   cs: Video MKV
-  tr: MKV Video
+  tr: MKV Videosu
 type.mov:
   en: QuickTime Video
   zh-TW: QuickTime 影片
@@ -531,7 +531,7 @@ type.mov:
   uk: Відео QuickTime
   sk: Video QuickTime
   cs: Video QuickTime
-  tr: QuickTime Video
+  tr: QuickTime Videosu
 type.pdf:
   en: PDF Document
   zh-TW: PDF 文件

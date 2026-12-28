@@ -243,7 +243,7 @@ Bunlar sık gündeme gelir ve karara bağlanmıştır;
 
 ## Geri bildirim
 
-**Ayarlar › Hakkında ve güncelleştirmeler › Sorun bildirin veya fikir önerin**, sürümlerinizi, başlıca
+**Ayarlar › Hakkında ve güncelleştirmeler › Sorun bildir veya fikir öner**, sürümlerinizi, başlıca
 ayarları ve son günlük satırlarını içeren bir konu (issue) doldurur; hesap, bilgisayar, sunucu ve dosya
 adlarınız çıkarılır. Windows'ta ayrıca Arke'nin nasıl kurulu olduğunu (klasör adları gizli) ve bellek
 kullanımını, Windows Güvenliği'nin listelediği virüsten koruma ürünlerini ve açık olup olmadıklarını,

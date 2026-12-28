@@ -3648,7 +3648,7 @@ list.search_failed:
   uk: "Не вдалося виконати пошук у «%{name}»"
   sk: "Nepodarilo sa prehľadať „%{name}“"
   cs: "Nelze prohledat „%{name}“"
-  tr: "“%{name}” aranamadı"
+  tr: "“%{name}” içinde arama yapılamadı"
 list.search_failed_hint:
   en: "The folder was moved or deleted, its drive or server isn't connected, or you don't have access to it"
   zh-TW: "資料夾已移動或刪除、所在的磁碟機或伺服器沒有連線，或你沒有存取權限"
@@ -6409,7 +6409,7 @@ search.service_install:
   uk: "Оновлення наживо: установіть фонову службу, щоб зміни, внесені, коли Arke закрито, теж враховувалися (потрібне підтвердження адміністратора)"
   sk: "Aktualizácie naživo: nainštalujte službu na pozadí, aby sa zachytili aj zmeny vykonané, keď je Arke zatvorený (vyžaduje schválenie správcom)"
   cs: "Živé aktualizace: nainstalujte službu na pozadí, aby se zachytily i změny provedené při zavřeném Arke (vyžaduje schválení správce)"
-  tr: "Canlı güncellemeler: Arke kapalıyken yapılan değişiklikler de alınsın diye bir arka plan hizmeti kurun (yönetici onayı gerekir)"
+  tr: "Canlı güncellemeler: Arke kapalıyken yapılan değişiklikler de alınsın diye bir arka plan hizmeti yükleyin (yönetici onayı gerekir)"
 search.service_live:
   en: "Updating live. Click to remove the background service."
   zh-TW: "即時更新中。按一下移除背景服務。"

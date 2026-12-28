@@ -848,6 +848,7 @@ tag.missing_one:
   uk: "Зараз не знайдено: %{count}"
   sk: "Momentálne nenájdené: %{count}"
   cs: "Momentálně nenalezeno: %{count}"
+  tr: "%{count} öğe şu anda bulunamıyor"
 tag.missing_other:
   en: "%{count} can't be found right now"
   zh-TW: "有 %{count} 個目前找不到"
@@ -866,3 +867,4 @@ tag.missing_other:
   uk: "Зараз не знайдено: %{count}"
   sk: "Momentálne nenájdené: %{count}"
   cs: "Momentálně nenalezeno: %{count}"
+  tr: "%{count} öğe şu anda bulunamıyor"

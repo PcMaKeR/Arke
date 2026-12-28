@@ -2028,6 +2028,7 @@ sel.deleted:
   uk: Видалено %{date}
   sk: "Odstránené: %{date}"
   cs: "Odstraněno: %{date}"
+  tr: "Silinme: %{date}"
 sel.was_in:
   en: "Original location: %{folder}"
   zh-TW: 原來的位置：%{folder}
@@ -2046,6 +2047,7 @@ sel.was_in:
   uk: "Початкове розташування: %{folder}"
   sk: "Pôvodné umiestnenie: %{folder}"
   cs: "Původní umístění: %{folder}"
+  tr: "Özgün konum: %{folder}"
 sel.copy_to:
   en: Copy to %{name}
   zh-TW: 複製到 %{name}
@@ -2425,6 +2427,7 @@ info.unsearched_one:
   uk: Пошук не виконано в 1 файлі
   sk: 1 súbor sa neprehľadal
   cs: 1 soubor nebyl prohledán
+  tr: 1 dosyada arama yapılmadı
 info.unsearched_other:
   en: "%{count} files weren't searched"
   zh-TW: "有 %{count} 個檔案沒搜尋"
@@ -2443,6 +2446,7 @@ info.unsearched_other:
   uk: "Пошук не виконано у файлах: %{count}"
   sk: "Neprehľadané súbory: %{count}"
   cs: "Neprohledané soubory: %{count}"
+  tr: "%{count} dosyada arama yapılmadı"
 info.filtered:
   en: "%{shown} of %{total} items match"
   zh-TW: 符合 %{shown} 個，共 %{total} 個項目

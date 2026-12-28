@@ -62,7 +62,7 @@ sidebar.peek_on:
   uk: Розгортати бічну панель, коли на ній зупиняється вказівник
   sk: Otvárať bočný panel, keď na ňom ukazovateľ spočinie
   cs: Otevřít boční panel, když na něm spočine ukazatel
-  tr: İşaretçi pencerenin sol kenarında bekleyince kenar çubuğunu aç
+  tr: İşaretçi üzerinde bekleyince kenar çubuğunu aç
 sidebar.peek_off:
   en: Don't open the sidebar when the pointer rests on it
   zh-TW: 滑鼠停在側邊欄上時不要展開
@@ -81,7 +81,7 @@ sidebar.peek_off:
   uk: Не розгортати бічну панель, коли на ній зупиняється вказівник
   sk: Neotvárať bočný panel, keď na ňom ukazovateľ spočinie
   cs: Neotevírat boční panel, když na něm spočine ukazatel
-  tr: İşaretçi pencerenin sol kenarında beklediğinde kenar çubuğunu açma
+  tr: İşaretçi üzerinde beklediğinde kenar çubuğunu açma
 sidebar.expand:
   en: Expand sidebar
   zh-TW: 展開側邊欄

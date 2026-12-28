@@ -1543,6 +1543,7 @@ menuorder.no_line:
   uk: "Роздільник ставиться між двома пунктами. Виберіть пункт, одразу під яким є інший"
   sk: Oddeľovač patrí medzi dve položky. Vyberte položku, pod ktorou je hneď ďalšia
   cs: Oddělovač patří mezi dvě položky. Vyberte položku, pod kterou je hned další
+  tr: Ayırıcı iki öğenin arasına girer. Hemen altında başka bir öğe olan bir öğe seçin
 menuorder.line:
   en: "Separator"
   zh-TW: "分隔線"
@@ -3423,7 +3424,7 @@ settings.sidebar_peek:
   uk: Розгортати згорнуту бічну панель, коли на ній зупиняється вказівник
   sk: Otvoriť zbalený bočný panel, keď na ňom ukazovateľ spočinie
   cs: Otevřít sbalený boční panel, když na něm spočine ukazatel
-  tr: İşaretçi pencerenin sol kenarında bekleyince daraltılmış kenar çubuğunu aç
+  tr: İşaretçi üzerinde bekleyince daraltılmış kenar çubuğunu aç
 settings.sidebar_peek_column:
   en: Anywhere on it
   zh-TW: 停在側邊欄上
@@ -3442,6 +3443,7 @@ settings.sidebar_peek_column:
   uk: Будь-де на панелі
   sk: Kdekoľvek na ňom
   cs: Kdekoli na něm
+  tr: Üzerinde herhangi bir yerde
 settings.sidebar_peek_edge:
   en: Only at the window's left edge
   zh-TW: 只在視窗最左緣
@@ -3460,6 +3462,7 @@ settings.sidebar_peek_edge:
   uk: Лише біля лівого краю вікна
   sk: Len pri ľavom okraji okna
   cs: Jen u levého okraje okna
+  tr: Yalnızca pencerenin sol kenarında
 settings.sidebar_follow:
   en: Open This PC to the current folder
   zh-TW: 此電腦跟著目前資料夾展開
@@ -5209,7 +5212,7 @@ settings.win_e:
   uk: Win+E теж відкриває Arke
   sk: Win+E otvorí tiež Arke
   cs: Win+E otevře také Arke
-  tr: "Win+E ve Dosya Gezgini simgesi de Arke'yi açar"
+  tr: "Win+E de Arke'yi açar"
 settings.win_e_desc:
   en: "The File Explorer icon too, on PCs where Windows allows it"
   zh-TW: "檔案總管圖示也會，但有些電腦的 Windows 不允許"
@@ -5228,7 +5231,7 @@ settings.win_e_desc:
   uk: "Значок Провідника теж, якщо Windows на цьому ПК це дозволяє"
   sk: "Ikona Prieskumníka tiež, na počítačoch, kde to Windows povolí"
   cs: "Ikona Průzkumníku souborů také, na počítačích, kde to Windows povolí"
-  tr: "Kapalı: kendiniz başlattığınız Dosya Gezgini, Dosya Gezgini olarak kalır"
+  tr: "Windows'un izin verdiği bilgisayarlarda Dosya Gezgini simgesi de açar"
 settings.nav_scope:
   en: "Back and forward"
   zh-TW: "上一頁／下一頁"

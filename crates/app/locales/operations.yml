@@ -3661,6 +3661,7 @@ error.disc_unlisted:
   uk: "Не вдається прочитати цей диск. Можливо, він порожній або пошкоджений, або в дисководі немає диска. Диски записують у Провіднику."
   sk: "Tento disk sa nedá prečítať. Môže byť prázdny alebo poškodený, alebo v jednotke nie je žiadny disk. Disky sa napaľujú v Prieskumníkovi."
   cs: "Tento disk nelze přečíst. Může být prázdný nebo poškozený, nebo v jednotce žádný disk není. Disky se vypalují v Průzkumníku souborů."
+  tr: Bu disk okunamıyor. Boş veya hasarlı olabilir ya da sürücüde disk olmayabilir. Diskler Dosya Gezgini ile yazılır.
 # A folder Windows keeps for itself, whose permissions refuse the user (System Volume
 # Information, WindowsApps, the Windows folder...): no access is offered (#1085).
 error.folder_protected:
@@ -7010,6 +7011,7 @@ remote.opened_copy:
   uk: Це копія. Зміни в ній не зберігаються в початковому місці.
   sk: Toto je kópia. Zmeny v nej sa neukladajú na pôvodné miesto.
   cs: Toto je kopie. Změny v ní se neukládají na původní místo.
+  tr: Bu bir kopya. Üzerinde yapılan değişiklikler alındığı yere kaydedilmez.
 error.menu_command_failed:
   en: 'The command didn''t run: %{error}'
   zh-TW: 這個指令沒有執行成功：%{error}
@@ -7028,3 +7030,4 @@ error.menu_command_failed:
   uk: 'Команду не виконано: %{error}'
   sk: 'Príkaz sa nevykonal: %{error}'
   cs: 'Příkaz se neprovedl: %{error}'
+  tr: "Komut çalıştırılamadı: %{error}"

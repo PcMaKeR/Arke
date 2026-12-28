@@ -5,6 +5,8 @@
 <p align="center"><b>Windows için hiç donmayan bir dosya gezgini.</b><br>
 GPU ile çizilir, Rust ile yazılmıştır, tek ve küçük bir exe.</p>
 
+<p align="center"><a href="https://arke.page"><b>arke.page</b></a> · <a href="https://arke.page/docs">Kılavuzlar</a></p>
+
 <p align="center">
   <a href="https://github.com/Koimsurai/Arke/releases"><img src="https://img.shields.io/github/v/release/Koimsurai/Arke?label=version&color=c2410c" alt="Son sürüm"></a>
   <a href="https://github.com/Koimsurai/Arke/stargazers"><img src="https://img.shields.io/github/stars/Koimsurai/Arke?style=flat&label=stars&color=c2410c" alt="GitHub yıldızları"></a>
@@ -41,7 +43,7 @@ Hangisi olduğundan emin değil misiniz? Bilgisayarların çoğu x64'tür. Windo
 </div>
 
 > [!IMPORTANT]
-> Arke yalnızca burada, [GitHub Releases](https://github.com/Koimsurai/Arke/releases) üzerinde ve [Scoop bucket](https://github.com/Koimsurai/scoop-bucket) aracılığıyla yayımlanır; [SourceForge](https://sourceforge.net/projects/arke/) üzerinde de bir yansısı vardır. Diğer indirme sitelerini ben işletmiyorum ve onlardaki dosyalar resmi sürümlerle eşleşmiyor; `arke-explorer.com` ve `github.com/arke-file-explorer` [zararlı yazılım dağıtıyor](https://github.com/Koimsurai/Arke/issues/1034). Her sürümde karşılaştırabileceğiniz SHA-256 sağlama toplamları listelenir ve Arke ilk açılışında asla yönetici hakkı istemez.
+> Arke yalnızca burada, [GitHub Releases](https://github.com/Koimsurai/Arke/releases) üzerinde ve [Scoop bucket](https://github.com/Koimsurai/scoop-bucket) aracılığıyla yayımlanır; [SourceForge](https://sourceforge.net/projects/arke/) üzerinde de bir yansısı vardır. Resmi web sitesi [arke.page](https://arke.page)'dir; indirme düğmeleri aynı GitHub sürümlerine gider. Diğer siteleri ben işletmiyorum ve onlardaki dosyalar resmi sürümlerle eşleşmiyor; `arke-explorer.com` ve `github.com/arke-file-explorer` [zararlı yazılım dağıtıyor](https://github.com/Koimsurai/Arke/issues/1034). Her sürümde karşılaştırabileceğiniz SHA-256 sağlama toplamları listelenir ve Arke ilk açılışında asla yönetici hakkı istemez.
 
 <table align="center">
   <tr>
@@ -61,8 +63,8 @@ Hangisi olduğundan emin değil misiniz? Bilgisayarların çoğu x64'tür. Windo
   kaç dosya olursa olsun tek adımda Geri Dönüşüm Kutusu'na gider.
 - **Her şeyi anında bulur.** Arke yerel sürücülerinizin dosya adı dizinini tutar; dizin, açtığınız anda
   günceldir.
-- **Aynı anda birçok klasörle çalışmak için yapılmıştır.** Dikey bir kenar çubuğunda sekmeler, çalışma
-  alanları ve eşzamanlı gezinen ya da içeriklerini karşılaştıran iki bölme.
+- **Aynı anda birçok klasörle çalışmak için yapılmıştır.** Dikey bir kenar çubuğunda sekmeler, bir tık
+  uzakta çalışma alanları ve yan yana iki klasör.
 - **Sisteminize zarar vermez.** Siz istemedikçe Windows'ta hiçbir şey değişmez ([neyin
   değişebileceği ve nasıl geri alınacağı](docs/system-changes.md), İngilizce). Diğer programların kabuk
   uzantıları ayrı bir işlemde çalışır; bu yüzden hatalı bir uzantı Arke'yi çökertemez.
@@ -77,21 +79,27 @@ Arke işinize yarıyorsa GitHub'da vereceğiniz bir ⭐ başkalarının onu bulm
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/photos-dark.webp"><img src=".github/assets/photos.webp" alt="Yanında aylar ve yıllarla Fotoğraflar görünümünde kaydırma"></picture><br><b>Fotoğraflar görünümü</b><br>Resimler kendi oranlarında, hiçbiri kırpılmadan, yanlarında aylar ve yıllarla.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/split-view-dark.webp"><img src=".github/assets/split-view.webp" alt="İki bölmeye ayrılmış bir sekme; solda ayrıntılar, sağda simgeler"></picture><br><b>Bölünmüş görünüm</b><br>Bir sekmede eşzamanlı gezinen ya da içeriklerini karşılaştıran iki bölme.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/split-view-dark.webp"><img src=".github/assets/split-view.webp" alt="Yan yana iki klasör; solda ayrıntılar, sağda simgeler"></picture><br><b>Bölünmüş görünüm</b><br>Eşzamanlı gezilen ya da karşılaştırılan, yan yana iki klasör. Sekmeler üstteyken her tarafın kendi sekmeleri olur.</td>
     <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/quick-look-dark.webp"><img src=".github/assets/quick-look.webp" alt="Bir Markdown dosyasını gösteren Hızlı Bakış"></picture><br><b>Hızlı Bakış</b><br>Boşluk tuşu resimleri, kamera ham dosyalarını, PDF, Office, Markdown, kod, arşiv, video ve ses dosyalarını önizler.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/context-menu-dark.webp"><img src=".github/assets/context-menu.webp" alt="Arke'nin bağlam menüsü"></picture><br><b>Hızlı bir bağlam menüsü</b><br>Arke'nin kendi menüsü; tam Windows menüsü bir tık uzakta.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/themes-dark.webp"><img src=".github/assets/themes.webp" alt="Açık ve koyu tema ile vurgu rengi ayarları"></picture><br><b>Sizin renkleriniz</b><br>Açık, koyu ve koyu gri temalar, vurgu renkleri ve arka plan tonu veya resmi.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/tags-dark.webp"><img src=".github/assets/tags.webp" alt="Bir etiketin üzerine gelindiğinde onu taşıyan dosyalar öne çıkıyor"></picture><br><b>Etiketler</b><br>Bir dosya veya klasöre sürükleyerek ya da menüden dilediğiniz sayıda etiket ekleyin. Nelerde olduğunu görmek için bir etiketin üzerine gelin veya etiketi arayın.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/search-dark.webp"><img src=".github/assets/search.webp" alt="Bir ad yazarken tüm bilgisayardan gelen sonuçlar"></picture><br><b>Arama</b><br>Yazdıkça, bir klasörde ya da tüm bilgisayarda; tür, boyut ve tarih filtreleriyle ve dosyaların içinde (<a href="docs/search.md">arama sözdizimi</a>, İngilizce).</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/shelf-dark.webp"><img src=".github/assets/shelf.webp" alt="Raftaki iki dosyayı açık klasöre kopyalama"></picture><br><b>Raf</b><br>Farklı klasörlerden dosya toplayın, sonra hepsini ait oldukları yere bırakın.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/workspaces-dark.webp"><img src=".github/assets/workspaces.webp" alt="Kenar çubuğunun altında çalışma alanları arasında geçiş"></picture><br><b>Çalışma alanları</b><br>Tek simge olarak saklanan bir sekme kümesi. Başka bir kümeye geçmek için tıklayın.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/context-menu-dark.webp"><img src=".github/assets/context-menu.webp" alt="Arke'nin bağlam menüsü"></picture><br><b>Hızlı bir bağlam menüsü</b><br>Öğeler sizin sıranızla, kendi program ve betikleriniz de içinde. Tam Windows menüsü bir tık uzakta.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/themes-dark.webp"><img src=".github/assets/themes.webp" alt="Açık ve koyu tema ile vurgu rengi ayarları"></picture><br><b>Sizin renkleriniz</b><br>Açık, koyu, koyu gri ve siyah temalar, vurgu renkleri ve arka plan tonu veya resmi.</td>
   </tr>
 </table>
 
-- **Arama**: yazdıkça, bir klasörde ya da tüm bilgisayarda; tür, boyut ve tarih filtreleriyle ve
-  dosyaların içinde ([arama sözdizimi](docs/search.md), İngilizce).
+- **Kenar çubuğu**: gruplar halinde Sık Kullanılanlar ve sekmeleriniz; sekmeler orada ya da üstte.
 - **Görünümler**: Ayrıntılar, Liste, simgeler, sütunlar ve Fotoğraflar. Her klasör görünümünü,
   sıralamasını, gruplandırmasını ve sütunlarını anımsar.
-- **Dosyalar**: tek tek duraklatabileceğiniz işler, geri alma ve yineleme, toplu yeniden adlandırma ve
-  dosya toplamak için bir raf.
+- **Dosyalar**: tek tek duraklatabileceğiniz işler, geri alma ve yineleme ile toplu yeniden adlandırma.
 - **Yerler**: çevrimdışıyken hemen hata veren ve birçok küçük dosyayı aynı anda alan ağ paylaşımları,
   OneDrive durumu, telefonlar, SFTP, WebDAV ve FTP (deneysel) ile zip, 7z, tar ve RAR arşivleri.
 - **Windows**: isterseniz klasörleri Dosya Gezgini yerine açar; betikler ve başlatıcılar onunla
@@ -157,7 +165,7 @@ scoop install arke/arke
 
 Arke yaklaşık saatte bir GitHub'da yeni sürüm olup olmadığını denetler ve yalnızca kendi anahtarıyla
 imzalanmış dosyaları yükler. Exe dosyaları Windows için kod imzalı değildir; bu yüzden SmartScreen ilk
-seferde onay isteyebilir.
+seferde onay isteyebilir ([adım adım](https://arke.page/docs), İngilizce).
 
 ### Linux önizlemesi
 
@@ -267,12 +275,17 @@ Kurallar ve sürüm süreci [CONTRIBUTING.md](CONTRIBUTING.md) dosyasında, kodu
 
 ## Kod imzalama ilkesi
 
-Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by
+Arke, kod imzalama için SignPath Foundation'a başvuruyor. Sürümler henüz imzalı değil.
+
+Onaylandığında: free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by
 [SignPath Foundation](https://signpath.org/) (ücretsiz kod imzalama SignPath.io tarafından sağlanır,
-sertifika SignPath Foundation tarafından verilir). Commit, inceleme ve onay yetkilisi:
-[Koimsurai](https://github.com/Koimsurai). Yalnızca bu deponun sürüm iş akışının GitHub Actions üzerinde
-etiketli bir commit'ten derlediği exe dosyaları imzalanır ve her sürüm imzalanmadan önce elle
-onaylanır.
+sertifika SignPath Foundation tarafından verilir).
+
+- Commit ve inceleme yetkilisi: [Koimsurai](https://github.com/Koimsurai)
+- Onay yetkilisi: [Koimsurai](https://github.com/Koimsurai)
+
+Yalnızca bu deponun sürüm iş akışının GitHub Actions üzerinde etiketli bir commit'ten derlediği exe
+dosyaları imzalanacak ve her sürümü imzalanmadan önce elle onaylayacağım.
 
 ## Gizlilik
 

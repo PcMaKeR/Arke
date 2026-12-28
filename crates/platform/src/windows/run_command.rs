@@ -61,7 +61,7 @@ impl Start {
 /// thread.
 pub fn run(program: &Path, args: &OsStr, dir: &Path) -> Result<(), PlatformError> {
     debug_assert!(!arke_core::fs::is_ui_thread());
-    let found = find(program);
+    let found = crate::terminal::alias(program).or_else(|| find(program));
     let start = start(program, found, args, &system_dir());
     if !start.fits() {
         return Err(std::io::Error::from(std::io::ErrorKind::ArgumentListTooLong).into());

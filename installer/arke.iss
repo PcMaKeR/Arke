@@ -121,6 +121,7 @@ SetupLogging=yes
 #define LangVi FileExists(CompilerPath + "Languages\Vietnamese.isl")
 #define LangIt FileExists(CompilerPath + "Languages\Italian.isl")
 #define LangPl FileExists(CompilerPath + "Languages\Polish.isl")
+#define LangTr FileExists(CompilerPath + "Languages\Turkish.isl")
 #define LangUk FileExists(CompilerPath + "Languages\Ukrainian.isl")
 #define LangSk FileExists(CompilerPath + "Languages\Slovak.isl")
 #define LangCs FileExists(CompilerPath + "Languages\Czech.isl")
@@ -168,6 +169,9 @@ SetupLogging=yes
 #endif
 #if !LangPl
 #error Languages\Polish.isl is missing from Inno Setup
+#endif
+#if !LangTr
+#error Languages\Turkish.isl is missing from Inno Setup
 #endif
 #if !LangUk
 #error Languages\Ukrainian.isl is missing from Inno Setup
@@ -220,6 +224,9 @@ Name: "it"; MessagesFile: "compiler:Languages\Italian.isl"
 #endif
 #if LangPl
 Name: "pl"; MessagesFile: "compiler:Languages\Polish.isl"
+#endif
+#if LangTr
+Name: "tr"; MessagesFile: "compiler:Languages\Turkish.isl"
 #endif
 #if LangUk
 Name: "uk"; MessagesFile: "compiler:Languages\Ukrainian.isl"
@@ -277,6 +284,9 @@ it.WindowsVersionNotSupported=Questa è la versione ARM64 di Arke, per PC Window
 #if LangPl
 pl.WindowsVersionNotSupported=To jest wersja ARM64 programu Arke, przeznaczona dla komputerów z systemem Windows i procesorem ARM. Ten komputer wymaga drugiej wersji: arke-setup.exe, na tej samej stronie pobierania.
 #endif
+#if LangTr
+tr.WindowsVersionNotSupported=Bu, ARM işlemcili Windows bilgisayarlara yönelik ARM64 Arke sürümüdür. Bu bilgisayar için aynı indirme sayfasındaki diğer sürüm gerekir: arke-setup.exe.
+#endif
 #if LangUk
 uk.WindowsVersionNotSupported=Це версія Arke для ARM64, призначена для комп'ютерів Windows із процесором ARM. Цьому комп'ютеру потрібна інша версія: arke-setup.exe на тій самій сторінці завантаження.
 #endif
@@ -328,6 +338,9 @@ it.KeepSettings=Mantenere le impostazioni di Arke, le cartelle fissate e le aree
 #endif
 #if LangPl
 pl.KeepSettings=Zachować ustawienia Arke, przypięte foldery i obszary robocze na następny raz?
+#endif
+#if LangTr
+tr.KeepSettings=Arke ayarlarınız, sabitlenen klasörleriniz ve çalışma alanlarınız sonraki kurulum için saklansın mı?
 #endif
 #if LangUk
 uk.KeepSettings=Зберегти параметри Arke, закріплені папки та робочі області на наступний раз?
